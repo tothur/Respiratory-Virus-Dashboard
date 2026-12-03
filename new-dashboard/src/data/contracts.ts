@@ -7,6 +7,7 @@ export const WeeklyRowSchema = z
     virus: z.string().optional(),
     week: z.coerce.number(),
     cases: z.coerce.number().nullable().optional(),
+    ratePer100k: z.number().nonnegative().optional(),
     region: z.string().optional(),
   })
   .passthrough();

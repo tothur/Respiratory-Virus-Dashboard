@@ -12,6 +12,7 @@ function isRecord(value: unknown): value is UnknownRecord {
 }
 
 function toFiniteNumber(value: unknown): number | null {
+  if (typeof value !== "number" && (typeof value !== "string" || !value.trim())) return null;
   const numeric = typeof value === "number" ? value : Number(value);
   return Number.isFinite(numeric) ? numeric : null;
 }
@@ -211,7 +212,15 @@ function applyWastewaterPayload(base: DashboardDataSource, payload: unknown, loc
 function buildDataSourceFromNngyk(payload: unknown, location: string): DashboardDataSource | null {
   if (!Array.isArray(payload)) return null;
 
-  const weekly = new Map<string, { dataset: string; year: number; week: number; virus: string; cases: number; region: string }>();
+  const weekly = new Map<string, {
+    dataset: string;
+    year: number;
+    week: number;
+    virus: string;
+    cases: number | null;
+    ratePer100k?: number;
+    region: string;
+  }>();
   const sari = new Map<string, { year: number; week: number; admissions: number | null; icu: number | null }>();
   const viroDetections = new Map<string, { year: number; week: number; virus: string; detections: number }>();
   const viroPositivity = new Map<string, { year: number; week: number; virus: string; positivity: number }>();
@@ -234,7 +243,14 @@ function buildDataSourceFromNngyk(payload: unknown, location: string): Dashboard
       toFiniteNumber(entry.week) ?? toFiniteNumber(isRecord(weeklyRowsRaw[0]) ? weeklyRowsRaw[0].week : null);
 
     if (seasonYear != null && baseWeek != null) {
-      const ageSplit = extractIliAgeSplit(payloadObj.raw_text);
+      const shares = isRecord(payloadObj.ili_age_split) ? payloadObj.ili_age_split : null;
+      const age0to14 = toFiniteNumber(shares?.age0to14);
+      const age15to34 = toFiniteNumber(shares?.age15to34);
+      const age35to59 = toFiniteNumber(shares?.age35to59);
+      const age60plus = toFiniteNumber(shares?.age60plus);
+      const ageSplit = age0to14 != null && age15to34 != null && age35to59 != null && age60plus != null
+        ? { age0to14, age15to34, age35to59, age60plus }
+        : extractIliAgeSplit(payloadObj.raw_text);
       if (ageSplit) {
         iliAgeSplits.set(`${seasonYear}::${baseWeek}`, {
           year: seasonYear,
@@ -253,14 +269,17 @@ function buildDataSourceFromNngyk(payload: unknown, location: string): Dashboard
       const dataset = toOptionalString(rowValue.dataset) ?? DEFAULT_DATASET;
       const virus = normalizeVirusName(rowValue.virus);
       const region = toOptionalString(rowValue.region) ?? "National";
-      const cases = toFiniteNumber(rowValue.cases) ?? 0;
+      const cases = toFiniteNumber(rowValue.cases);
+      const ratePer100k = toFiniteNumber(rowValue.rate_per_100k);
+      if (cases == null && ratePer100k == null) continue;
 
       const key = `${dataset}::${year}::${week}::${virus}::${region}`;
       const current = weekly.get(key);
       if (current) {
-        current.cases += cases;
+        if (cases != null) current.cases = (current.cases ?? 0) + cases;
+        if (ratePer100k != null) current.ratePer100k = ratePer100k;
       } else {
-        weekly.set(key, { dataset, year, week, virus, cases, region });
+        weekly.set(key, { dataset, year, week, virus, cases, ratePer100k: ratePer100k ?? undefined, region });
       }
       years.add(year);
       viruses.add(virus);
@@ -291,6 +310,7 @@ function buildDataSourceFromNngyk(payload: unknown, location: string): Dashboard
         const virus = normalizeVirusName(rowValue.virus);
         const detectionsValue = toFiniteNumber(rowValue.detections);
         if (detectionsValue == null) continue;
+        years.add(seasonYear);
         const key = `${seasonYear}::${baseWeek}::${virus}`;
         const current = viroDetections.get(key);
         if (current) {
@@ -305,6 +325,7 @@ function buildDataSourceFromNngyk(payload: unknown, location: string): Dashboard
         const virus = normalizeVirusName(rowValue.virus);
         const positivityValue = toFiniteNumber(rowValue.positivity);
         if (positivityValue == null) continue;
+        years.add(seasonYear);
         const key = `${seasonYear}::${baseWeek}::${virus}`;
         const current = viroPositivity.get(key);
         if (!current || positivityValue > current.positivity) {
@@ -314,7 +335,7 @@ function buildDataSourceFromNngyk(payload: unknown, location: string): Dashboard
     }
   }
 
-  if (!weekly.size) return null;
+  if (!years.size) return null;
 
   const inferredSeasonLabels: Record<string, string> = {};
   const sortedYears = Array.from(years).sort((a, b) => a - b);
@@ -339,8 +360,8 @@ function buildDataSourceFromNngyk(payload: unknown, location: string): Dashboard
     viruses: Array.from(viruses).sort((a, b) => a.localeCompare(b)),
     datasets: {
       NNGYK: {
-        name: "NNGYK (Hungary)",
-        description: "Structured from parsed NNGYK bulletins (latest run).",
+        name: "ONI (Hungary)",
+        description: "National clinical surveillance from ONI integrated reports.",
       },
     },
   });

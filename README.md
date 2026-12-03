@@ -1,6 +1,6 @@
 # Respiratory Virus Dashboard
 
-A modern, static browser dashboard for visualizing Hungarian NNGYK flu-like illness (ILI), SARI, and virology trends with EU/EEA ERVISS context. The page includes bilingual UI and theme controls alongside weekly signals, alerts, and trend charts.
+A static browser dashboard for Hungarian ONI respiratory surveillance with EU/EEA ERVISS context. The page includes bilingual UI and theme controls alongside weekly signals, alerts, and trend charts.
 
 Live dashboard: https://tothur.github.io/Respiratory-Virus-Dashboard/
 
@@ -23,7 +23,7 @@ If `erviss_data/erviss_sari.json` exists, EU/EEA detection and positivity panels
 ## Running locally
 
 1. Open `index.html` directly in a modern browser, or serve the folder with any static file server.
-2. Select the season to update the visuals and table. The ILI chart and Season at a glance card are pinned to NNGYK data for the selected season (2025/2026 sample provided, or parsed PDFs if `nngyk_all.json` exists).
+2. Select the season to update the visuals and table. The dashboard reads ONI observations from `nngyk_all.json`.
 
 Legacy static dashboard files were archived to `archive/legacy-dashboard-2026-02-07/`.
 
@@ -50,30 +50,27 @@ python3 scripts/sync_frontend_dist.py --dist new-dashboard/dist --repo-root .
 
 ## Connecting real data (one-shot or continuous)
 
-Use the combined agent to monitor, download, and extract PDFs into the dashboard JSON:
+The updater reads the Hungarian HTML reports linked from the [ONI integrated surveillance index](https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei.html). Install dependencies with `python3 -m pip install -r requirements.txt`.
 
 ```bash
-# one-off: fetch new PDFs (or all with --sync-all) and extract to nngyk_all.json (+ ERVISS into erviss_data/)
+# Refresh clinical, ERVISS and wastewater data.
 python3 nngyk_agent.py --once
 
 # continuous: poll every 3 hours (default) and include ERVISS EU/EEA virology
 python3 nngyk_agent.py --interval-hours 3
 
-# force re-download all listed PDFs before extracting
+# Reprocess the full ONI index.
 python3 nngyk_agent.py --sync-all --once
 
-# CI-friendly: merge only newly downloaded PDFs into an existing nngyk_all.json
-# (useful when you don't persist the nngyk_pdfs/ folder between runs)
-python3 nngyk_agent.py --once --incremental
+# Refresh the two clinical sources.
+python3 nngyk_agent.py --once --skip-wastewater
 ```
 
-Outputs:
-- PDFs saved to `nngyk_pdfs/`
-- Parsed weekly data saved to `nngyk_all.json` (consumed automatically by the dashboard)
-- State of seen URLs kept in `nngyk_seen.json`
-- EU/EEA ERVISS SARI virological snapshot saved to `erviss_data/erviss_sari.json` (fetched each run, disable with `--skip-erviss`; CSV copy saved alongside)
+Normal runs revisit the most recent eight reports and any indexed weeks without an ONI entry. The importer resolves overlapping rows by ISO week, preferring the report for that week. Each imported week in `nngyk_all.json` records its source URLs. The four archived weeks without usable observations in the integrated index retain their existing bulletin entries.
 
-Dependencies: Python 3 + `pdfminer.six` (`python3 -m pip install --user pdfminer.six`).
+The national data include reported ARI and ILI consultation estimates and rates, SARI and intensive-care admissions, and primary-care sentinel virology. Interseasonal reports often provide consultation rates only, so their count cells are blank. Published age-specific rates are stored separately from case shares. Sentinel positivity uses the reported percentage when present and otherwise uses the positive count and test denominator from the same observation.
+
+Downloadable historical bulletins and the old PDF utilities are retained for archival use.
 
 ### EU/EEA ERVISS SARI feed (virological detections + positivity)
 
@@ -89,7 +86,7 @@ python3 erviss_sari_fetch.py \
   --csv-copy erviss_data/SARITestsDetectionsPositivity.csv
 ```
 
-Rows kept: indicator starts with `SARI virological` and country is `EU/EEA` (all viruses, per week/year). The dashboard automatically consumes `erviss_sari.json` for the sentinel detections/positivity panels and the leading-virus alert.
+The loader keeps EU/EEA SARI virological observations across all years published in the CSV. Use `--year` to restrict the ISO years. The dashboard uses `erviss_sari.json` in the EU/EEA detections and positivity panels.
 
 Shape of each row in `nngyk_all.json` payload:
 
@@ -106,7 +103,7 @@ Shape of each row in `nngyk_all.json` payload:
 
 The dashboard automatically recalculates totals, season-at-a-glance metrics, and all ILI/SARI charts when `nngyk_all.json` is present. It also loads `wastewater.json`, a separate NNGYK national wastewater snapshot for influenza A/B, SARS-CoV-2 and RSV. Wastewater concentrations remain distinct from clinical and sentinel indicators.
 
-The updater fetches all three runtime sources by default: NNGYK respiratory bulletins, ECDC ERVISS, and the NNGYK wastewater report. To refresh only the wastewater snapshot, run:
+To refresh only the wastewater snapshot, run:
 
 ```bash
 python3 wastewater_fetch.py --output wastewater.json

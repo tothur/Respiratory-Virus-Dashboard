@@ -368,8 +368,8 @@ function aggregateIliSeries(respiratoryData: RespiratoryData, year: number): Wee
 
     const week = Number(row.week);
     if (!Number.isFinite(week)) continue;
-    const cases = Number(row.cases ?? 0);
-    buckets.set(week, (buckets.get(week) ?? 0) + (Number.isFinite(cases) ? cases : 0));
+    if (row.cases == null || !Number.isFinite(row.cases)) continue;
+    buckets.set(week, (buckets.get(week) ?? 0) + row.cases);
   }
 
   return Array.from(buckets.entries())

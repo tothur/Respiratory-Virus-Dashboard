@@ -25,21 +25,6 @@ DEFAULT_URL = "https://raw.githubusercontent.com/EU-ECDC/Respiratory_viruses_wee
 DEFAULT_DIR = "erviss_data"
 DEFAULT_OUTPUT = f"{DEFAULT_DIR}/erviss_sari.json"
 DEFAULT_CSV_COPY = f"{DEFAULT_DIR}/SARITestsDetectionsPositivity.csv"
-NH_RESP_SEASON_START_WEEK = 40
-
-
-def current_nh_resp_season_start_year(now: datetime | None = None) -> int:
-  current = now or datetime.now(timezone.utc)
-  iso_year, iso_week, _ = current.isocalendar()
-  return iso_year if iso_week >= NH_RESP_SEASON_START_WEEK else iso_year - 1
-
-
-def default_years(now: datetime | None = None) -> List[int]:
-  season_start_year = current_nh_resp_season_start_year(now)
-  return [season_start_year, season_start_year + 1]
-
-
-DEFAULT_YEARS = default_years()
 
 
 def fetch_csv(url: str) -> Tuple[str, List[Dict[str, str]]]:
@@ -247,8 +232,7 @@ def main(argv: List[str] | None = None) -> int:
     dest="years",
     type=int,
     nargs="+",
-    default=DEFAULT_YEARS,
-    help="Restrict rows to these ISO years (defaults to the active NH respiratory season years)",
+    help="Restrict rows to these ISO years (defaults to all years published by ECDC)",
   )
   args = parser.parse_args(argv)
 
@@ -273,14 +257,23 @@ def main(argv: List[str] | None = None) -> int:
     return 1
 
   payload = build_payload(filtered)
+  payload["source"] = args.url
   out_path = Path(args.output)
   out_path.parent.mkdir(parents=True, exist_ok=True)
-  with open(out_path, "w", encoding="utf-8") as f:
-    json.dump(payload, f, ensure_ascii=False, indent=2)
+  try:
+    previous = json.loads(out_path.read_text(encoding="utf-8"))
+  except (FileNotFoundError, ValueError):
+    previous = {}
+  if isinstance(previous, dict):
+    payload["generated_at"] = previous.get("generated_at", payload["generated_at"])
+  if payload != previous:
+    payload["generated_at"] = datetime.now(timezone.utc).isoformat()
+    out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
   if args.csv_copy:
     csv_path = Path(args.csv_copy)
     csv_path.parent.mkdir(parents=True, exist_ok=True)
-    csv_path.write_text(raw_text, encoding="utf-8")
+    if not csv_path.exists() or csv_path.read_text(encoding="utf-8") != raw_text.replace("\r\n", "\n"):
+      csv_path.write_text(raw_text, encoding="utf-8")
   print(
     f"Saved {len(payload['detections'])} detection rows and {len(payload['positivity'])} positivity rows to {args.output}"
   )

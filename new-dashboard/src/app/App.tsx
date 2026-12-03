@@ -12,6 +12,8 @@ import { EChartsPanel } from "../components/EChartsPanel";
 
 const DEFAULT_DATASET = "NNGYK";
 const DEFAULT_ILI_VIRUS = "ILI (flu-like illness)";
+const ARI_SYNDROME = "ARI (acute respiratory infection)";
+const ONI_REPORTS_URL = "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei.html";
 const STORAGE_LANG_KEY = "rvd-lang";
 const STORAGE_THEME_KEY = "rvd-theme";
 const HUNGARY_POPULATION_DENOMINATOR = 9_600_000;
@@ -74,9 +76,10 @@ interface EpiMetricSnapshot {
 
 interface TableRow {
   week: number;
-  virus: string;
-  region: string;
   cases: number | null;
+  iliRate: number | null;
+  ariCases: number | null;
+  ariRate: number | null;
   sariAdmissions: number | null;
   sariIcu: number | null;
   topPositivityVirus: string | null;
@@ -86,7 +89,7 @@ interface TableRow {
 const STRINGS = {
   en: {
     appTitle: "Seasonal Respiratory Pathogen Dashboard",
-    appSubtitle: "Hungarian and European situation overview based on NNGYK and ECDC data",
+    appSubtitle: "Hungarian and European respiratory surveillance from ONI and ECDC",
     season: "Season",
     language: "Language",
     theme: "Theme",
@@ -96,7 +99,7 @@ const STRINGS = {
     sectionCollapse: "Collapse",
     sectionExpand: "Expand",
     sourceTitle: "Data source",
-    sourceLive: "Live sources: NNGYK bulletins + wastewater, ECDC ERVISS",
+    sourceLive: "ONI integrated reports",
     sourceFallback: "Fallback source: bundled sample",
     sourceLoading: "loading",
     sectionKicker: "Section",
@@ -238,15 +241,16 @@ const STRINGS = {
     euDetectionsTrend: "EU detections trend",
     euPositivityTrend: "EU positivity trend",
     euTrendSubtitle: "Target NH respiratory season: {season}",
-    tableTitle: "Respiratory viruses week-by-week in Hungary",
-    tableNote: "Click Week or Cases to sort; includes matching SARI and positivity context.",
+    tableTitle: "Weekly respiratory surveillance in Hungary",
+    tableNote: "Reported consultation rates are per 100,000 people. Sort by week or ILI consultations.",
     tableBadge: "Accessible table view",
     tableAria: "Weekly table",
     tableScrollAria: "Scrollable table",
     tableWeek: "Week",
-    tableVirus: "Virus",
-    tableRegion: "Region",
-    tableCases: "Cases",
+    tableCases: "ILI consultations",
+    tableIliRate: "ILI rate",
+    tableAriCases: "ARI consultations",
+    tableAriRate: "ARI rate",
     tableSariAdmissions: "SARI admissions",
     tableSariIcu: "SARI ICU",
     tableTopPositivity: "Top positivity",
@@ -263,11 +267,10 @@ const STRINGS = {
     footerWarningsShort: "Warn",
     footerLastUpdateLoading: "Loading data...",
     noDataShort: "No data",
-    regionNational: "National",
   },
   hu: {
     appTitle: "Szezonális Légúti Kórokozó Dashboard",
-    appSubtitle: "A magyarországi és európai helyzetkép az NNGYK és ECDC adatai alapján",
+    appSubtitle: "Magyarországi és európai légúti felügyeleti adatok az ONI-tól és az ECDC-től",
     season: "Szezon",
     language: "Nyelv",
     theme: "Téma",
@@ -277,7 +280,7 @@ const STRINGS = {
     sectionCollapse: "Összecsuk",
     sectionExpand: "Kinyit",
     sourceTitle: "Adatforrás",
-    sourceLive: "Élő források: NNGYK jelentések + szennyvíz, ECDC ERVISS",
+    sourceLive: "ONI integrált jelentések",
     sourceFallback: "Tartalék forrás: beépített minta",
     sourceLoading: "betöltés",
     sectionKicker: "Szekció",
@@ -419,15 +422,16 @@ const STRINGS = {
     euDetectionsTrend: "EU detekciós trend",
     euPositivityTrend: "EU pozitivitási trend",
     euTrendSubtitle: "Cél NH légúti szezon: {season}",
-    tableTitle: "Légúti vírusok heti bontásban (Magyarország)",
-    tableNote: "Kattints a Hét vagy Esetszám oszlopra a rendezéshez; SARI és pozitivitási kontextussal.",
+    tableTitle: "Heti légúti felügyeleti adatok Magyarországon",
+    tableNote: "A közölt arányok 100 000 lakosra vonatkoznak. Rendezés hét vagy ILI-esetszám szerint.",
     tableBadge: "Akadálymentes táblázat",
     tableAria: "Heti táblázat",
     tableScrollAria: "Görgethető táblázat",
     tableWeek: "Hét",
-    tableVirus: "Vírus",
-    tableRegion: "Régió",
-    tableCases: "Esetszám",
+    tableCases: "ILI-esetszám",
+    tableIliRate: "ILI-arány",
+    tableAriCases: "ARI-esetszám",
+    tableAriRate: "ARI-arány",
     tableSariAdmissions: "SARI felvételek",
     tableSariIcu: "SARI intenzív",
     tableTopPositivity: "Legmagasabb pozitivitás",
@@ -444,7 +448,6 @@ const STRINGS = {
     footerWarningsShort: "Figy.",
     footerLastUpdateLoading: "Adatok betöltése...",
     noDataShort: "Nincs adat",
-    regionNational: "Országos",
   },
 } as const;
 
@@ -1346,9 +1349,8 @@ export function App() {
         if (virus !== DEFAULT_ILI_VIRUS) continue;
         const week = Number(row.week);
         if (!Number.isFinite(week)) continue;
-        const cases = Number(row.cases ?? 0);
-        if (!Number.isFinite(cases)) continue;
-        buckets.set(week, (buckets.get(week) ?? 0) + cases);
+        if (row.cases == null || !Number.isFinite(row.cases)) continue;
+        buckets.set(week, (buckets.get(week) ?? 0) + row.cases);
       }
       return Array.from(buckets.entries())
         .sort((a, b) => seasonWeekCompare(a[0], b[0]))
@@ -1420,9 +1422,8 @@ export function App() {
         if (virus !== DEFAULT_ILI_VIRUS) continue;
         const week = Number(row.week);
         if (!Number.isFinite(week)) continue;
-        const cases = Number(row.cases ?? 0);
-        if (!Number.isFinite(cases)) continue;
-        buckets.set(week, (buckets.get(week) ?? 0) + cases);
+        if (row.cases == null || !Number.isFinite(row.cases)) continue;
+        buckets.set(week, (buckets.get(week) ?? 0) + row.cases);
       }
       return Array.from(buckets.entries())
         .sort((a, b) => seasonWeekCompare(a[0], b[0]))
@@ -1453,6 +1454,11 @@ export function App() {
       snapshot.availableYears,
       buildIliSeriesForYear
     );
+    const officialIliRate = dataSource.respiratoryData.weekly.find((row) =>
+      row.year === snapshot.selectedYear && row.week === iliMetric.latestWeek &&
+      row.virus === DEFAULT_ILI_VIRUS && row.region === "National"
+    )?.ratePer100k;
+    if (officialIliRate != null) iliMetric.ratePer100k = officialIliRate;
     const sariMetric = buildEpiMetricSnapshot(
       currentSariSeries,
       snapshot.selectedYear,
@@ -1584,8 +1590,15 @@ export function App() {
   const tableRows = useMemo<TableRow[]>(() => {
     const iliByWeek = new Map(snapshot.iliSeries.map((row) => [row.week, row.cases]));
     const sariByWeek = new Map(snapshot.sariSeries.map((row) => [row.week, { admissions: row.admissions, icu: row.icu }]));
+    const consultations = dataSource.respiratoryData.weekly.filter((row) =>
+      row.year === snapshot.selectedYear && row.region === "National" && (row.dataset ?? DEFAULT_DATASET) === DEFAULT_DATASET
+    );
+    const ariByWeek = new Map(consultations.filter((row) => row.virus === ARI_SYNDROME).map((row) => [row.week, row]));
+    const iliRates = new Map(consultations.filter((row) => row.virus === DEFAULT_ILI_VIRUS).map((row) => [row.week, row.ratePer100k]));
     const allWeeks = new Set<number>();
     for (const week of iliByWeek.keys()) allWeeks.add(week);
+    for (const week of ariByWeek.keys()) allWeeks.add(week);
+    for (const [week, rate] of iliRates) if (rate != null) allWeeks.add(week);
     for (const week of sariByWeek.keys()) allWeeks.add(week);
     for (const week of topPositivityByWeek.keys()) allWeeks.add(week);
     for (const row of snapshot.virology.detectionRows) allWeeks.add(row.week);
@@ -1593,11 +1606,13 @@ export function App() {
     const merged = Array.from(allWeeks).map((week) => {
       const sari = sariByWeek.get(week);
       const topPositivity = topPositivityByWeek.get(week);
+      const ari = ariByWeek.get(week);
       return {
         week,
-        virus: DEFAULT_ILI_VIRUS,
-        region: "National",
         cases: iliByWeek.get(week) ?? null,
+        iliRate: iliRates.get(week) ?? null,
+        ariCases: ari?.cases ?? null,
+        ariRate: ari?.ratePer100k ?? null,
         sariAdmissions: sari?.admissions ?? null,
         sariIcu: sari?.icu ?? null,
         topPositivityVirus: topPositivity?.virus ?? null,
@@ -1611,16 +1626,18 @@ export function App() {
         const diff = seasonWeekCompare(a.week, b.week);
         if (diff !== 0) return diff * direction;
       } else {
-        const diff = Number(a.cases ?? 0) - Number(b.cases ?? 0);
+        if (a.cases == null && b.cases != null) return 1;
+        if (a.cases != null && b.cases == null) return -1;
+        const diff = (a.cases ?? 0) - (b.cases ?? 0);
         if (diff !== 0) return diff * direction;
       }
-      const weekDiff = seasonWeekCompare(a.week, b.week);
-      if (weekDiff !== 0) return weekDiff;
-      return a.virus.localeCompare(b.virus);
+      return seasonWeekCompare(a.week, b.week);
     });
   }, [
+    dataSource.respiratoryData.weekly,
     snapshot.iliSeries,
     snapshot.sariSeries,
+    snapshot.selectedYear,
     snapshot.virology.detectionRows,
     tableSortColumn,
     tableSortDirection,
@@ -1712,8 +1729,6 @@ export function App() {
     queueEvidenceScroll(target);
   };
 
-  const sourceChipTone = dataSource.source === "nngyk_all" ? "live" : "sample";
-  const sourceLabel = dataSource.source === "nngyk_all" ? t.sourceLive : t.sourceFallback;
   const latestVirologyWeekLabel = snapshot.virology.latestWeek == null ? "–" : formatWeek(snapshot.virology.latestWeek, language);
   const euSeasonLabel = snapshot.euVirology.targetYear == null ? "–" : formatNhSeasonLabel(snapshot.euVirology.targetYear, language);
   const latestEuWeekLabel =
@@ -2495,8 +2510,6 @@ export function App() {
                       {weekSortIndicator}
                     </span>
                   </th>
-                  <th scope="col">{t.tableVirus}</th>
-                  <th scope="col">{t.tableRegion}</th>
                   <th
                     scope="col"
                     className="sortable"
@@ -2515,6 +2528,9 @@ export function App() {
                       {casesSortIndicator}
                     </span>
                   </th>
+                  <th scope="col">{t.tableIliRate}</th>
+                  <th scope="col">{t.tableAriCases}</th>
+                  <th scope="col">{t.tableAriRate}</th>
                   <th scope="col">{t.tableSariAdmissions}</th>
                   <th scope="col">{t.tableSariIcu}</th>
                   <th scope="col">{t.tableTopPositivity}</th>
@@ -2525,9 +2541,10 @@ export function App() {
                   tableRows.map((row) => (
                     <tr key={row.week}>
                       <td>{formatWeek(row.week, language)}</td>
-                      <td>{displayVirusLabel(row.virus, language)}</td>
-                      <td>{row.region === "National" ? t.regionNational : row.region}</td>
                       <td>{Number.isFinite(row.cases) ? Number(row.cases).toLocaleString() : "–"}</td>
+                      <td>{row.iliRate?.toLocaleString(language, { maximumFractionDigits: 2 }) ?? "–"}</td>
+                      <td>{row.ariCases?.toLocaleString(language) ?? "–"}</td>
+                      <td>{row.ariRate?.toLocaleString(language, { maximumFractionDigits: 2 }) ?? "–"}</td>
                       <td>{Number.isFinite(row.sariAdmissions) ? Number(row.sariAdmissions).toLocaleString() : "–"}</td>
                       <td>{Number.isFinite(row.sariIcu) ? Number(row.sariIcu).toLocaleString() : "–"}</td>
                       <td>
@@ -2546,7 +2563,7 @@ export function App() {
                   ))
                 ) : (
                   <tr>
-                    <td colSpan={7}>{t.tableNoData}</td>
+                    <td colSpan={8}>{t.tableNoData}</td>
                   </tr>
                 )}
               </tbody>
@@ -2645,10 +2662,13 @@ export function App() {
 
       <footer className="dashboard-footer" aria-label={t.coverageAria}>
         <div className="footer-strip" role="status" aria-live="polite">
-          <span className={`footer-chip source ${sourceChipTone}`}>
-            {sourceLabel}
-            {isDataLoading ? ` (${t.sourceLoading})` : ""}
-          </span>
+          {dataSource.source === "nngyk_all" ? (
+            <a className="footer-chip source live" href={ONI_REPORTS_URL} target="_blank" rel="noreferrer">{t.sourceLive}</a>
+          ) : (
+            <span className="footer-chip source sample">
+              {t.sourceFallback}{isDataLoading ? ` (${t.sourceLoading})` : ""}
+            </span>
+          )}
           <span className="footer-chip">
             {t.coverageNngyk}: {iliLatestWeekLabel}
           </span>

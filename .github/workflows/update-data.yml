@@ -17,7 +17,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       PYTHONDONTWRITEBYTECODE: "1"
-      NNGYK_SSL_NO_VERIFY: "1"
 
     steps:
       - name: Checkout
@@ -56,11 +55,11 @@ jobs:
           }
 
           run_updater() {
-            python nngyk_agent.py --once --incremental
+            python nngyk_agent.py --once
           }
 
           commit_changes() {
-            git add -A nngyk_all.json nngyk_seen.json erviss_data wastewater.json
+            git add -A nngyk_all.json erviss_data wastewater.json
 
             if git diff --cached --quiet; then
               echo "No data changes to commit."
