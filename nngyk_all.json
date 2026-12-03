@@ -13229,6 +13229,22 @@
       "virology": {
         "detections": [
           {
+            "virus": "Influenza A(H1N1pdm09)",
+            "detections": 12
+          },
+          {
+            "virus": "Influenza A(H3)",
+            "detections": 0
+          },
+          {
+            "virus": "Influenza A(NT)",
+            "detections": 0
+          },
+          {
+            "virus": "Influenza B",
+            "detections": 1
+          },
+          {
             "virus": "RSV",
             "detections": 0
           },
@@ -13239,6 +13255,10 @@
         ],
         "positivity": [
           {
+            "virus": "Influenza",
+            "positivity": 7.3
+          },
+          {
             "virus": "RSV",
             "positivity": 0.0
           },
@@ -13248,6 +13268,7 @@
           }
         ],
         "tests": {
+          "Influenza": 179,
           "RSV": 179,
           "SARS-CoV-2": 179
         }
@@ -13269,7 +13290,8 @@
           "sari_detections": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-47-het.html",
           "ili": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-47-het.html",
           "ili_age_rates_per_100k": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-47-het.html",
-          "lab:RSV": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-47-het.html"
+          "lab:RSV": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-47-het.html",
+          "lab:Influenza": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-47-het.html"
         }
       }
     }
