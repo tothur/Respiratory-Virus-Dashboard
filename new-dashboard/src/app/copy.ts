@@ -3,7 +3,7 @@ export type Page = "overview" | "hungary" | "eu";
 
 export const copy = {
   en: {
-    brand: "Respiratory Virus Dashboard", overview: "Overview", hungary: "Hungary", eu: "EU/EEA", nav: "Dashboard pages", onPage: "On this page",
+    brand: "Virus Dashboard", overview: "Overview", hungary: "Hungary", eu: "EU/EEA", nav: "Dashboard pages", onPage: "On this page",
     overviewTitle: "Respiratory viruses this week",
     hungaryTitle: "Respiratory surveillance in Hungary", hungaryNote: "Doctor consultations, hospital admissions and sentinel testing from the ONI weekly reports.",
     euTitle: "Respiratory surveillance in the EU/EEA", euNote: "Influenza, RSV and SARS-CoV-2 testing in sentinel hospitals, as reported to ECDC ERVISS.",
@@ -50,11 +50,11 @@ export const copy = {
     belowDetectionLimit: "At or below detection limit",
     wastewaterTrend: "Virus concentrations in wastewater", wastewaterLatest: "Latest national concentrations", wastewaterSource: "ONI wastewater report",
     sources: "Sources", oni: "ONI weekly reports", erviss: "ECDC ERVISS",
-    footerCredit: "Made by András Tóth using ChatGPT and Claude.", dataUpdated: "Data updated",
+    footerCredit: "Made by András Tóth using ChatGPT and Claude.", dataUpdated: "Data updated", switchTo: "Switch to",
     ascending: "oldest first", descending: "latest first", sortWeek: "Sort by week",
   },
   hu: {
-    brand: "Légúti vírusmonitor", overview: "Áttekintés", hungary: "Magyarország", eu: "EU/EGT", nav: "A dashboard oldalai", onPage: "Ezen az oldalon",
+    brand: "Vírus Dashboard", overview: "Áttekintés", hungary: "Magyarország", eu: "EU/EGT", nav: "A dashboard oldalai", onPage: "Ezen az oldalon",
     overviewTitle: "Légúti vírusok a héten",
     hungaryTitle: "Légúti járványhelyzet Magyarországon", hungaryNote: "Orvoshoz fordulások, kórházi felvételek és sentinel laborvizsgálatok az ONI heti jelentései alapján.",
     euTitle: "Légúti járványhelyzet az EU/EGT-ben", euNote: "Kórházi sentinel influenza-, RSV- és SARS-CoV-2-vizsgálatok az ECDC ERVISS adatai alapján.",
@@ -101,7 +101,7 @@ export const copy = {
     belowDetectionLimit: "Kimutatási határon vagy alatta",
     wastewaterTrend: "Víruskoncentráció a szennyvízben", wastewaterLatest: "Legfrissebb országos koncentrációk", wastewaterSource: "ONI szennyvízjelentés",
     sources: "Források", oni: "ONI heti jelentések", erviss: "ECDC ERVISS",
-    footerCredit: "Készítette Tóth András a ChatGPT és a Claude segítségével.", dataUpdated: "Adatfrissítés",
+    footerCredit: "Készítette Tóth András a ChatGPT és a Claude segítségével.", dataUpdated: "Adatfrissítés", switchTo: "Váltás erre",
     ascending: "legrégebbi elöl", descending: "legfrissebb elöl", sortWeek: "Rendezés hét szerint",
   },
 };

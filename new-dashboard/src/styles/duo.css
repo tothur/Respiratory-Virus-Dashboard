@@ -36,7 +36,7 @@
 }
 :root[data-form-factor] .main-nav { display: none; }
 :root[data-form-factor] .language-switch button { min-height: 38px; min-width: 40px; }
-:root[data-form-factor] .theme-control select { min-height: 44px; }
+:root[data-form-factor] .theme-cycle-button { min-height: 38px; min-width: 44px; }
 
 /* ---------- Tab bar ---------- */
 .duo-tab-bar { display: none; }

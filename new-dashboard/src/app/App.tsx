@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState, type MouseEvent } from "react";
 import { buildDashboardSnapshot, createBundledDataSource, type DashboardDataSource } from "../data/adapter";
 import { loadRuntimeDataSource } from "../data/runtime-source";
 import { copy, type Language, type Page } from "./copy";
-import { clinicalWeeks, dateLabel, ERVISS_URL, ONI_URL, weekPeriod } from "./dashboard-data";
+import { clinicalWeeks, dateLabel, ERVISS_URL, ONI_URL, shortWeekPeriod } from "./dashboard-data";
 import { EuPage, HungaryPage, OverviewPage, type PageProps, type SeasonData } from "./Pages";
 import { useFormFactor } from "./formFactor";
 
@@ -147,6 +147,9 @@ export function App() {
   const data: PageProps | null = snapshot ? { snapshot, rows, previous, labels: t, language, dark, compact } : null;
   const huWeek = rows[rows.length - 1]?.week ?? null;
   const euWeek = snapshot?.euVirology.latestWeek ?? null;
+  const footerWeek = route.page === "eu" ? euWeek : huWeek;
+  const nextTheme: Theme = theme === "light" ? "dark" : theme === "dark" ? "system" : "light";
+  const themeLabel = (mode: Theme) => (mode === "light" ? t.light : mode === "dark" ? t.dark : t.system);
   const selectedTitle = route.page === "overview" ? t.overviewTitle : route.page === "hungary" ? t.hungaryTitle : t.euTitle;
   const selectedNote = route.page === "overview" ? null : route.page === "hungary" ? t.hungaryNote : t.euNote;
 
@@ -158,9 +161,6 @@ export function App() {
   const heading = <header className={`page-heading ${route.page === "overview" ? "overview-heading" : "detail-heading"}`}>
     <div><h1>{selectedTitle}</h1>{selectedNote ? <p>{selectedNote}</p> : null}</div>
     <div className="heading-meta">
-      {snapshot && (route.page === "eu" ? euWeek != null : huWeek != null) ? <p className="period-line">
-        <span className="as-of">{t.latestData}</span>{weekPeriod(snapshot.selectedYear, route.page === "eu" ? euWeek : huWeek, language)}
-      </p> : null}
       <label className="season-control"><span>{t.season}</span>
         <select id="year-select" value={snapshot?.selectedYear ?? ""} disabled={!ready} onChange={(event) => {
           const next = Number(event.target.value);
@@ -183,15 +183,23 @@ export function App() {
           {pages.map((page) => <a key={page} href={`#/${page}`} aria-current={page === route.page ? "page" : undefined}>{t[page]}</a>)}
         </nav>
         <div className="masthead-controls">
-          <div className="segmented language-switch" role="group" aria-label={t.language}>
-            {(["en", "hu"] as const).map((value) => <button key={value} type="button" aria-pressed={language === value} onClick={() => {
-              setLanguage(value); save("rvd-lang", value); updateQuery("lang", value);
-            }}>{value.toUpperCase()}</button>)}
+          <div className="preferences-control">
+            <div className="segmented language-switch" role="group" aria-label={t.language}>
+              {(["en", "hu"] as const).map((value) => <button key={value} type="button" aria-pressed={language === value} onClick={() => {
+                setLanguage(value); save("rvd-lang", value); updateQuery("lang", value);
+              }}>{value.toUpperCase()}</button>)}
+            </div>
+            <span className="preferences-divider" aria-hidden="true" />
+            <button type="button" className="theme-cycle-button" onClick={() => { setTheme(nextTheme); save("rvd-theme", nextTheme); }}
+              aria-label={`${t.theme}: ${themeLabel(theme)}. ${t.switchTo}: ${themeLabel(nextTheme)}`}
+              title={`${t.theme}: ${themeLabel(theme)} → ${themeLabel(nextTheme)}`}>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                {theme === "light" ? <><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" /></>
+                  : theme === "dark" ? <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
+                  : <><rect x="3" y="4.5" width="18" height="12" rx="2" /><path d="M8.5 20h7M12 16.5V20" /></>}
+              </svg>
+            </button>
           </div>
-          <label className="theme-control"><span className="sr-only">{t.theme}</span><select id="theme-select" value={theme} onChange={(event) => {
-            const next = event.target.value as Theme;
-            setTheme(next); save("rvd-theme", next);
-          }}><option value="system">{t.system}</option><option value="light">{t.light}</option><option value="dark">{t.dark}</option></select></label>
         </div>
       </div>
     </header>
@@ -214,6 +222,7 @@ export function App() {
           <a target="_blank" rel="noreferrer" href={ONI_URL}>{t.oni} ↗</a>
           <a target="_blank" rel="noreferrer" href={ERVISS_URL}>{t.erviss} ↗</a>
         </nav>
+        {snapshot && footerWeek != null ? <span className="footer-latest">{t.latestData}: {shortWeekPeriod(snapshot.selectedYear, footerWeek, language)}</span> : null}
         <span className="footer-updated">{t.dataUpdated}: <time dateTime={source?.updatedAt ?? undefined}>{dateLabel(source?.updatedAt, language)}</time></span>
       </footer>
     </main>
