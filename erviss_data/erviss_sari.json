@@ -1,6 +1,6 @@
 {
   "source": "https://raw.githubusercontent.com/EU-ECDC/Respiratory_viruses_weekly_data/main/data/SARITestsDetectionsPositivity.csv",
-  "generated_at": "2026-12-03T10:39:43.060156+00:00",
+  "generated_at": "2026-12-03T12:51:20.740514+00:00",
   "region": "EU/EEA",
   "latest_year": 2026,
   "latest_week": 47,
@@ -59,7 +59,31 @@
       "year": 2026,
       "week": 47,
       "virus": "RSV",
-      "detections": 58
+      "detections": 29
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 47,
+      "virus": "RSV untyped",
+      "detections": 24
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 47,
+      "virus": "RSV-A",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 47,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -115,7 +139,31 @@
       "year": 2026,
       "week": 46,
       "virus": "RSV",
-      "detections": 68
+      "detections": 34
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 46,
+      "virus": "RSV untyped",
+      "detections": 12
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 46,
+      "virus": "RSV-A",
+      "detections": 12
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 46,
+      "virus": "RSV-B",
+      "detections": 10
     },
     {
       "dataset": "ERVISS",
@@ -179,7 +227,31 @@
       "year": 2026,
       "week": 45,
       "virus": "RSV",
-      "detections": 56
+      "detections": 28
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 45,
+      "virus": "RSV untyped",
+      "detections": 16
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 45,
+      "virus": "RSV-A",
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 45,
+      "virus": "RSV-B",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -243,7 +315,31 @@
       "year": 2026,
       "week": 44,
       "virus": "RSV",
-      "detections": 52
+      "detections": 26
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 44,
+      "virus": "RSV untyped",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 44,
+      "virus": "RSV-A",
+      "detections": 10
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 44,
+      "virus": "RSV-B",
+      "detections": 12
     },
     {
       "dataset": "ERVISS",
@@ -307,7 +403,31 @@
       "year": 2026,
       "week": 43,
       "virus": "RSV",
-      "detections": 52
+      "detections": 26
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 43,
+      "virus": "RSV untyped",
+      "detections": 8
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 43,
+      "virus": "RSV-A",
+      "detections": 10
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 43,
+      "virus": "RSV-B",
+      "detections": 8
     },
     {
       "dataset": "ERVISS",
@@ -363,7 +483,31 @@
       "year": 2026,
       "week": 42,
       "virus": "RSV",
-      "detections": 28
+      "detections": 14
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 42,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 42,
+      "virus": "RSV-A",
+      "detections": 9
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 42,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -419,7 +563,31 @@
       "year": 2026,
       "week": 41,
       "virus": "RSV",
-      "detections": 22
+      "detections": 11
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 41,
+      "virus": "RSV untyped",
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 41,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 41,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -483,7 +651,31 @@
       "year": 2026,
       "week": 40,
       "virus": "RSV",
-      "detections": 16
+      "detections": 8
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 40,
+      "virus": "RSV untyped",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 40,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 40,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -539,7 +731,31 @@
       "year": 2026,
       "week": 39,
       "virus": "RSV",
-      "detections": 6
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 39,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 39,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 39,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -603,7 +819,31 @@
       "year": 2026,
       "week": 38,
       "virus": "RSV",
-      "detections": 6
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 38,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 38,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 38,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -659,7 +899,15 @@
       "year": 2026,
       "week": 37,
       "virus": "RSV",
-      "detections": 2
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 37,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -731,7 +979,23 @@
       "year": 2026,
       "week": 36,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 36,
+      "virus": "RSV untyped",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 36,
+      "virus": "RSV-A",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -787,7 +1051,23 @@
       "year": 2026,
       "week": 35,
       "virus": "RSV",
-      "detections": 6
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 35,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 35,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -851,7 +1131,23 @@
       "year": 2026,
       "week": 34,
       "virus": "RSV",
-      "detections": 4
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 34,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 34,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -915,7 +1211,15 @@
       "year": 2026,
       "week": 33,
       "virus": "RSV",
-      "detections": 4
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 33,
+      "virus": "RSV untyped",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -1027,7 +1331,31 @@
       "year": 2026,
       "week": 31,
       "virus": "RSV",
-      "detections": 16
+      "detections": 8
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 31,
+      "virus": "RSV untyped",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 31,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 31,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -1075,7 +1403,31 @@
       "year": 2026,
       "week": 30,
       "virus": "RSV",
-      "detections": 6
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 30,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 30,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 30,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -1115,7 +1467,15 @@
       "year": 2026,
       "week": 29,
       "virus": "RSV",
-      "detections": 2
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 29,
+      "virus": "RSV untyped",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -1147,7 +1507,23 @@
       "year": 2026,
       "week": 28,
       "virus": "RSV",
-      "detections": 4
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 28,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 28,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -1179,7 +1555,31 @@
       "year": 2026,
       "week": 27,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 27,
+      "virus": "RSV untyped",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 27,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 27,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -1227,7 +1627,23 @@
       "year": 2026,
       "week": 26,
       "virus": "RSV",
-      "detections": 12
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 26,
+      "virus": "RSV untyped",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 26,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -1283,7 +1699,23 @@
       "year": 2026,
       "week": 25,
       "virus": "RSV",
-      "detections": 12
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 25,
+      "virus": "RSV untyped",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 25,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -1323,7 +1755,23 @@
       "year": 2026,
       "week": 24,
       "virus": "RSV",
-      "detections": 16
+      "detections": 8
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 24,
+      "virus": "RSV untyped",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 24,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -1379,7 +1827,23 @@
       "year": 2026,
       "week": 23,
       "virus": "RSV",
-      "detections": 28
+      "detections": 14
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 23,
+      "virus": "RSV untyped",
+      "detections": 13
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 23,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -1435,7 +1899,23 @@
       "year": 2026,
       "week": 22,
       "virus": "RSV",
-      "detections": 58
+      "detections": 29
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 22,
+      "virus": "RSV untyped",
+      "detections": 27
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 22,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -1491,7 +1971,23 @@
       "year": 2026,
       "week": 21,
       "virus": "RSV",
-      "detections": 88
+      "detections": 44
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 21,
+      "virus": "RSV untyped",
+      "detections": 41
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 21,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -1555,7 +2051,23 @@
       "year": 2026,
       "week": 20,
       "virus": "RSV",
-      "detections": 98
+      "detections": 49
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 20,
+      "virus": "RSV untyped",
+      "detections": 48
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 20,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -1603,7 +2115,23 @@
       "year": 2026,
       "week": 19,
       "virus": "RSV",
-      "detections": 154
+      "detections": 77
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 19,
+      "virus": "RSV untyped",
+      "detections": 73
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 19,
+      "virus": "RSV-B",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -1675,7 +2203,31 @@
       "year": 2026,
       "week": 18,
       "virus": "RSV",
-      "detections": 268
+      "detections": 134
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 18,
+      "virus": "RSV untyped",
+      "detections": 124
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 18,
+      "virus": "RSV-A",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 18,
+      "virus": "RSV-B",
+      "detections": 7
     },
     {
       "dataset": "ERVISS",
@@ -1739,7 +2291,31 @@
       "year": 2026,
       "week": 17,
       "virus": "RSV",
-      "detections": 308
+      "detections": 154
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 17,
+      "virus": "RSV untyped",
+      "detections": 142
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 17,
+      "virus": "RSV-A",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 17,
+      "virus": "RSV-B",
+      "detections": 8
     },
     {
       "dataset": "ERVISS",
@@ -1803,7 +2379,31 @@
       "year": 2026,
       "week": 16,
       "virus": "RSV",
-      "detections": 372
+      "detections": 186
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 16,
+      "virus": "RSV untyped",
+      "detections": 177
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 16,
+      "virus": "RSV-A",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 16,
+      "virus": "RSV-B",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -1867,7 +2467,31 @@
       "year": 2026,
       "week": 15,
       "virus": "RSV",
-      "detections": 574
+      "detections": 287
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 15,
+      "virus": "RSV untyped",
+      "detections": 271
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 15,
+      "virus": "RSV-A",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 15,
+      "virus": "RSV-B",
+      "detections": 11
     },
     {
       "dataset": "ERVISS",
@@ -1923,7 +2547,31 @@
       "year": 2026,
       "week": 14,
       "virus": "RSV",
-      "detections": 700
+      "detections": 350
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 14,
+      "virus": "RSV untyped",
+      "detections": 324
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 14,
+      "virus": "RSV-A",
+      "detections": 7
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 14,
+      "virus": "RSV-B",
+      "detections": 19
     },
     {
       "dataset": "ERVISS",
@@ -1987,7 +2635,31 @@
       "year": 2026,
       "week": 13,
       "virus": "RSV",
-      "detections": 962
+      "detections": 481
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 13,
+      "virus": "RSV untyped",
+      "detections": 453
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 13,
+      "virus": "RSV-A",
+      "detections": 16
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 13,
+      "virus": "RSV-B",
+      "detections": 12
     },
     {
       "dataset": "ERVISS",
@@ -2051,7 +2723,31 @@
       "year": 2026,
       "week": 12,
       "virus": "RSV",
-      "detections": 1058
+      "detections": 529
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 12,
+      "virus": "RSV untyped",
+      "detections": 501
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 12,
+      "virus": "RSV-A",
+      "detections": 11
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 12,
+      "virus": "RSV-B",
+      "detections": 17
     },
     {
       "dataset": "ERVISS",
@@ -2115,7 +2811,31 @@
       "year": 2026,
       "week": 11,
       "virus": "RSV",
-      "detections": 1106
+      "detections": 553
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 11,
+      "virus": "RSV untyped",
+      "detections": 511
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 11,
+      "virus": "RSV-A",
+      "detections": 19
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 11,
+      "virus": "RSV-B",
+      "detections": 23
     },
     {
       "dataset": "ERVISS",
@@ -2187,7 +2907,31 @@
       "year": 2026,
       "week": 10,
       "virus": "RSV",
-      "detections": 1294
+      "detections": 647
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 10,
+      "virus": "RSV untyped",
+      "detections": 609
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 10,
+      "virus": "RSV-A",
+      "detections": 13
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 10,
+      "virus": "RSV-B",
+      "detections": 25
     },
     {
       "dataset": "ERVISS",
@@ -2251,7 +2995,31 @@
       "year": 2026,
       "week": 9,
       "virus": "RSV",
-      "detections": 1530
+      "detections": 765
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 9,
+      "virus": "RSV untyped",
+      "detections": 705
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 9,
+      "virus": "RSV-A",
+      "detections": 27
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 9,
+      "virus": "RSV-B",
+      "detections": 33
     },
     {
       "dataset": "ERVISS",
@@ -2315,7 +3083,31 @@
       "year": 2026,
       "week": 8,
       "virus": "RSV",
-      "detections": 1380
+      "detections": 690
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 8,
+      "virus": "RSV untyped",
+      "detections": 622
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 8,
+      "virus": "RSV-A",
+      "detections": 37
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 8,
+      "virus": "RSV-B",
+      "detections": 31
     },
     {
       "dataset": "ERVISS",
@@ -2379,7 +3171,31 @@
       "year": 2026,
       "week": 7,
       "virus": "RSV",
-      "detections": 1418
+      "detections": 709
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 7,
+      "virus": "RSV untyped",
+      "detections": 617
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 7,
+      "virus": "RSV-A",
+      "detections": 39
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 7,
+      "virus": "RSV-B",
+      "detections": 53
     },
     {
       "dataset": "ERVISS",
@@ -2443,7 +3259,31 @@
       "year": 2026,
       "week": 6,
       "virus": "RSV",
-      "detections": 1216
+      "detections": 608
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 6,
+      "virus": "RSV untyped",
+      "detections": 496
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 6,
+      "virus": "RSV-A",
+      "detections": 58
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 6,
+      "virus": "RSV-B",
+      "detections": 54
     },
     {
       "dataset": "ERVISS",
@@ -2515,7 +3355,31 @@
       "year": 2026,
       "week": 5,
       "virus": "RSV",
-      "detections": 1164
+      "detections": 582
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 5,
+      "virus": "RSV untyped",
+      "detections": 428
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 5,
+      "virus": "RSV-A",
+      "detections": 79
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 5,
+      "virus": "RSV-B",
+      "detections": 75
     },
     {
       "dataset": "ERVISS",
@@ -2579,7 +3443,31 @@
       "year": 2026,
       "week": 4,
       "virus": "RSV",
-      "detections": 1140
+      "detections": 570
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 4,
+      "virus": "RSV untyped",
+      "detections": 424
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 4,
+      "virus": "RSV-A",
+      "detections": 77
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 4,
+      "virus": "RSV-B",
+      "detections": 69
     },
     {
       "dataset": "ERVISS",
@@ -2643,7 +3531,31 @@
       "year": 2026,
       "week": 3,
       "virus": "RSV",
-      "detections": 894
+      "detections": 447
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 3,
+      "virus": "RSV untyped",
+      "detections": 280
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 3,
+      "virus": "RSV-A",
+      "detections": 80
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 3,
+      "virus": "RSV-B",
+      "detections": 87
     },
     {
       "dataset": "ERVISS",
@@ -2707,7 +3619,31 @@
       "year": 2026,
       "week": 2,
       "virus": "RSV",
-      "detections": 706
+      "detections": 353
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 2,
+      "virus": "RSV untyped",
+      "detections": 240
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 2,
+      "virus": "RSV-A",
+      "detections": 53
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 2,
+      "virus": "RSV-B",
+      "detections": 60
     },
     {
       "dataset": "ERVISS",
@@ -2771,7 +3707,31 @@
       "year": 2026,
       "week": 1,
       "virus": "RSV",
-      "detections": 800
+      "detections": 400
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 1,
+      "virus": "RSV untyped",
+      "detections": 222
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 1,
+      "virus": "RSV-A",
+      "detections": 93
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 1,
+      "virus": "RSV-B",
+      "detections": 85
     },
     {
       "dataset": "ERVISS",
@@ -2835,7 +3795,31 @@
       "year": 2025,
       "week": 52,
       "virus": "RSV",
-      "detections": 798
+      "detections": 399
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 52,
+      "virus": "RSV untyped",
+      "detections": 230
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 52,
+      "virus": "RSV-A",
+      "detections": 91
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 52,
+      "virus": "RSV-B",
+      "detections": 78
     },
     {
       "dataset": "ERVISS",
@@ -2899,7 +3883,31 @@
       "year": 2025,
       "week": 51,
       "virus": "RSV",
-      "detections": 678
+      "detections": 339
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 51,
+      "virus": "RSV untyped",
+      "detections": 172
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 51,
+      "virus": "RSV-A",
+      "detections": 93
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 51,
+      "virus": "RSV-B",
+      "detections": 74
     },
     {
       "dataset": "ERVISS",
@@ -2963,7 +3971,31 @@
       "year": 2025,
       "week": 50,
       "virus": "RSV",
-      "detections": 590
+      "detections": 295
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 50,
+      "virus": "RSV untyped",
+      "detections": 135
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 50,
+      "virus": "RSV-A",
+      "detections": 102
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 50,
+      "virus": "RSV-B",
+      "detections": 58
     },
     {
       "dataset": "ERVISS",
@@ -3027,7 +4059,31 @@
       "year": 2025,
       "week": 49,
       "virus": "RSV",
-      "detections": 466
+      "detections": 233
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 49,
+      "virus": "RSV untyped",
+      "detections": 99
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 49,
+      "virus": "RSV-A",
+      "detections": 82
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 49,
+      "virus": "RSV-B",
+      "detections": 52
     },
     {
       "dataset": "ERVISS",
@@ -3099,7 +4155,31 @@
       "year": 2025,
       "week": 48,
       "virus": "RSV",
-      "detections": 328
+      "detections": 164
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 48,
+      "virus": "RSV untyped",
+      "detections": 75
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 48,
+      "virus": "RSV-A",
+      "detections": 55
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 48,
+      "virus": "RSV-B",
+      "detections": 34
     },
     {
       "dataset": "ERVISS",
@@ -3163,7 +4243,31 @@
       "year": 2025,
       "week": 47,
       "virus": "RSV",
-      "detections": 198
+      "detections": 99
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 47,
+      "virus": "RSV untyped",
+      "detections": 43
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 47,
+      "virus": "RSV-A",
+      "detections": 33
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 47,
+      "virus": "RSV-B",
+      "detections": 23
     },
     {
       "dataset": "ERVISS",
@@ -3227,7 +4331,31 @@
       "year": 2025,
       "week": 46,
       "virus": "RSV",
-      "detections": 190
+      "detections": 95
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 46,
+      "virus": "RSV untyped",
+      "detections": 46
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 46,
+      "virus": "RSV-A",
+      "detections": 33
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 46,
+      "virus": "RSV-B",
+      "detections": 16
     },
     {
       "dataset": "ERVISS",
@@ -3291,7 +4419,31 @@
       "year": 2025,
       "week": 45,
       "virus": "RSV",
-      "detections": 120
+      "detections": 60
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 45,
+      "virus": "RSV untyped",
+      "detections": 32
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 45,
+      "virus": "RSV-A",
+      "detections": 13
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 45,
+      "virus": "RSV-B",
+      "detections": 15
     },
     {
       "dataset": "ERVISS",
@@ -3347,7 +4499,31 @@
       "year": 2025,
       "week": 44,
       "virus": "RSV",
-      "detections": 90
+      "detections": 45
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 44,
+      "virus": "RSV untyped",
+      "detections": 26
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 44,
+      "virus": "RSV-A",
+      "detections": 9
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 44,
+      "virus": "RSV-B",
+      "detections": 10
     },
     {
       "dataset": "ERVISS",
@@ -3419,7 +4595,31 @@
       "year": 2025,
       "week": 43,
       "virus": "RSV",
-      "detections": 78
+      "detections": 39
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 43,
+      "virus": "RSV untyped",
+      "detections": 28
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 43,
+      "virus": "RSV-A",
+      "detections": 7
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 43,
+      "virus": "RSV-B",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -3483,7 +4683,31 @@
       "year": 2025,
       "week": 42,
       "virus": "RSV",
-      "detections": 50
+      "detections": 25
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 42,
+      "virus": "RSV untyped",
+      "detections": 20
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 42,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 42,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -3547,7 +4771,23 @@
       "year": 2025,
       "week": 41,
       "virus": "RSV",
-      "detections": 20
+      "detections": 10
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 41,
+      "virus": "RSV untyped",
+      "detections": 8
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 41,
+      "virus": "RSV-A",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -3603,7 +4843,31 @@
       "year": 2025,
       "week": 40,
       "virus": "RSV",
-      "detections": 30
+      "detections": 15
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 40,
+      "virus": "RSV untyped",
+      "detections": 9
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 40,
+      "virus": "RSV-A",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 40,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -3659,7 +4923,31 @@
       "year": 2025,
       "week": 39,
       "virus": "RSV",
-      "detections": 18
+      "detections": 9
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 39,
+      "virus": "RSV untyped",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 39,
+      "virus": "RSV-A",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 39,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -3715,7 +5003,23 @@
       "year": 2025,
       "week": 38,
       "virus": "RSV",
-      "detections": 12
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 38,
+      "virus": "RSV untyped",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 38,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -3771,7 +5075,23 @@
       "year": 2025,
       "week": 37,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 37,
+      "virus": "RSV untyped",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 37,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -3835,7 +5155,23 @@
       "year": 2025,
       "week": 36,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 36,
+      "virus": "RSV untyped",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 36,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -3891,7 +5227,15 @@
       "year": 2025,
       "week": 35,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 35,
+      "virus": "RSV untyped",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -3947,7 +5291,15 @@
       "year": 2025,
       "week": 34,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 34,
+      "virus": "RSV untyped",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -4011,7 +5363,23 @@
       "year": 2025,
       "week": 33,
       "virus": "RSV",
-      "detections": 6
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 33,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 33,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -4067,7 +5435,15 @@
       "year": 2025,
       "week": 32,
       "virus": "RSV",
-      "detections": 12
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 32,
+      "virus": "RSV untyped",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -4115,7 +5491,15 @@
       "year": 2025,
       "week": 31,
       "virus": "RSV",
-      "detections": 2
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 31,
+      "virus": "RSV untyped",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -4171,7 +5555,23 @@
       "year": 2025,
       "week": 30,
       "virus": "RSV",
-      "detections": 18
+      "detections": 9
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 30,
+      "virus": "RSV untyped",
+      "detections": 7
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 30,
+      "virus": "RSV-A",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -4235,7 +5635,15 @@
       "year": 2025,
       "week": 29,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 29,
+      "virus": "RSV untyped",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -4363,7 +5771,31 @@
       "year": 2025,
       "week": 27,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 27,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 27,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 27,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -4427,7 +5859,31 @@
       "year": 2025,
       "week": 26,
       "virus": "RSV",
-      "detections": 38
+      "detections": 19
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 26,
+      "virus": "RSV untyped",
+      "detections": 14
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 26,
+      "virus": "RSV-A",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 26,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -4491,7 +5947,31 @@
       "year": 2025,
       "week": 25,
       "virus": "RSV",
-      "detections": 22
+      "detections": 11
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 25,
+      "virus": "RSV untyped",
+      "detections": 9
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 25,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 25,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -4555,7 +6035,31 @@
       "year": 2025,
       "week": 24,
       "virus": "RSV",
-      "detections": 50
+      "detections": 25
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 24,
+      "virus": "RSV untyped",
+      "detections": 23
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 24,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 24,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -4611,7 +6115,23 @@
       "year": 2025,
       "week": 23,
       "virus": "RSV",
-      "detections": 42
+      "detections": 21
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 23,
+      "virus": "RSV untyped",
+      "detections": 20
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 23,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -4675,7 +6195,31 @@
       "year": 2025,
       "week": 22,
       "virus": "RSV",
-      "detections": 78
+      "detections": 39
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 22,
+      "virus": "RSV untyped",
+      "detections": 33
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 22,
+      "virus": "RSV-A",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 22,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -4739,7 +6283,31 @@
       "year": 2025,
       "week": 21,
       "virus": "RSV",
-      "detections": 76
+      "detections": 38
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 21,
+      "virus": "RSV untyped",
+      "detections": 30
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 21,
+      "virus": "RSV-A",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 21,
+      "virus": "RSV-B",
+      "detections": 5
     },
     {
       "dataset": "ERVISS",
@@ -4803,7 +6371,15 @@
       "year": 2025,
       "week": 20,
       "virus": "RSV",
-      "detections": 112
+      "detections": 56
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 20,
+      "virus": "RSV untyped",
+      "detections": 56
     },
     {
       "dataset": "ERVISS",
@@ -4875,7 +6451,31 @@
       "year": 2025,
       "week": 19,
       "virus": "RSV",
-      "detections": 130
+      "detections": 65
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 19,
+      "virus": "RSV untyped",
+      "detections": 60
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 19,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 19,
+      "virus": "RSV-B",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -4939,7 +6539,31 @@
       "year": 2025,
       "week": 18,
       "virus": "RSV",
-      "detections": 178
+      "detections": 89
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 18,
+      "virus": "RSV untyped",
+      "detections": 82
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 18,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 18,
+      "virus": "RSV-B",
+      "detections": 5
     },
     {
       "dataset": "ERVISS",
@@ -5011,7 +6635,31 @@
       "year": 2025,
       "week": 17,
       "virus": "RSV",
-      "detections": 240
+      "detections": 120
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 17,
+      "virus": "RSV untyped",
+      "detections": 109
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 17,
+      "virus": "RSV-A",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 17,
+      "virus": "RSV-B",
+      "detections": 8
     },
     {
       "dataset": "ERVISS",
@@ -5083,7 +6731,31 @@
       "year": 2025,
       "week": 16,
       "virus": "RSV",
-      "detections": 312
+      "detections": 156
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 16,
+      "virus": "RSV untyped",
+      "detections": 144
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 16,
+      "virus": "RSV-A",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 16,
+      "virus": "RSV-B",
+      "detections": 9
     },
     {
       "dataset": "ERVISS",
@@ -5155,7 +6827,31 @@
       "year": 2025,
       "week": 15,
       "virus": "RSV",
-      "detections": 488
+      "detections": 244
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 15,
+      "virus": "RSV untyped",
+      "detections": 229
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 15,
+      "virus": "RSV-A",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 15,
+      "virus": "RSV-B",
+      "detections": 10
     },
     {
       "dataset": "ERVISS",
@@ -5227,7 +6923,31 @@
       "year": 2025,
       "week": 14,
       "virus": "RSV",
-      "detections": 522
+      "detections": 261
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 14,
+      "virus": "RSV untyped",
+      "detections": 235
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 14,
+      "virus": "RSV-A",
+      "detections": 8
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 14,
+      "virus": "RSV-B",
+      "detections": 18
     },
     {
       "dataset": "ERVISS",
@@ -5299,7 +7019,31 @@
       "year": 2025,
       "week": 13,
       "virus": "RSV",
-      "detections": 554
+      "detections": 277
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 13,
+      "virus": "RSV untyped",
+      "detections": 251
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 13,
+      "virus": "RSV-A",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 13,
+      "virus": "RSV-B",
+      "detections": 21
     },
     {
       "dataset": "ERVISS",
@@ -5371,7 +7115,31 @@
       "year": 2025,
       "week": 12,
       "virus": "RSV",
-      "detections": 572
+      "detections": 286
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 12,
+      "virus": "RSV untyped",
+      "detections": 251
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 12,
+      "virus": "RSV-A",
+      "detections": 12
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 12,
+      "virus": "RSV-B",
+      "detections": 23
     },
     {
       "dataset": "ERVISS",
@@ -5443,7 +7211,31 @@
       "year": 2025,
       "week": 11,
       "virus": "RSV",
-      "detections": 724
+      "detections": 362
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 11,
+      "virus": "RSV untyped",
+      "detections": 330
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 11,
+      "virus": "RSV-A",
+      "detections": 7
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 11,
+      "virus": "RSV-B",
+      "detections": 25
     },
     {
       "dataset": "ERVISS",
@@ -5515,7 +7307,31 @@
       "year": 2025,
       "week": 10,
       "virus": "RSV",
-      "detections": 876
+      "detections": 438
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 10,
+      "virus": "RSV untyped",
+      "detections": 400
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 10,
+      "virus": "RSV-A",
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 10,
+      "virus": "RSV-B",
+      "detections": 32
     },
     {
       "dataset": "ERVISS",
@@ -5587,7 +7403,31 @@
       "year": 2025,
       "week": 9,
       "virus": "RSV",
-      "detections": 964
+      "detections": 482
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 9,
+      "virus": "RSV untyped",
+      "detections": 444
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 9,
+      "virus": "RSV-A",
+      "detections": 19
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 9,
+      "virus": "RSV-B",
+      "detections": 19
     },
     {
       "dataset": "ERVISS",
@@ -5659,7 +7499,31 @@
       "year": 2025,
       "week": 8,
       "virus": "RSV",
-      "detections": 940
+      "detections": 470
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 8,
+      "virus": "RSV untyped",
+      "detections": 428
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 8,
+      "virus": "RSV-A",
+      "detections": 14
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 8,
+      "virus": "RSV-B",
+      "detections": 28
     },
     {
       "dataset": "ERVISS",
@@ -5731,7 +7595,31 @@
       "year": 2025,
       "week": 7,
       "virus": "RSV",
-      "detections": 888
+      "detections": 444
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 7,
+      "virus": "RSV untyped",
+      "detections": 388
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 7,
+      "virus": "RSV-A",
+      "detections": 20
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 7,
+      "virus": "RSV-B",
+      "detections": 36
     },
     {
       "dataset": "ERVISS",
@@ -5803,7 +7691,31 @@
       "year": 2025,
       "week": 6,
       "virus": "RSV",
-      "detections": 898
+      "detections": 449
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 6,
+      "virus": "RSV untyped",
+      "detections": 380
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 6,
+      "virus": "RSV-A",
+      "detections": 28
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 6,
+      "virus": "RSV-B",
+      "detections": 41
     },
     {
       "dataset": "ERVISS",
@@ -5875,7 +7787,31 @@
       "year": 2025,
       "week": 5,
       "virus": "RSV",
-      "detections": 986
+      "detections": 493
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 5,
+      "virus": "RSV untyped",
+      "detections": 395
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 5,
+      "virus": "RSV-A",
+      "detections": 35
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 5,
+      "virus": "RSV-B",
+      "detections": 63
     },
     {
       "dataset": "ERVISS",
@@ -5947,7 +7883,31 @@
       "year": 2025,
       "week": 4,
       "virus": "RSV",
-      "detections": 1052
+      "detections": 526
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 4,
+      "virus": "RSV untyped",
+      "detections": 431
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 4,
+      "virus": "RSV-A",
+      "detections": 38
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 4,
+      "virus": "RSV-B",
+      "detections": 57
     },
     {
       "dataset": "ERVISS",
@@ -6019,7 +7979,31 @@
       "year": 2025,
       "week": 3,
       "virus": "RSV",
-      "detections": 942
+      "detections": 471
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 3,
+      "virus": "RSV untyped",
+      "detections": 357
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 3,
+      "virus": "RSV-A",
+      "detections": 48
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 3,
+      "virus": "RSV-B",
+      "detections": 66
     },
     {
       "dataset": "ERVISS",
@@ -6091,7 +8075,31 @@
       "year": 2025,
       "week": 2,
       "virus": "RSV",
-      "detections": 732
+      "detections": 366
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 2,
+      "virus": "RSV untyped",
+      "detections": 238
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 2,
+      "virus": "RSV-A",
+      "detections": 66
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 2,
+      "virus": "RSV-B",
+      "detections": 62
     },
     {
       "dataset": "ERVISS",
@@ -6163,7 +8171,31 @@
       "year": 2025,
       "week": 1,
       "virus": "RSV",
-      "detections": 958
+      "detections": 479
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 1,
+      "virus": "RSV untyped",
+      "detections": 334
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 1,
+      "virus": "RSV-A",
+      "detections": 75
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2025,
+      "week": 1,
+      "virus": "RSV-B",
+      "detections": 70
     },
     {
       "dataset": "ERVISS",
@@ -6235,7 +8267,31 @@
       "year": 2024,
       "week": 52,
       "virus": "RSV",
-      "detections": 884
+      "detections": 442
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 52,
+      "virus": "RSV untyped",
+      "detections": 296
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 52,
+      "virus": "RSV-A",
+      "detections": 66
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 52,
+      "virus": "RSV-B",
+      "detections": 80
     },
     {
       "dataset": "ERVISS",
@@ -6307,7 +8363,31 @@
       "year": 2024,
       "week": 51,
       "virus": "RSV",
-      "detections": 954
+      "detections": 477
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 51,
+      "virus": "RSV untyped",
+      "detections": 289
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 51,
+      "virus": "RSV-A",
+      "detections": 76
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 51,
+      "virus": "RSV-B",
+      "detections": 112
     },
     {
       "dataset": "ERVISS",
@@ -6379,7 +8459,31 @@
       "year": 2024,
       "week": 50,
       "virus": "RSV",
-      "detections": 828
+      "detections": 414
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 50,
+      "virus": "RSV untyped",
+      "detections": 228
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 50,
+      "virus": "RSV-A",
+      "detections": 95
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 50,
+      "virus": "RSV-B",
+      "detections": 91
     },
     {
       "dataset": "ERVISS",
@@ -6443,7 +8547,31 @@
       "year": 2024,
       "week": 49,
       "virus": "RSV",
-      "detections": 652
+      "detections": 326
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 49,
+      "virus": "RSV untyped",
+      "detections": 159
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 49,
+      "virus": "RSV-A",
+      "detections": 98
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 49,
+      "virus": "RSV-B",
+      "detections": 69
     },
     {
       "dataset": "ERVISS",
@@ -6507,7 +8635,31 @@
       "year": 2024,
       "week": 48,
       "virus": "RSV",
-      "detections": 604
+      "detections": 302
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 48,
+      "virus": "RSV untyped",
+      "detections": 136
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 48,
+      "virus": "RSV-A",
+      "detections": 92
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 48,
+      "virus": "RSV-B",
+      "detections": 74
     },
     {
       "dataset": "ERVISS",
@@ -6571,7 +8723,31 @@
       "year": 2024,
       "week": 47,
       "virus": "RSV",
-      "detections": 408
+      "detections": 204
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 47,
+      "virus": "RSV untyped",
+      "detections": 74
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 47,
+      "virus": "RSV-A",
+      "detections": 74
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 47,
+      "virus": "RSV-B",
+      "detections": 56
     },
     {
       "dataset": "ERVISS",
@@ -6643,7 +8819,31 @@
       "year": 2024,
       "week": 46,
       "virus": "RSV",
-      "detections": 298
+      "detections": 149
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 46,
+      "virus": "RSV untyped",
+      "detections": 42
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 46,
+      "virus": "RSV-A",
+      "detections": 75
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 46,
+      "virus": "RSV-B",
+      "detections": 32
     },
     {
       "dataset": "ERVISS",
@@ -6715,7 +8915,31 @@
       "year": 2024,
       "week": 45,
       "virus": "RSV",
-      "detections": 166
+      "detections": 83
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 45,
+      "virus": "RSV untyped",
+      "detections": 32
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 45,
+      "virus": "RSV-A",
+      "detections": 39
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 45,
+      "virus": "RSV-B",
+      "detections": 12
     },
     {
       "dataset": "ERVISS",
@@ -6779,7 +9003,31 @@
       "year": 2024,
       "week": 44,
       "virus": "RSV",
-      "detections": 146
+      "detections": 73
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 44,
+      "virus": "RSV untyped",
+      "detections": 21
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 44,
+      "virus": "RSV-A",
+      "detections": 44
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 44,
+      "virus": "RSV-B",
+      "detections": 8
     },
     {
       "dataset": "ERVISS",
@@ -6851,7 +9099,31 @@
       "year": 2024,
       "week": 43,
       "virus": "RSV",
-      "detections": 94
+      "detections": 47
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 43,
+      "virus": "RSV untyped",
+      "detections": 13
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 43,
+      "virus": "RSV-A",
+      "detections": 31
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 43,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -6907,7 +9179,31 @@
       "year": 2024,
       "week": 42,
       "virus": "RSV",
-      "detections": 84
+      "detections": 42
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 42,
+      "virus": "RSV untyped",
+      "detections": 10
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 42,
+      "virus": "RSV-A",
+      "detections": 26
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 42,
+      "virus": "RSV-B",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -6963,7 +9259,31 @@
       "year": 2024,
       "week": 41,
       "virus": "RSV",
-      "detections": 32
+      "detections": 16
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 41,
+      "virus": "RSV untyped",
+      "detections": 13
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 41,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 41,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -7027,7 +9347,23 @@
       "year": 2024,
       "week": 40,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 40,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 40,
+      "virus": "RSV-A",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -7091,7 +9427,31 @@
       "year": 2024,
       "week": 39,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 39,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 39,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 39,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -7155,7 +9515,23 @@
       "year": 2024,
       "week": 38,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 38,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 38,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -7219,7 +9595,31 @@
       "year": 2024,
       "week": 37,
       "virus": "RSV",
-      "detections": 14
+      "detections": 7
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 37,
+      "virus": "RSV untyped",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 37,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 37,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -7283,7 +9683,15 @@
       "year": 2024,
       "week": 36,
       "virus": "RSV",
-      "detections": 4
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 36,
+      "virus": "RSV untyped",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -7347,7 +9755,15 @@
       "year": 2024,
       "week": 35,
       "virus": "RSV",
-      "detections": 2
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 35,
+      "virus": "RSV untyped",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -7403,7 +9819,15 @@
       "year": 2024,
       "week": 34,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 34,
+      "virus": "RSV untyped",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -7507,7 +9931,15 @@
       "year": 2024,
       "week": 32,
       "virus": "RSV",
-      "detections": 4
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 32,
+      "virus": "RSV untyped",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -7563,7 +9995,31 @@
       "year": 2024,
       "week": 31,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 31,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 31,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 31,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -7611,7 +10067,23 @@
       "year": 2024,
       "week": 30,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 30,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 30,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -7707,7 +10179,31 @@
       "year": 2024,
       "week": 28,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 28,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 28,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 28,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -7755,7 +10251,15 @@
       "year": 2024,
       "week": 27,
       "virus": "RSV",
-      "detections": 4
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 27,
+      "virus": "RSV untyped",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -7803,7 +10307,15 @@
       "year": 2024,
       "week": 26,
       "virus": "RSV",
-      "detections": 6
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 26,
+      "virus": "RSV untyped",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -7851,7 +10363,15 @@
       "year": 2024,
       "week": 25,
       "virus": "RSV",
-      "detections": 2
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 25,
+      "virus": "RSV untyped",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -7907,7 +10427,15 @@
       "year": 2024,
       "week": 24,
       "virus": "RSV",
-      "detections": 14
+      "detections": 7
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 24,
+      "virus": "RSV untyped",
+      "detections": 7
     },
     {
       "dataset": "ERVISS",
@@ -7955,7 +10483,15 @@
       "year": 2024,
       "week": 23,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 23,
+      "virus": "RSV untyped",
+      "detections": 5
     },
     {
       "dataset": "ERVISS",
@@ -8019,7 +10555,15 @@
       "year": 2024,
       "week": 22,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 22,
+      "virus": "RSV untyped",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -8075,7 +10619,15 @@
       "year": 2024,
       "week": 21,
       "virus": "RSV",
-      "detections": 20
+      "detections": 10
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 21,
+      "virus": "RSV untyped",
+      "detections": 10
     },
     {
       "dataset": "ERVISS",
@@ -8139,7 +10691,15 @@
       "year": 2024,
       "week": 20,
       "virus": "RSV",
-      "detections": 12
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 20,
+      "virus": "RSV untyped",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -8203,7 +10763,15 @@
       "year": 2024,
       "week": 19,
       "virus": "RSV",
-      "detections": 36
+      "detections": 18
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 19,
+      "virus": "RSV untyped",
+      "detections": 18
     },
     {
       "dataset": "ERVISS",
@@ -8259,7 +10827,23 @@
       "year": 2024,
       "week": 18,
       "virus": "RSV",
-      "detections": 46
+      "detections": 23
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 18,
+      "virus": "RSV untyped",
+      "detections": 22
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 18,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -8323,7 +10907,31 @@
       "year": 2024,
       "week": 17,
       "virus": "RSV",
-      "detections": 54
+      "detections": 27
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 17,
+      "virus": "RSV untyped",
+      "detections": 23
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 17,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 17,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -8379,7 +10987,23 @@
       "year": 2024,
       "week": 16,
       "virus": "RSV",
-      "detections": 94
+      "detections": 47
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 16,
+      "virus": "RSV untyped",
+      "detections": 46
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 16,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -8443,7 +11067,23 @@
       "year": 2024,
       "week": 15,
       "virus": "RSV",
-      "detections": 162
+      "detections": 81
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 15,
+      "virus": "RSV untyped",
+      "detections": 79
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 15,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -8507,7 +11147,31 @@
       "year": 2024,
       "week": 14,
       "virus": "RSV",
-      "detections": 194
+      "detections": 97
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 14,
+      "virus": "RSV untyped",
+      "detections": 93
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 14,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 14,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -8579,7 +11243,31 @@
       "year": 2024,
       "week": 13,
       "virus": "RSV",
-      "detections": 210
+      "detections": 105
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 13,
+      "virus": "RSV untyped",
+      "detections": 98
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 13,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 13,
+      "virus": "RSV-B",
+      "detections": 5
     },
     {
       "dataset": "ERVISS",
@@ -8651,7 +11339,23 @@
       "year": 2024,
       "week": 12,
       "virus": "RSV",
-      "detections": 318
+      "detections": 159
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 12,
+      "virus": "RSV untyped",
+      "detections": 158
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 12,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -8723,7 +11427,31 @@
       "year": 2024,
       "week": 11,
       "virus": "RSV",
-      "detections": 436
+      "detections": 218
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 11,
+      "virus": "RSV untyped",
+      "detections": 211
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 11,
+      "virus": "RSV-A",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 11,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -8787,7 +11515,31 @@
       "year": 2024,
       "week": 10,
       "virus": "RSV",
-      "detections": 546
+      "detections": 273
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 10,
+      "virus": "RSV untyped",
+      "detections": 249
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 10,
+      "virus": "RSV-A",
+      "detections": 10
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 10,
+      "virus": "RSV-B",
+      "detections": 14
     },
     {
       "dataset": "ERVISS",
@@ -8851,7 +11603,31 @@
       "year": 2024,
       "week": 9,
       "virus": "RSV",
-      "detections": 624
+      "detections": 312
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 9,
+      "virus": "RSV untyped",
+      "detections": 301
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 9,
+      "virus": "RSV-A",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 9,
+      "virus": "RSV-B",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -8915,7 +11691,31 @@
       "year": 2024,
       "week": 8,
       "virus": "RSV",
-      "detections": 822
+      "detections": 411
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 8,
+      "virus": "RSV untyped",
+      "detections": 400
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 8,
+      "virus": "RSV-A",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 8,
+      "virus": "RSV-B",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -8979,7 +11779,31 @@
       "year": 2024,
       "week": 7,
       "virus": "RSV",
-      "detections": 962
+      "detections": 481
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 7,
+      "virus": "RSV untyped",
+      "detections": 461
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 7,
+      "virus": "RSV-A",
+      "detections": 16
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 7,
+      "virus": "RSV-B",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -9043,7 +11867,31 @@
       "year": 2024,
       "week": 6,
       "virus": "RSV",
-      "detections": 974
+      "detections": 487
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 6,
+      "virus": "RSV untyped",
+      "detections": 469
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 6,
+      "virus": "RSV-A",
+      "detections": 12
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 6,
+      "virus": "RSV-B",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -9115,7 +11963,31 @@
       "year": 2024,
       "week": 5,
       "virus": "RSV",
-      "detections": 1016
+      "detections": 508
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 5,
+      "virus": "RSV untyped",
+      "detections": 483
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 5,
+      "virus": "RSV-A",
+      "detections": 12
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 5,
+      "virus": "RSV-B",
+      "detections": 13
     },
     {
       "dataset": "ERVISS",
@@ -9179,7 +12051,31 @@
       "year": 2024,
       "week": 4,
       "virus": "RSV",
-      "detections": 1234
+      "detections": 617
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 4,
+      "virus": "RSV untyped",
+      "detections": 591
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 4,
+      "virus": "RSV-A",
+      "detections": 15
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 4,
+      "virus": "RSV-B",
+      "detections": 11
     },
     {
       "dataset": "ERVISS",
@@ -9243,7 +12139,31 @@
       "year": 2024,
       "week": 3,
       "virus": "RSV",
-      "detections": 902
+      "detections": 451
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 3,
+      "virus": "RSV untyped",
+      "detections": 412
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 3,
+      "virus": "RSV-A",
+      "detections": 19
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 3,
+      "virus": "RSV-B",
+      "detections": 20
     },
     {
       "dataset": "ERVISS",
@@ -9307,7 +12227,31 @@
       "year": 2024,
       "week": 2,
       "virus": "RSV",
-      "detections": 812
+      "detections": 406
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 2,
+      "virus": "RSV untyped",
+      "detections": 363
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 2,
+      "virus": "RSV-A",
+      "detections": 23
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 2,
+      "virus": "RSV-B",
+      "detections": 20
     },
     {
       "dataset": "ERVISS",
@@ -9363,7 +12307,31 @@
       "year": 2024,
       "week": 1,
       "virus": "RSV",
-      "detections": 1214
+      "detections": 607
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 1,
+      "virus": "RSV untyped",
+      "detections": 550
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 1,
+      "virus": "RSV-A",
+      "detections": 34
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2024,
+      "week": 1,
+      "virus": "RSV-B",
+      "detections": 23
     },
     {
       "dataset": "ERVISS",
@@ -9427,7 +12395,31 @@
       "year": 2023,
       "week": 52,
       "virus": "RSV",
-      "detections": 1318
+      "detections": 659
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 52,
+      "virus": "RSV untyped",
+      "detections": 592
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 52,
+      "virus": "RSV-A",
+      "detections": 48
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 52,
+      "virus": "RSV-B",
+      "detections": 19
     },
     {
       "dataset": "ERVISS",
@@ -9491,7 +12483,31 @@
       "year": 2023,
       "week": 51,
       "virus": "RSV",
-      "detections": 1234
+      "detections": 617
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 51,
+      "virus": "RSV untyped",
+      "detections": 530
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 51,
+      "virus": "RSV-A",
+      "detections": 51
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 51,
+      "virus": "RSV-B",
+      "detections": 36
     },
     {
       "dataset": "ERVISS",
@@ -9555,7 +12571,31 @@
       "year": 2023,
       "week": 50,
       "virus": "RSV",
-      "detections": 1062
+      "detections": 531
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 50,
+      "virus": "RSV untyped",
+      "detections": 476
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 50,
+      "virus": "RSV-A",
+      "detections": 43
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 50,
+      "virus": "RSV-B",
+      "detections": 12
     },
     {
       "dataset": "ERVISS",
@@ -9611,7 +12651,31 @@
       "year": 2023,
       "week": 49,
       "virus": "RSV",
-      "detections": 884
+      "detections": 442
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 49,
+      "virus": "RSV untyped",
+      "detections": 374
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 49,
+      "virus": "RSV-A",
+      "detections": 52
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 49,
+      "virus": "RSV-B",
+      "detections": 16
     },
     {
       "dataset": "ERVISS",
@@ -9675,7 +12739,31 @@
       "year": 2023,
       "week": 48,
       "virus": "RSV",
-      "detections": 770
+      "detections": 385
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 48,
+      "virus": "RSV untyped",
+      "detections": 313
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 48,
+      "virus": "RSV-A",
+      "detections": 59
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 48,
+      "virus": "RSV-B",
+      "detections": 13
     },
     {
       "dataset": "ERVISS",
@@ -9731,7 +12819,31 @@
       "year": 2023,
       "week": 47,
       "virus": "RSV",
-      "detections": 560
+      "detections": 280
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 47,
+      "virus": "RSV untyped",
+      "detections": 212
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 47,
+      "virus": "RSV-A",
+      "detections": 57
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 47,
+      "virus": "RSV-B",
+      "detections": 11
     },
     {
       "dataset": "ERVISS",
@@ -9795,7 +12907,31 @@
       "year": 2023,
       "week": 46,
       "virus": "RSV",
-      "detections": 388
+      "detections": 194
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 46,
+      "virus": "RSV untyped",
+      "detections": 158
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 46,
+      "virus": "RSV-A",
+      "detections": 31
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 46,
+      "virus": "RSV-B",
+      "detections": 5
     },
     {
       "dataset": "ERVISS",
@@ -9851,7 +12987,31 @@
       "year": 2023,
       "week": 45,
       "virus": "RSV",
-      "detections": 218
+      "detections": 109
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 45,
+      "virus": "RSV untyped",
+      "detections": 80
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 45,
+      "virus": "RSV-A",
+      "detections": 23
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 45,
+      "virus": "RSV-B",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -9915,7 +13075,31 @@
       "year": 2023,
       "week": 44,
       "virus": "RSV",
-      "detections": 194
+      "detections": 97
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 44,
+      "virus": "RSV untyped",
+      "detections": 77
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 44,
+      "virus": "RSV-A",
+      "detections": 18
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 44,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -9963,7 +13147,31 @@
       "year": 2023,
       "week": 43,
       "virus": "RSV",
-      "detections": 80
+      "detections": 40
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 43,
+      "virus": "RSV untyped",
+      "detections": 23
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 43,
+      "virus": "RSV-A",
+      "detections": 16
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 43,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -10019,7 +13227,31 @@
       "year": 2023,
       "week": 42,
       "virus": "RSV",
-      "detections": 78
+      "detections": 39
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 42,
+      "virus": "RSV untyped",
+      "detections": 25
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 42,
+      "virus": "RSV-A",
+      "detections": 13
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 42,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -10075,7 +13307,23 @@
       "year": 2023,
       "week": 41,
       "virus": "RSV",
-      "detections": 64
+      "detections": 32
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 41,
+      "virus": "RSV untyped",
+      "detections": 17
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 41,
+      "virus": "RSV-A",
+      "detections": 15
     },
     {
       "dataset": "ERVISS",
@@ -10131,7 +13379,23 @@
       "year": 2023,
       "week": 40,
       "virus": "RSV",
-      "detections": 62
+      "detections": 31
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 40,
+      "virus": "RSV untyped",
+      "detections": 22
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 40,
+      "virus": "RSV-A",
+      "detections": 9
     },
     {
       "dataset": "ERVISS",
@@ -10187,7 +13451,23 @@
       "year": 2023,
       "week": 39,
       "virus": "RSV",
-      "detections": 26
+      "detections": 13
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 39,
+      "virus": "RSV untyped",
+      "detections": 12
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 39,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -10235,7 +13515,15 @@
       "year": 2023,
       "week": 38,
       "virus": "RSV",
-      "detections": 14
+      "detections": 7
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 38,
+      "virus": "RSV untyped",
+      "detections": 7
     },
     {
       "dataset": "ERVISS",
@@ -10275,7 +13563,15 @@
       "year": 2023,
       "week": 37,
       "virus": "RSV",
-      "detections": 12
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 37,
+      "virus": "RSV untyped",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -10315,7 +13611,23 @@
       "year": 2023,
       "week": 36,
       "virus": "RSV",
-      "detections": 12
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 36,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 36,
+      "virus": "RSV-A",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -10355,7 +13667,23 @@
       "year": 2023,
       "week": 35,
       "virus": "RSV",
-      "detections": 22
+      "detections": 11
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 35,
+      "virus": "RSV untyped",
+      "detections": 10
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 35,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -10403,7 +13731,23 @@
       "year": 2023,
       "week": 34,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 34,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 34,
+      "virus": "RSV-A",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -10443,7 +13787,23 @@
       "year": 2023,
       "week": 33,
       "virus": "RSV",
-      "detections": 14
+      "detections": 7
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 33,
+      "virus": "RSV untyped",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 33,
+      "virus": "RSV-A",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -10491,7 +13851,23 @@
       "year": 2023,
       "week": 32,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 32,
+      "virus": "RSV untyped",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 32,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -10555,7 +13931,23 @@
       "year": 2023,
       "week": 31,
       "virus": "RSV",
-      "detections": 16
+      "detections": 8
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 31,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 31,
+      "virus": "RSV-A",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -10603,7 +13995,23 @@
       "year": 2023,
       "week": 30,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 30,
+      "virus": "RSV untyped",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 30,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -10643,7 +14051,31 @@
       "year": 2023,
       "week": 29,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 29,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 29,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 29,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -10683,7 +14115,23 @@
       "year": 2023,
       "week": 28,
       "virus": "RSV",
-      "detections": 12
+      "detections": 6
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 28,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 28,
+      "virus": "RSV-A",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -10707,7 +14155,23 @@
       "year": 2023,
       "week": 27,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 27,
+      "virus": "RSV untyped",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 27,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -10739,7 +14203,23 @@
       "year": 2023,
       "week": 26,
       "virus": "RSV",
-      "detections": 6
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 26,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 26,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -10787,7 +14267,15 @@
       "year": 2023,
       "week": 25,
       "virus": "RSV",
-      "detections": 4
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 25,
+      "virus": "RSV untyped",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -10835,7 +14323,23 @@
       "year": 2023,
       "week": 24,
       "virus": "RSV",
-      "detections": 6
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 24,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 24,
+      "virus": "RSV-A",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -10883,7 +14387,23 @@
       "year": 2023,
       "week": 23,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 23,
+      "virus": "RSV untyped",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 23,
+      "virus": "RSV-A",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -10939,7 +14459,15 @@
       "year": 2023,
       "week": 22,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 22,
+      "virus": "RSV untyped",
+      "detections": 5
     },
     {
       "dataset": "ERVISS",
@@ -10979,7 +14507,23 @@
       "year": 2023,
       "week": 21,
       "virus": "RSV",
-      "detections": 22
+      "detections": 11
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 21,
+      "virus": "RSV untyped",
+      "detections": 10
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 21,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -11027,7 +14571,23 @@
       "year": 2023,
       "week": 20,
       "virus": "RSV",
-      "detections": 42
+      "detections": 21
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 20,
+      "virus": "RSV untyped",
+      "detections": 18
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 20,
+      "virus": "RSV-A",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -11083,7 +14643,23 @@
       "year": 2023,
       "week": 19,
       "virus": "RSV",
-      "detections": 22
+      "detections": 11
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 19,
+      "virus": "RSV untyped",
+      "detections": 10
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 19,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -11139,7 +14715,15 @@
       "year": 2023,
       "week": 18,
       "virus": "RSV",
-      "detections": 36
+      "detections": 18
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 18,
+      "virus": "RSV untyped",
+      "detections": 18
     },
     {
       "dataset": "ERVISS",
@@ -11195,7 +14779,31 @@
       "year": 2023,
       "week": 17,
       "virus": "RSV",
-      "detections": 28
+      "detections": 14
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 17,
+      "virus": "RSV untyped",
+      "detections": 12
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 17,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 17,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -11259,7 +14867,15 @@
       "year": 2023,
       "week": 16,
       "virus": "RSV",
-      "detections": 24
+      "detections": 12
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 16,
+      "virus": "RSV untyped",
+      "detections": 12
     },
     {
       "dataset": "ERVISS",
@@ -11331,7 +14947,23 @@
       "year": 2023,
       "week": 15,
       "virus": "RSV",
-      "detections": 32
+      "detections": 16
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 15,
+      "virus": "RSV untyped",
+      "detections": 15
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 15,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -11395,7 +15027,15 @@
       "year": 2023,
       "week": 14,
       "virus": "RSV",
-      "detections": 38
+      "detections": 19
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 14,
+      "virus": "RSV untyped",
+      "detections": 19
     },
     {
       "dataset": "ERVISS",
@@ -11459,7 +15099,31 @@
       "year": 2023,
       "week": 13,
       "virus": "RSV",
-      "detections": 52
+      "detections": 26
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 13,
+      "virus": "RSV untyped",
+      "detections": 23
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 13,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 13,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -11531,7 +15195,23 @@
       "year": 2023,
       "week": 12,
       "virus": "RSV",
-      "detections": 82
+      "detections": 41
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 12,
+      "virus": "RSV untyped",
+      "detections": 40
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 12,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -11595,7 +15275,23 @@
       "year": 2023,
       "week": 11,
       "virus": "RSV",
-      "detections": 112
+      "detections": 56
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 11,
+      "virus": "RSV untyped",
+      "detections": 54
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 11,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -11667,7 +15363,31 @@
       "year": 2023,
       "week": 10,
       "virus": "RSV",
-      "detections": 168
+      "detections": 84
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 10,
+      "virus": "RSV untyped",
+      "detections": 82
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 10,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 10,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -11739,7 +15459,23 @@
       "year": 2023,
       "week": 9,
       "virus": "RSV",
-      "detections": 138
+      "detections": 69
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 9,
+      "virus": "RSV untyped",
+      "detections": 66
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 9,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -11811,7 +15547,31 @@
       "year": 2023,
       "week": 8,
       "virus": "RSV",
-      "detections": 200
+      "detections": 100
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 8,
+      "virus": "RSV untyped",
+      "detections": 95
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 8,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 8,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -11883,7 +15643,31 @@
       "year": 2023,
       "week": 7,
       "virus": "RSV",
-      "detections": 214
+      "detections": 107
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 7,
+      "virus": "RSV untyped",
+      "detections": 97
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 7,
+      "virus": "RSV-A",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 7,
+      "virus": "RSV-B",
+      "detections": 5
     },
     {
       "dataset": "ERVISS",
@@ -11955,7 +15739,23 @@
       "year": 2023,
       "week": 6,
       "virus": "RSV",
-      "detections": 246
+      "detections": 123
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 6,
+      "virus": "RSV untyped",
+      "detections": 117
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 6,
+      "virus": "RSV-B",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -12027,7 +15827,31 @@
       "year": 2023,
       "week": 5,
       "virus": "RSV",
-      "detections": 382
+      "detections": 191
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 5,
+      "virus": "RSV untyped",
+      "detections": 181
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 5,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 5,
+      "virus": "RSV-B",
+      "detections": 9
     },
     {
       "dataset": "ERVISS",
@@ -12099,7 +15923,31 @@
       "year": 2023,
       "week": 4,
       "virus": "RSV",
-      "detections": 404
+      "detections": 202
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 4,
+      "virus": "RSV untyped",
+      "detections": 197
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 4,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 4,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -12171,7 +16019,31 @@
       "year": 2023,
       "week": 3,
       "virus": "RSV",
-      "detections": 510
+      "detections": 255
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 3,
+      "virus": "RSV untyped",
+      "detections": 245
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 3,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 3,
+      "virus": "RSV-B",
+      "detections": 8
     },
     {
       "dataset": "ERVISS",
@@ -12243,7 +16115,31 @@
       "year": 2023,
       "week": 2,
       "virus": "RSV",
-      "detections": 576
+      "detections": 288
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 2,
+      "virus": "RSV untyped",
+      "detections": 278
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 2,
+      "virus": "RSV-A",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 2,
+      "virus": "RSV-B",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -12315,7 +16211,31 @@
       "year": 2023,
       "week": 1,
       "virus": "RSV",
-      "detections": 1092
+      "detections": 546
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 1,
+      "virus": "RSV untyped",
+      "detections": 526
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 1,
+      "virus": "RSV-A",
+      "detections": 8
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2023,
+      "week": 1,
+      "virus": "RSV-B",
+      "detections": 12
     },
     {
       "dataset": "ERVISS",
@@ -12379,7 +16299,31 @@
       "year": 2022,
       "week": 52,
       "virus": "RSV",
-      "detections": 1028
+      "detections": 514
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 52,
+      "virus": "RSV untyped",
+      "detections": 494
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 52,
+      "virus": "RSV-A",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 52,
+      "virus": "RSV-B",
+      "detections": 16
     },
     {
       "dataset": "ERVISS",
@@ -12443,7 +16387,31 @@
       "year": 2022,
       "week": 51,
       "virus": "RSV",
-      "detections": 1180
+      "detections": 590
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 51,
+      "virus": "RSV untyped",
+      "detections": 563
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 51,
+      "virus": "RSV-A",
+      "detections": 9
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 51,
+      "virus": "RSV-B",
+      "detections": 18
     },
     {
       "dataset": "ERVISS",
@@ -12515,7 +16483,31 @@
       "year": 2022,
       "week": 50,
       "virus": "RSV",
-      "detections": 1446
+      "detections": 723
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 50,
+      "virus": "RSV untyped",
+      "detections": 708
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 50,
+      "virus": "RSV-A",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 50,
+      "virus": "RSV-B",
+      "detections": 11
     },
     {
       "dataset": "ERVISS",
@@ -12579,7 +16571,31 @@
       "year": 2022,
       "week": 49,
       "virus": "RSV",
-      "detections": 1684
+      "detections": 842
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 49,
+      "virus": "RSV untyped",
+      "detections": 831
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 49,
+      "virus": "RSV-A",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 49,
+      "virus": "RSV-B",
+      "detections": 8
     },
     {
       "dataset": "ERVISS",
@@ -12651,7 +16667,31 @@
       "year": 2022,
       "week": 48,
       "virus": "RSV",
-      "detections": 1568
+      "detections": 784
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 48,
+      "virus": "RSV untyped",
+      "detections": 769
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 48,
+      "virus": "RSV-A",
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 48,
+      "virus": "RSV-B",
+      "detections": 10
     },
     {
       "dataset": "ERVISS",
@@ -12723,7 +16763,31 @@
       "year": 2022,
       "week": 47,
       "virus": "RSV",
-      "detections": 1404
+      "detections": 702
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 47,
+      "virus": "RSV untyped",
+      "detections": 692
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 47,
+      "virus": "RSV-A",
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 47,
+      "virus": "RSV-B",
+      "detections": 6
     },
     {
       "dataset": "ERVISS",
@@ -12771,7 +16835,31 @@
       "year": 2022,
       "week": 46,
       "virus": "RSV",
-      "detections": 1092
+      "detections": 546
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 46,
+      "virus": "RSV untyped",
+      "detections": 540
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 46,
+      "virus": "RSV-A",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 46,
+      "virus": "RSV-B",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -12827,7 +16915,23 @@
       "year": 2022,
       "week": 45,
       "virus": "RSV",
-      "detections": 748
+      "detections": 374
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 45,
+      "virus": "RSV untyped",
+      "detections": 371
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 45,
+      "virus": "RSV-A",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -12883,7 +16987,31 @@
       "year": 2022,
       "week": 44,
       "virus": "RSV",
-      "detections": 600
+      "detections": 300
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 44,
+      "virus": "RSV untyped",
+      "detections": 297
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 44,
+      "virus": "RSV-A",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 44,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -12939,7 +17067,23 @@
       "year": 2022,
       "week": 43,
       "virus": "RSV",
-      "detections": 308
+      "detections": 154
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 43,
+      "virus": "RSV untyped",
+      "detections": 153
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 43,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -12987,7 +17131,15 @@
       "year": 2022,
       "week": 42,
       "virus": "RSV",
-      "detections": 194
+      "detections": 97
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 42,
+      "virus": "RSV untyped",
+      "detections": 97
     },
     {
       "dataset": "ERVISS",
@@ -13051,7 +17203,15 @@
       "year": 2022,
       "week": 41,
       "virus": "RSV",
-      "detections": 112
+      "detections": 56
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 41,
+      "virus": "RSV untyped",
+      "detections": 56
     },
     {
       "dataset": "ERVISS",
@@ -13107,7 +17267,15 @@
       "year": 2022,
       "week": 40,
       "virus": "RSV",
-      "detections": 88
+      "detections": 44
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 40,
+      "virus": "RSV untyped",
+      "detections": 44
     },
     {
       "dataset": "ERVISS",
@@ -13147,7 +17315,15 @@
       "year": 2022,
       "week": 39,
       "virus": "RSV",
-      "detections": 10
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 39,
+      "virus": "RSV untyped",
+      "detections": 5
     },
     {
       "dataset": "ERVISS",
@@ -13187,7 +17363,15 @@
       "year": 2022,
       "week": 38,
       "virus": "RSV",
-      "detections": 2
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 38,
+      "virus": "RSV untyped",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -13267,7 +17451,15 @@
       "year": 2022,
       "week": 36,
       "virus": "RSV",
-      "detections": 6
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 36,
+      "virus": "RSV untyped",
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -13307,7 +17499,15 @@
       "year": 2022,
       "week": 35,
       "virus": "RSV",
-      "detections": 2
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 35,
+      "virus": "RSV untyped",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -13347,7 +17547,15 @@
       "year": 2022,
       "week": 34,
       "virus": "RSV",
-      "detections": 4
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 34,
+      "virus": "RSV untyped",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -13379,7 +17587,15 @@
       "year": 2022,
       "week": 33,
       "virus": "RSV",
-      "detections": 4
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 33,
+      "virus": "RSV untyped",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -13411,7 +17627,15 @@
       "year": 2022,
       "week": 32,
       "virus": "RSV",
-      "detections": 2
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 32,
+      "virus": "RSV untyped",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -13475,7 +17699,15 @@
       "year": 2022,
       "week": 30,
       "virus": "RSV",
-      "detections": 4
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 30,
+      "virus": "RSV untyped",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -13507,7 +17739,15 @@
       "year": 2022,
       "week": 29,
       "virus": "RSV",
-      "detections": 2
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 29,
+      "virus": "RSV untyped",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -13539,7 +17779,31 @@
       "year": 2022,
       "week": 28,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 28,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 28,
+      "virus": "RSV-A",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 28,
+      "virus": "RSV-B",
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -13563,7 +17827,15 @@
       "year": 2022,
       "week": 27,
       "virus": "RSV",
-      "detections": 8
+      "detections": 4
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 27,
+      "virus": "RSV-B",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -13595,7 +17867,23 @@
       "year": 2022,
       "week": 26,
       "virus": "RSV",
-      "detections": 16
+      "detections": 8
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 26,
+      "virus": "RSV untyped",
+      "detections": 1
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 26,
+      "virus": "RSV-B",
+      "detections": 7
     },
     {
       "dataset": "ERVISS",
@@ -13627,7 +17915,23 @@
       "year": 2022,
       "week": 25,
       "virus": "RSV",
-      "detections": 6
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 25,
+      "virus": "RSV untyped",
+      "detections": 2
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2022,
+      "week": 25,
+      "virus": "RSV-B",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
