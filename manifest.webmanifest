@@ -1,5 +1,5 @@
 {
-  "name": "Seasonal Respiratory Pathogen Dashboard",
+  "name": "Virus Dashboard",
   "short_name": "Virus Dashboard",
   "description": "Hungarian and European respiratory virus situation dashboard.",
   "start_url": "./",
