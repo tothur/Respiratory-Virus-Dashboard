@@ -77,7 +77,6 @@
 
 /* ---------- Cover screen (about 382 pt of page width) ---------- */
 :root[data-form-factor="duo-outer"] .page-heading h1 { font-size: 25px; }
-:root[data-form-factor="duo-outer"] .overview-heading > div:first-child > p { display: none; }
 :root[data-form-factor="duo-outer"] .headline-value { font-size: 52px; margin-top: 12px; }
 :root[data-form-factor="duo-outer"] :is(.lead-card, .mix-card, .hospital-card, .europe-card) { padding: 16px; }
 :root[data-form-factor="duo-outer"] .lead-chart .panel-chart { height: 220px; }

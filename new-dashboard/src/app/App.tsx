@@ -148,7 +148,7 @@ export function App() {
   const huWeek = rows[rows.length - 1]?.week ?? null;
   const euWeek = snapshot?.euVirology.latestWeek ?? null;
   const selectedTitle = route.page === "overview" ? t.overviewTitle : route.page === "hungary" ? t.hungaryTitle : t.euTitle;
-  const selectedNote = route.page === "overview" ? t.overviewNote : route.page === "hungary" ? t.hungaryNote : t.euNote;
+  const selectedNote = route.page === "overview" ? null : route.page === "hungary" ? t.hungaryNote : t.euNote;
 
   function skip(event: MouseEvent<HTMLAnchorElement>) {
     event.preventDefault();
@@ -156,7 +156,7 @@ export function App() {
   }
 
   const heading = <header className={`page-heading ${route.page === "overview" ? "overview-heading" : "detail-heading"}`}>
-    <div><h1>{selectedTitle}</h1><p>{selectedNote}</p></div>
+    <div><h1>{selectedTitle}</h1>{selectedNote ? <p>{selectedNote}</p> : null}</div>
     <div className="heading-meta">
       {snapshot && (route.page === "eu" ? euWeek != null : huWeek != null) ? <p className="period-line">
         <span className="as-of">{t.latestData}</span>{weekPeriod(snapshot.selectedYear, route.page === "eu" ? euWeek : huWeek, language)}
