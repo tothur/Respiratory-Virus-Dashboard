@@ -2,7 +2,7 @@ import { Fragment, useState, type CSSProperties, type ReactNode } from "react";
 import { EChartsPanel } from "../components/EChartsPanel";
 import { Sparkline } from "../components/Sparkline";
 import { buildBriefingTrend, niceCeil, trendColors, type Track } from "../charts/briefingTrend";
-import { DETECTION_LIMIT_BAND, buildWastewaterTrendOption } from "../charts/wastewaterTrend";
+import { DETECTION_LIMIT_BAND, buildWastewaterTrendOption, wastewaterSeriesStyle } from "../charts/wastewaterTrend";
 import { INFLUENZA_ALL_KEY } from "../data/adapter";
 import type { DashboardSnapshot, VirologyDetectionRow, VirologyPositivityRow } from "../domain/model";
 import { pathogenSeriesColor } from "../theme/pathogenColors";
@@ -442,7 +442,12 @@ function Wastewater({ props }: { props: PageProps }) {
   const { wastewater } = snapshot;
   const latest = wastewater.points.filter((point) => point.week === wastewater.latestWeek && point.year === wastewater.latestYear);
   const period = wastewater.latestWeek == null ? null : weekPeriod(snapshot.selectedYear, wastewater.latestWeek, language, wastewater.latestYear);
+  const viruses = Array.from(new Set(wastewater.points.map((point) => point.virus))).sort();
   const footer = <>
+    <ul className="legend">{viruses.map((virus) => {
+      const { color, dashed } = wastewaterSeriesStyle(virus, dark);
+      return <li key={virus}><i className={dashed ? "dashed" : ""} style={{ color }} />{virusLabel(virus, language)}</li>;
+    })}</ul>
     {latest.length ? <div className="water-readings" aria-label={period ? `${t.wastewaterLatest}, ${period}` : t.wastewaterLatest}>{latest.map((row) => (
       <div key={row.virus}>
         <VirusName virus={row.virus} language={language} dark={dark} />
