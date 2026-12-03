@@ -79,6 +79,10 @@ def extract_virus(row: Dict[str, str]) -> str:
   subtype_lower = subtype.lower()
   if subtype and subtype_lower not in {"total", "na", "n/a", "unknown"}:
     return subtype
+  # Breakdown rows such as RSV-A, RSV-B and "RSV untyped" carry no subtype but a pathogen type
+  # of their own. They repeat the pathogen's total row, so they must not be added to it.
+  if ptype and pathogen and ptype.lower() != pathogen.lower() and subtype_lower != "total":
+    return ptype
   if pathogen:
     return pathogen
   if ptype:
