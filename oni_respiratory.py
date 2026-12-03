@@ -8,7 +8,7 @@ import sys
 import time
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from urllib.error import HTTPError
@@ -52,6 +52,11 @@ def quantity(text: str) -> int | float | None:
 
 def week_date(week: Week) -> date:
     return date.fromisocalendar(*week, 1)
+
+
+def next_week(week: Week) -> Week:
+    following = (week_date(week) + timedelta(days=7)).isocalendar()
+    return following.year, following.week
 
 
 def year_week(year: int, week: int) -> Week | None:
@@ -293,6 +298,7 @@ def article_observations(document: str, report: Week) -> dict[Week, dict]:
 
     records: dict[Week, dict] = {report: {}}
     current = records[report]
+    mislabelled: dict[str, dict] = {}
     syndrome = "ari"
     for table in article.xpath(".//table"):
         rows = table_rows(table)
@@ -329,17 +335,31 @@ def article_observations(document: str, report: Week) -> dict[Week, dict]:
             pathogen, columns = sentinel_columns(header)
             if not pathogen:
                 continue
-            for week, row in numbered_rows(header, body, report, implicit=True):
-                # A non-sentinel row (hospital/diagnostic submissions) is never the weekly sentinel sample.
-                if any(token in key(row[0]) for token in ("korhaz", "diagnosztik")):
+            numbered = [(week, row) for week, row in numbered_rows(header, body, report, implicit=True)
+                        # A non-sentinel row (hospital/diagnostic submissions) is never the weekly sentinel sample.
+                        if not any(token in key(row[0]) for token in ("korhaz", "diagnosztik"))]
+            for index, (week, row) in enumerate(numbered):
+                numbers = table_values(row, columns)
+                complete = all(field in numbers for field in columns.values() if field != "positivity")
+                values = lab_result(numbers, complete=complete)
+                # Rolling tables run in ascending order and end with the report week. ONI has
+                # mislabelled that last row (the 2026 W47 influenza table says "42. hét"); such a
+                # row is held back and kept only if its sample count matches the report week's.
+                previous = numbered[index - 1][0] if index else None
+                if index == len(numbered) - 1 and previous and week <= previous and next_week(previous) == report:
+                    if values:
+                        mislabelled[f"lab:{pathogen}"] = values
                     continue
                 # Rolling tables cover at most the report week and the four previous weeks.
                 if (week_date(report) - week_date(week)).days > 28:
                     continue
-                numbers = table_values(row, columns)
-                complete = all(field in numbers for field in columns.values() if field != "positivity")
-                if values := lab_result(numbers, complete=complete):
+                if values:
                     records.setdefault(week, {})[f"lab:{pathogen}"] = values
+
+    report_samples = {values.get("tests") for field, values in current.items() if field.startswith("lab:")} - {None}
+    for field, values in mislabelled.items():
+        if field not in current and values.get("tests") in report_samples:
+            current[field] = values
 
     paragraphs = [key(p.text_content()) for p in article.xpath(".//p[not(ancestor::table)]")]
     prose = " ".join(paragraphs)
