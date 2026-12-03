@@ -176,6 +176,14 @@ def main(argv: Iterable[str] | None = None) -> int:
     args = parse_args(argv)
     payload = fetch_wastewater(args.url)
     args.output.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        previous = json.loads(args.output.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        previous = {}
+    # Keep the file, and its generated_at stamp, untouched when the data itself has not changed.
+    if isinstance(previous, dict) and {**payload, "generated_at": None} == {**previous, "generated_at": None}:
+        print(f"Wastewater data already current through {payload['latest_year']}-W{payload['latest_week']:02d}")
+        return 0
     args.output.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(
         f"Fetched {len(payload['national'])} wastewater observations through "

@@ -77,13 +77,13 @@ function inferFsCandidate(relativePath: string): string | null {
   }
 }
 
-interface LoadedPayload { payload: unknown; location: string; lastModified?: string | null }
+interface LoadedPayload { payload: unknown; location: string }
 
-async function fetchJson(url: string): Promise<{ payload: unknown; lastModified: string | null } | null> {
+async function fetchJson(url: string): Promise<{ payload: unknown } | null> {
   try {
     const response = await fetch(url, { cache: "no-cache" });
     if (!response.ok) return null;
-    return { payload: await response.json(), lastModified: response.headers.get("last-modified") };
+    return { payload: await response.json() };
   } catch {
     return null;
   }
@@ -401,22 +401,36 @@ function timestamp(value: unknown): number | null {
   return Number.isFinite(time) ? time : null;
 }
 
-/** The most recent moment any feed was refreshed: the generated_at stamps of the ERVISS and
- * wastewater files and the Last-Modified header of the served ONI extract. */
-function latestUpdate(...loaded: (LoadedPayload | null)[]): string | null {
-  const times = loaded.flatMap((entry) => {
-    if (!entry) return [];
-    const generated = isRecord(entry.payload) ? timestamp(entry.payload.generated_at) : null;
-    return [generated, timestamp(entry.lastModified)].filter((time): time is number => time != null);
-  });
+async function loadDataStatus(): Promise<unknown> {
+  const fsCandidate = inferFsCandidate("../../data_status.json");
+  for (const candidate of ["./data_status.json", "/data_status.json", ...(fsCandidate ? [fsCandidate] : [])]) {
+    const loaded = await fetchJson(candidate);
+    if (loaded != null) return loaded.payload;
+  }
+  try {
+    return (await import("@data-status")).default;
+  } catch {
+    return null;
+  }
+}
+
+/** When the data last actually changed. The updater stamps changed_at in data_status.json for
+ * each feed only when its content changes, so routine checks that find nothing new do not move
+ * the date. Without that file, falls back to the generated_at stamps of the feeds. */
+function latestUpdate(status: unknown, ...loaded: (LoadedPayload | null)[]): string | null {
+  const stamped = isRecord(status)
+    ? Object.values(status).map((entry) => (isRecord(entry) ? timestamp(entry.changed_at) : null))
+    : [];
+  const generated = loaded.map((entry) => (entry && isRecord(entry.payload) ? timestamp(entry.payload.generated_at) : null));
+  const times = (stamped.some((time) => time != null) ? stamped : generated).filter((time): time is number => time != null);
   return times.length ? new Date(Math.max(...times)).toISOString() : null;
 }
 
 export async function loadRuntimeDataSource(): Promise<DashboardDataSource> {
-  const [loadedNngyk, loadedWastewater, loadedErviss] = await Promise.all([
-    loadRawNngykPayload(), loadRawWastewaterPayload(), loadRawErvissPayload(),
+  const [loadedNngyk, loadedWastewater, loadedErviss, status] = await Promise.all([
+    loadRawNngykPayload(), loadRawWastewaterPayload(), loadRawErvissPayload(), loadDataStatus(),
   ]);
-  return { ...combineFeeds(loadedNngyk, loadedWastewater, loadedErviss), updatedAt: latestUpdate(loadedNngyk, loadedWastewater, loadedErviss) };
+  return { ...combineFeeds(loadedNngyk, loadedWastewater, loadedErviss), updatedAt: latestUpdate(status, loadedNngyk, loadedWastewater, loadedErviss) };
 }
 
 function combineFeeds(loadedNngyk: LoadedPayload | null, loadedWastewater: LoadedPayload | null, loadedErviss: LoadedPayload | null): DashboardDataSource {

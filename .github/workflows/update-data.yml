@@ -1,12 +1,18 @@
-name: Update data (every 3 hours)
+name: Update data
 
+# ONI and the NNGYK wastewater report publish on Thursday mornings and ECDC ERVISS on Fridays,
+# so the updater runs hourly through those two days and every six hours otherwise. GitHub runs
+# scheduled workflows on a best-effort basis and skips some, which is why the release days get
+# many chances rather than one. Odd minutes avoid the busy top of the hour.
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "7 6-20 * * 4,5"
+    - cron: "37 */6 * * *"
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: data-update
@@ -15,18 +21,19 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     env:
       PYTHONDONTWRITEBYTECODE: "1"
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
           ref: main
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: "pip"
@@ -37,7 +44,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Generate, commit & push updated data (no rebase/merge)
+      # A source that fails is reported as a warning and the others are still saved. A one-off
+      # failure needs no attention; one that persists shows up in the freshness check below.
+      - name: Generate, commit & push updated data
         shell: bash
         run: |
           set -euo pipefail
@@ -55,11 +64,13 @@ jobs:
           }
 
           run_updater() {
-            python nngyk_agent.py --once
+            if ! python nngyk_agent.py --once; then
+              echo "::warning title=Data source failed::At least one source could not be refreshed; see the log above. The others were still saved."
+            fi
           }
 
           commit_changes() {
-            git add -A nngyk_all.json erviss_data wastewater.json
+            git add -A nngyk_all.json erviss_data wastewater.json data_status.json
 
             if git diff --cached --quiet; then
               echo "No data changes to commit."
@@ -90,3 +101,43 @@ jobs:
 
           echo "Push failed after retries."
           exit 1
+
+      # One issue per outage: opened when a feed falls behind, closed when it catches up. The
+      # issue notifies the repository owner once, instead of a failed-run email every hour.
+      - name: Check data freshness
+        if: ${{ !cancelled() }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+
+          TITLE="Dashboard data is overdue"
+          python check_freshness.py > freshness.md
+          status=$?
+          cat freshness.md >> "$GITHUB_STEP_SUMMARY"
+          cat freshness.md
+
+          if [ "$status" -ne 0 ] && [ "$status" -ne 3 ]; then
+            echo "Freshness check crashed (exit $status)."
+            exit "$status"
+          fi
+
+          open_issue=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
+
+          if [ "$status" -eq 3 ]; then
+            {
+              echo "At least one data feed has stopped updating. The updater keeps retrying; this issue closes itself once every feed is current again."
+              echo
+              cat freshness.md
+              echo
+              echo "Latest check: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            } > issue.md
+            if [ -z "$open_issue" ]; then
+              gh issue create --title "$TITLE" --body-file issue.md
+            else
+              gh issue edit "$open_issue" --body-file issue.md
+            fi
+          elif [ -n "$open_issue" ]; then
+            gh issue close "$open_issue" --comment "Every feed is current again."
+          fi
