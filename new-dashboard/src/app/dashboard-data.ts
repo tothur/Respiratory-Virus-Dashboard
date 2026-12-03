@@ -1,5 +1,5 @@
 import { INFLUENZA_ALL_KEY, type DashboardDataSource } from "../data/adapter";
-import type { DashboardSnapshot, VirologyDetectionRow, VirologyPositivityRow } from "../domain/model";
+import type { VirologyDetectionRow, VirologyPositivityRow } from "../domain/model";
 import type { Language } from "./copy";
 
 export const ONI_URL = "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei.html";
@@ -62,19 +62,21 @@ export interface ClinicalWeek {
   ariRate: number | null;
   sari: number | null;
   icu: number | null;
+  /** Viruses detected in samples from SARI patients that week, by virus. */
+  sariDetections: Record<string, number> | null;
 }
 
-export function clinicalWeeks(source: DashboardDataSource, snapshot: DashboardSnapshot): ClinicalWeek[] {
+export function clinicalWeeks(source: DashboardDataSource, season: number): ClinicalWeek[] {
   const weeks = new Map<number, ClinicalWeek>();
   function record(week: number): ClinicalWeek {
     const existing = weeks.get(week);
     if (existing) return existing;
-    const created = { week, ili: null, ari: null, iliRate: null, ariRate: null, sari: null, icu: null };
+    const created: ClinicalWeek = { week, ili: null, ari: null, iliRate: null, ariRate: null, sari: null, icu: null, sariDetections: null };
     weeks.set(week, created);
     return created;
   }
   for (const row of source.respiratoryData.weekly) {
-    if (row.year !== snapshot.selectedYear || (row.dataset ?? "NNGYK") !== "NNGYK" || (row.region ?? "National") !== "National") continue;
+    if (row.year !== season || (row.dataset ?? "NNGYK") !== "NNGYK" || (row.region ?? "National") !== "National") continue;
     if (row.virus === CLINICAL_SYNDROMES.ili) {
       Object.assign(record(row.week), { ili: row.cases ?? null, iliRate: row.ratePer100k ?? null });
     } else if (row.virus === CLINICAL_SYNDROMES.ari) {
@@ -82,7 +84,12 @@ export function clinicalWeeks(source: DashboardDataSource, snapshot: DashboardSn
     }
   }
   for (const row of source.respiratoryData.sariWeekly) {
-    if (row.year === snapshot.selectedYear) Object.assign(record(row.week), { sari: row.admissions ?? null, icu: row.icu ?? null });
+    if (row.year !== season) continue;
+    const detections = (row as { detections?: unknown }).detections;
+    Object.assign(record(row.week), {
+      sari: row.admissions ?? null, icu: row.icu ?? null,
+      sariDetections: detections && typeof detections === "object" ? detections as Record<string, number> : null,
+    });
   }
   return [...weeks.values()].sort((a, b) => weekRank(a.week) - weekRank(b.week));
 }
@@ -96,4 +103,44 @@ export function reportedDetections(rows: VirologyDetectionRow[], virus: string, 
   if (exact) return exact.detections;
   if (virus === "Influenza") return rows.find((row) => row.week === week && row.virus === INFLUENZA_ALL_KEY)?.detections ?? null;
   return null;
+}
+
+/** A week-on-week change. Counts below 50 change by whole people, where a percentage would overstate the move. */
+export interface Movement { value: number; kind: "relative" | "absolute" | "points" }
+
+export function countMovement(current: number | null | undefined, previous: number | null | undefined): Movement | null {
+  if (current == null || previous == null) return null;
+  if (previous < 50) return { value: current - previous, kind: "absolute" };
+  return { value: (100 * (current - previous)) / previous, kind: "relative" };
+}
+
+export function pointMovement(current: number | null | undefined, previous: number | null | undefined): Movement | null {
+  return current == null || previous == null ? null : { value: current - previous, kind: "points" };
+}
+
+/** Consecutive weekly rises (positive) or falls (negative) ending at the latest observation. */
+export function streak(values: (number | null)[]): number {
+  const observed = values.filter((value): value is number => value != null);
+  let count = 0;
+  let direction = 0;
+  for (let index = observed.length - 1; index > 0; index -= 1) {
+    const step = Math.sign(observed[index] - observed[index - 1]);
+    if (step === 0 || (direction !== 0 && step !== direction)) break;
+    direction = step;
+    count += 1;
+  }
+  return direction * count;
+}
+
+export function dateLabel(iso: string | null | undefined, language: Language): string {
+  if (!iso) return "–";
+  const date = new Date(iso);
+  if (!Number.isFinite(date.getTime())) return "–";
+  return new Intl.DateTimeFormat(language === "hu" ? "hu-HU" : "en-GB", { year: "numeric", month: "short", day: "numeric", timeZone: "Europe/Budapest" }).format(date);
+}
+
+/** Positivity of one virus across the season's weeks, for sparklines. */
+export function positivitySeries(rows: VirologyPositivityRow[], virus: string): (number | null)[] {
+  const weeks = [...new Set(rows.map((row) => row.week))].sort((a, b) => weekRank(a) - weekRank(b));
+  return weeks.map((week) => reportedValue(rows, virus, week));
 }

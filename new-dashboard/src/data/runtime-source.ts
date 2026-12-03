@@ -77,23 +77,25 @@ function inferFsCandidate(relativePath: string): string | null {
   }
 }
 
-async function fetchJson(url: string): Promise<unknown | null> {
+interface LoadedPayload { payload: unknown; location: string; lastModified?: string | null }
+
+async function fetchJson(url: string): Promise<{ payload: unknown; lastModified: string | null } | null> {
   try {
     const response = await fetch(url, { cache: "no-cache" });
     if (!response.ok) return null;
-    return await response.json();
+    return { payload: await response.json(), lastModified: response.headers.get("last-modified") };
   } catch {
     return null;
   }
 }
 
-async function loadRawNngykPayload(): Promise<{ payload: unknown; location: string } | null> {
+async function loadRawNngykPayload(): Promise<LoadedPayload | null> {
   const fsCandidate = inferFsCandidate("../../nngyk_all.json");
   const candidates = ["./nngyk_all.json", "/nngyk_all.json", ...(fsCandidate ? [fsCandidate] : [])];
 
   for (const candidate of candidates) {
-    const payload = await fetchJson(candidate);
-    if (payload != null) return { payload, location: candidate };
+    const loaded = await fetchJson(candidate);
+    if (loaded != null) return { ...loaded, location: candidate };
   }
 
   try {
@@ -104,7 +106,7 @@ async function loadRawNngykPayload(): Promise<{ payload: unknown; location: stri
   }
 }
 
-async function loadRawErvissPayload(): Promise<{ payload: unknown; location: string } | null> {
+async function loadRawErvissPayload(): Promise<LoadedPayload | null> {
   const fsCandidates = [
     inferFsCandidate("../../erviss_data/erviss_sari.json"),
     inferFsCandidate("../../erviss_sari.json"),
@@ -112,8 +114,8 @@ async function loadRawErvissPayload(): Promise<{ payload: unknown; location: str
   const candidates = ["./erviss_data/erviss_sari.json", "/erviss_data/erviss_sari.json", "./erviss_sari.json", "/erviss_sari.json", ...fsCandidates];
 
   for (const candidate of candidates) {
-    const payload = await fetchJson(candidate);
-    if (payload != null) return { payload, location: candidate };
+    const loaded = await fetchJson(candidate);
+    if (loaded != null) return { ...loaded, location: candidate };
   }
 
   try {
@@ -124,12 +126,12 @@ async function loadRawErvissPayload(): Promise<{ payload: unknown; location: str
   }
 }
 
-async function loadRawWastewaterPayload(): Promise<{ payload: unknown; location: string } | null> {
+async function loadRawWastewaterPayload(): Promise<LoadedPayload | null> {
   const fsCandidate = inferFsCandidate("../../wastewater.json");
   const candidates = ["./wastewater.json", "/wastewater.json", ...(fsCandidate ? [fsCandidate] : [])];
   for (const candidate of candidates) {
-    const payload = await fetchJson(candidate);
-    if (payload != null) return { payload, location: candidate };
+    const loaded = await fetchJson(candidate);
+    if (loaded != null) return { ...loaded, location: candidate };
   }
   try {
     const mod = await import("@wastewater");
@@ -179,7 +181,7 @@ function buildDataSourceFromNngyk(payload: unknown, location: string): Dashboard
     ratePer100k?: number;
     region: string;
   }>();
-  const sari = new Map<string, { year: number; week: number; admissions: number | null; icu: number | null }>();
+  const sari = new Map<string, { year: number; week: number; admissions: number | null; icu: number | null; detections?: Record<string, number> }>();
   const viroDetections = new Map<string, { year: number; week: number; virus: string; detections: number }>();
   const viroPositivity = new Map<string, { year: number; week: number; virus: string; positivity: number }>();
   const years = new Set<number>();
@@ -234,6 +236,14 @@ function buildDataSourceFromNngyk(payload: unknown, location: string): Dashboard
         const current = sari.get(key) ?? { year: seasonYear, week, admissions: null, icu: null };
         if (admissions != null) current.admissions = (current.admissions ?? 0) + admissions;
         if (icu != null) current.icu = (current.icu ?? 0) + icu;
+        if (isRecord(sariObj.detections)) {
+          const detections: Record<string, number> = { ...(current.detections ?? {}) };
+          for (const [name, value] of Object.entries(sariObj.detections)) {
+            const count = toFiniteNumber(value);
+            if (count != null && count >= 0) detections[normalizeVirusName(name)] = count;
+          }
+          if (Object.keys(detections).length) current.detections = detections;
+        }
         sari.set(key, current);
         years.add(seasonYear);
       }
@@ -385,10 +395,31 @@ function applyErvissPayload(base: DashboardDataSource, payload: unknown, locatio
   );
 }
 
+function timestamp(value: unknown): number | null {
+  if (typeof value !== "string" || !value.trim()) return null;
+  const time = Date.parse(value);
+  return Number.isFinite(time) ? time : null;
+}
+
+/** The most recent moment any feed was refreshed: the generated_at stamps of the ERVISS and
+ * wastewater files and the Last-Modified header of the served ONI extract. */
+function latestUpdate(...loaded: (LoadedPayload | null)[]): string | null {
+  const times = loaded.flatMap((entry) => {
+    if (!entry) return [];
+    const generated = isRecord(entry.payload) ? timestamp(entry.payload.generated_at) : null;
+    return [generated, timestamp(entry.lastModified)].filter((time): time is number => time != null);
+  });
+  return times.length ? new Date(Math.max(...times)).toISOString() : null;
+}
+
 export async function loadRuntimeDataSource(): Promise<DashboardDataSource> {
   const [loadedNngyk, loadedWastewater, loadedErviss] = await Promise.all([
     loadRawNngykPayload(), loadRawWastewaterPayload(), loadRawErvissPayload(),
   ]);
+  return { ...combineFeeds(loadedNngyk, loadedWastewater, loadedErviss), updatedAt: latestUpdate(loadedNngyk, loadedWastewater, loadedErviss) };
+}
+
+function combineFeeds(loadedNngyk: LoadedPayload | null, loadedWastewater: LoadedPayload | null, loadedErviss: LoadedPayload | null): DashboardDataSource {
   let base: DashboardDataSource;
 
   if (!loadedNngyk) {
