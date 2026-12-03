@@ -32,8 +32,8 @@ interface TrendArgs {
 
 export function trendColors(dark: boolean) {
   return dark
-    ? { accent: "#8fd6c3", hospital: "#9dbcf0", icu: "#ecb77f", muted: "#8b9b97", text: "#eef3ef", grid: "#263433", axis: "#3a4a48", panel: "#141e1e", alert: "#f0a27f", compare: "#7f8f8b" }
-    : { accent: "#1f6b57", hospital: "#4a6fa8", icu: "#b0662a", muted: "#5d6a64", text: "#192722", grid: "#e6ebe7", axis: "#cfd8d2", panel: "#ffffff", alert: "#b4532f", compare: "#9aa59f" };
+    ? { accent: "#9cc6ea", hospital: "#c3a8e6", icu: "#ecb77f", muted: "#8d9aa8", text: "#edf2f7", grid: "#24303c", axis: "#374452", panel: "#151d26", alert: "#f0a27f", compare: "#7f8c99" }
+    : { accent: "#2b6688", hospital: "#7a5a9e", icu: "#b0662a", muted: "#5a6672", text: "#17212b", grid: "#e5eaf0", axis: "#cfd7e0", panel: "#ffffff", alert: "#b4532f", compare: "#9aa5b0" };
 }
 
 /** The smallest round number at or above value (1, 1.5, 2, 2.5, 3, 4, 5, 6, 8 or 10 times a power of ten). */
