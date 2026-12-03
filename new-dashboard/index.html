@@ -17,6 +17,46 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..750&amp;family=Inter+Tight:wght@400..750&amp;display=swap" />
     <title>Respiratory Virus Dashboard</title>
+    <script>
+      // iPhone Duo detection, before first paint. Sets data-form-factor on <html> to
+      // "duo-outer" (466 x 678 pt cover screen) or "duo-inner" (about 626-669 x
+      // 890-951 pt unfolded screen) and leaves it unset everywhere else. Both sizes sit
+      // between the iPhone (440 pt max) and iPad (744 pt min) widths, and a touch-only
+      // pointer rules out desktop windows. Re-checked on resize, because folding or
+      // unfolding swaps the screen. ?formFactor=duo-outer|duo-inner|auto overrides it
+      // for testing. Keep in sync with src/app/formFactor.ts.
+      (function () {
+        var root = document.documentElement;
+        var override = null;
+        try {
+          var requested = new URLSearchParams(window.location.search).get("formFactor");
+          if (requested === "auto") window.sessionStorage.removeItem("rvd-form-factor");
+          else if (requested === "duo-outer" || requested === "duo-inner") window.sessionStorage.setItem("rvd-form-factor", requested);
+          override = window.sessionStorage.getItem("rvd-form-factor");
+        } catch (error) {}
+        function detect() {
+          if (override) return override;
+          var touchOnly = window.matchMedia && window.matchMedia("(hover: none) and (pointer: coarse)").matches;
+          if (!touchOnly) return null;
+          var short = Math.min(window.screen.width, window.screen.height);
+          var long = Math.max(window.screen.width, window.screen.height);
+          var outerScreen = short >= 450 && short <= 490 && long >= 640 && long <= 720;
+          var innerScreen = short >= 610 && short <= 700 && long >= 860 && long <= 1000;
+          if (!outerScreen && !innerScreen) return null;
+          // window.screen can keep reporting one display after a fold, so the visible
+          // window decides which screen shows the page; 520 pt splits the two.
+          return Math.min(window.innerWidth, window.innerHeight) >= 520 ? "duo-inner" : "duo-outer";
+        }
+        function apply() {
+          var formFactor = detect();
+          if (formFactor) root.setAttribute("data-form-factor", formFactor);
+          else root.removeAttribute("data-form-factor");
+        }
+        apply();
+        window.addEventListener("resize", apply);
+        window.addEventListener("orientationchange", apply);
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
