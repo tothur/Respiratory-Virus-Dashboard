@@ -163,7 +163,7 @@ const STRINGS = {
     trendFlat: "Flat",
     trendEmpty: "No recent ILI or positivity trend data.",
     rigorTitle: "Epidemiological rigor",
-    rigorNote: "Comparable indicators using rates, baseline z-scores, age split and data-quality signals.",
+    rigorNote: "Comparable indicators using rates, baseline z-scores and data-quality signals.",
     rigorAria: "Epidemiological rigor indicators",
     rigorIliRateCard: "ILI rate (per 100k)",
     rigorSariRateCard: "SARI admissions rate (per 100k)",
@@ -171,16 +171,9 @@ const STRINGS = {
     rigorZScore: "Z-score vs baseline",
     rigorBaselineSample: "Baseline seasons",
     rigorBaselineMean: "Baseline mean",
-    rigorAgeSplitTitle: "ILI age split (latest week)",
-    rigorAgeMissing: "Age split is unavailable in the current data source.",
-    rigorAge0to14: "Age 0-14",
-    rigorAge15to34: "Age 15-34",
-    rigorAge35to59: "Age 35-59",
-    rigorAge60plus: "Age 60+",
     rigorQualityTitle: "Uncertainty and data quality",
     rigorQualityCoverage: "Coverage",
     rigorQualityBaseline: "Baseline robustness",
-    rigorQualityAge: "Age split availability",
     rigorQualityGood: "Good",
     rigorQualityModerate: "Moderate",
     rigorQualityLimited: "Limited",
@@ -210,7 +203,6 @@ const STRINGS = {
     statsFirstCrossing: "First threshold crossing",
     statsWeeksAbove: "Weeks above threshold",
     statsLatestSari: "Hospital SARI/ICU",
-    statsAgeSplit: "This-week ILI age split",
     chartIli: "Flu-like illness",
     chartIliSubtitle: "Season {season} (threshold {threshold})",
     chartSari: "SARI hospital admissions",
@@ -341,7 +333,7 @@ const STRINGS = {
     trendFlat: "Változatlan",
     trendEmpty: "Nincs friss ILI- vagy pozitivitási trendadat.",
     rigorTitle: "Epidemiológiai megalapozottság",
-    rigorNote: "Összehasonlítható mutatók: 100 ezer főre vetített ráta, bázis z-score, korcsoporti megoszlás és adatminőségi jelzések.",
+    rigorNote: "Összehasonlítható mutatók: 100 ezer főre vetített ráta, bázis z-score és adatminőségi jelzések.",
     rigorAria: "Epidemiológiai megalapozottsági mutatók",
     rigorIliRateCard: "ILI ráta (100 ezer főre)",
     rigorSariRateCard: "SARI felvételi ráta (100 ezer főre)",
@@ -349,16 +341,9 @@ const STRINGS = {
     rigorZScore: "Z-score a bázishoz",
     rigorBaselineSample: "Bázis szezonok",
     rigorBaselineMean: "Bázis átlag",
-    rigorAgeSplitTitle: "ILI korcsoporti megoszlás (legfrissebb hét)",
-    rigorAgeMissing: "A korcsoporti megoszlás nem elérhető az aktuális adatforrásban.",
-    rigorAge0to14: "0-14 év",
-    rigorAge15to34: "15-34 év",
-    rigorAge35to59: "35-59 év",
-    rigorAge60plus: "60+ év",
     rigorQualityTitle: "Bizonytalanság és adatminőség",
     rigorQualityCoverage: "Lefedettség",
     rigorQualityBaseline: "Bázis megbízhatóság",
-    rigorQualityAge: "Korcsoporti adat",
     rigorQualityGood: "Jó",
     rigorQualityModerate: "Közepes",
     rigorQualityLimited: "Korlátozott",
@@ -388,7 +373,6 @@ const STRINGS = {
     statsFirstCrossing: "Első küszöbátlépés",
     statsWeeksAbove: "Küszöb feletti hetek",
     statsLatestSari: "Kórházi SARI/ICU",
-    statsAgeSplit: "Eheti ILI korcsoporti megoszlás",
     chartIli: "Influenzaszerű megbetegedés (ILI)",
     chartIliSubtitle: "Szezon: {season} (küszöb {threshold})",
     chartSari: "SARI kórházi felvételek",
@@ -872,6 +856,7 @@ export function App() {
   const [isSentinelVirologyOpen, setIsSentinelVirologyOpen] = useState<boolean>(false);
   const [isSeasonGlanceOpen, setIsSeasonGlanceOpen] = useState<boolean>(false);
   const [isWeeklyTableOpen, setIsWeeklyTableOpen] = useState<boolean>(false);
+  const [isWastewaterOpen, setIsWastewaterOpen] = useState<boolean>(false);
   const [isHungarySectionOpen, setIsHungarySectionOpen] = useState<boolean>(true);
   const [isEuSectionOpen, setIsEuSectionOpen] = useState<boolean>(false);
   const [isHistoricalOpen, setIsHistoricalOpen] = useState<boolean>(false);
@@ -1460,15 +1445,6 @@ export function App() {
       buildSariAdmissionsSeriesForYear
     );
 
-    const ageSplitCandidates = dataSource.iliAgeSplits
-      .filter((point) => point.year === snapshot.selectedYear)
-      .slice()
-      .sort((a, b) => seasonWeekCompare(a.week, b.week));
-    const preferredAgeSplitWeek = iliMetric.latestWeek;
-    const ageSplit =
-      ageSplitCandidates.find((point) => point.week === preferredAgeSplitWeek) ??
-      (ageSplitCandidates.length ? ageSplitCandidates[ageSplitCandidates.length - 1] : null);
-
     const iliCoverageRatio = coverageRatioFromSeries(currentIliSeries);
     const sariCoverageRatio = coverageRatioFromSeries(currentSariSeries);
     const combinedCoverageRatio =
@@ -1476,29 +1452,23 @@ export function App() {
         ? (iliCoverageRatio + sariCoverageRatio) / 2
         : iliCoverageRatio ?? sariCoverageRatio;
     const baselineCount = Math.min(iliMetric.baseline.baselineCount, sariMetric.baseline.baselineCount);
-    const ageSplitAvailable = ageSplit != null;
 
     const coverageLevel: "good" | "moderate" | "limited" =
       combinedCoverageRatio == null ? "limited" : combinedCoverageRatio >= 0.9 ? "good" : combinedCoverageRatio >= 0.75 ? "moderate" : "limited";
     const baselineLevel: "good" | "moderate" | "limited" =
       baselineCount >= 5 ? "good" : baselineCount >= 3 ? "moderate" : "limited";
-    const ageLevel: "good" | "moderate" | "limited" = ageSplitAvailable ? "good" : "limited";
 
     return {
       iliMetric,
       sariMetric,
-      ageSplit,
       quality: {
         coverageRatio: combinedCoverageRatio,
         baselineCount,
-        ageSplitAvailable,
         coverageLevel,
         baselineLevel,
-        ageLevel,
       },
     };
   }, [
-    dataSource.iliAgeSplits,
     dataSource.respiratoryData.sariWeekly,
     dataSource.respiratoryData.weekly,
     snapshot.availableYears,
@@ -1989,36 +1959,6 @@ export function App() {
                     {snapshot.stats.latestSariAdmissions ?? "-"} / {snapshot.stats.latestSariIcu ?? "-"}
                   </strong>
                 </article>
-                <article className="stat-card stat-card-age-split">
-                  <div className="stat-card-ili-head">
-                    <h3>{t.rigorAgeSplitTitle}</h3>
-                    <span className="stat-week-chip">
-                      {epidemiology.ageSplit ? formatWeek(epidemiology.ageSplit.week, language) : "–"}
-                    </span>
-                  </div>
-                  {epidemiology.ageSplit ? (
-                    <div className="age-bracket-grid">
-                      <div className="age-bracket age-bracket-child">
-                        <span>{t.rigorAge0to14}</span>
-                        <strong>{epidemiology.ageSplit.age0to14.toFixed(1)}%</strong>
-                      </div>
-                      <div className="age-bracket age-bracket-young">
-                        <span>{t.rigorAge15to34}</span>
-                        <strong>{epidemiology.ageSplit.age15to34.toFixed(1)}%</strong>
-                      </div>
-                      <div className="age-bracket age-bracket-adult">
-                        <span>{t.rigorAge35to59}</span>
-                        <strong>{epidemiology.ageSplit.age35to59.toFixed(1)}%</strong>
-                      </div>
-                      <div className="age-bracket age-bracket-senior">
-                        <span>{t.rigorAge60plus}</span>
-                        <strong>{epidemiology.ageSplit.age60plus.toFixed(1)}%</strong>
-                      </div>
-                    </div>
-                  ) : (
-                    <p className="stat-card-note">{t.rigorAgeMissing}</p>
-                  )}
-                </article>
               </section>
             </section>
 
@@ -2395,9 +2335,6 @@ export function App() {
                 <span className={`rigor-pill ${qualityCardClass(epidemiology.quality.baselineLevel)}`}>
                   {t.rigorQualityBaseline}: {qualityLabelFor(epidemiology.quality.baselineLevel)} (n={epidemiology.quality.baselineCount})
                 </span>
-                <span className={`rigor-pill ${qualityCardClass(epidemiology.quality.ageLevel)}`}>
-                  {t.rigorQualityAge}: {qualityLabelFor(epidemiology.quality.ageLevel)}
-                </span>
               </div>
             </article>
           </div>
@@ -2513,41 +2450,60 @@ export function App() {
               <header className="virology-header wastewater-header">
                 <div>
                   <h2>{t.wastewaterTitle}</h2>
-                  <p>{t.wastewaterNote}</p>
+                  {isWastewaterOpen ? <p>{t.wastewaterNote}</p> : null}
                 </div>
-                {snapshot.wastewater.sourceUrl ? (
-                  <a className="source-link" href={snapshot.wastewater.sourceUrl} target="_blank" rel="noreferrer">
-                    {t.wastewaterSource}
-                  </a>
-                ) : null}
+                <button
+                  type="button"
+                  className="section-toggle"
+                  aria-expanded={isWastewaterOpen}
+                  aria-controls="wastewater-monitoring-content"
+                  aria-label={`${isWastewaterOpen ? t.sectionCollapse : t.sectionExpand}: ${t.wastewaterTitle}`}
+                  onClick={() => setIsWastewaterOpen((open) => !open)}
+                >
+                  <span className={`section-toggle-icon ${isWastewaterOpen ? "open" : ""}`} aria-hidden="true">
+                    ▾
+                  </span>
+                  <span>{isWastewaterOpen ? t.sectionCollapse : t.sectionExpand}</span>
+                </button>
               </header>
-              {snapshot.wastewater.available ? (
-                <div className="wastewater-content">
-                  <EChartsPanel
-                    title={t.wastewaterChart}
-                    subtitle={`${t.wastewaterChartSubtitle} · ${wastewaterWeekLabel}`}
-                    option={wastewaterOption}
-                  />
-                  <article className="virology-list-card wastewater-latest">
-                    <h3>{t.wastewaterLatest}</h3>
-                    <ul>
-                      {latestWastewaterRows.map((row) => (
-                        <li key={`${row.year}-${row.week}-${row.virus}`} className={virusClassName(row.virus)}>
-                          <span className="pathogen-name">
-                            <span className="virus-dot" aria-hidden="true" />
-                            {displayVirusLabel(row.virus, language)}
-                          </span>
-                          <strong>
-                            {row.concentration.toLocaleString(language === "hu" ? "hu-HU" : "en-US", { maximumFractionDigits: 0 })} GC/L
-                          </strong>
-                        </li>
-                      ))}
-                    </ul>
-                  </article>
-                </div>
-              ) : (
-                <p className="virology-empty">{t.wastewaterUnavailable}</p>
-              )}
+              <div id="wastewater-monitoring-content" hidden={!isWastewaterOpen}>
+                {isWastewaterOpen ? (
+                  <div className="wastewater-panel">
+                    {snapshot.wastewater.sourceUrl ? (
+                      <a className="source-link" href={snapshot.wastewater.sourceUrl} target="_blank" rel="noreferrer">
+                        {t.wastewaterSource}
+                      </a>
+                    ) : null}
+                    {snapshot.wastewater.available ? (
+                      <div className="wastewater-content">
+                        <EChartsPanel
+                          title={t.wastewaterChart}
+                          subtitle={`${t.wastewaterChartSubtitle} · ${wastewaterWeekLabel}`}
+                          option={wastewaterOption}
+                        />
+                        <article className="virology-list-card wastewater-latest">
+                          <h3>{t.wastewaterLatest}</h3>
+                          <ul>
+                            {latestWastewaterRows.map((row) => (
+                              <li key={`${row.year}-${row.week}-${row.virus}`} className={virusClassName(row.virus)}>
+                                <span className="pathogen-name">
+                                  <span className="virus-dot" aria-hidden="true" />
+                                  {displayVirusLabel(row.virus, language)}
+                                </span>
+                                <strong>
+                                  {row.concentration.toLocaleString(language === "hu" ? "hu-HU" : "en-US", { maximumFractionDigits: 0 })} GC/L
+                                </strong>
+                              </li>
+                            ))}
+                          </ul>
+                        </article>
+                      </div>
+                    ) : (
+                      <p className="virology-empty">{t.wastewaterUnavailable}</p>
+                    )}
+                  </div>
+                ) : null}
+              </div>
             </section>
           </div>
         ) : null}
