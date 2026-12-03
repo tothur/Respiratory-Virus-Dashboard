@@ -70,8 +70,14 @@ p { margin: 0; }
 .segmented button { padding: 6px 11px; border: 0; border-radius: 5px; background: transparent; color: var(--muted); min-height: 32px; white-space: nowrap; font-size: 12px; font-weight: 600; }
 .segmented button:hover:not(:disabled) { color: var(--ink); }
 .segmented button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
-.theme-control select, .season-control select, .chart-select select { border: 1px solid var(--border); border-radius: 7px; background: var(--panel); padding: 7px 9px; max-width: 100%; min-height: 36px; }
-.theme-control select { background: var(--soft); font-size: 12px; }
+.chart-select select { border: 1px solid var(--border); border-radius: 7px; background: var(--panel); padding: 7px 9px; max-width: 100%; min-height: 36px; }
+/* Language and theme share one pill, as on the Climate Dashboard. */
+.preferences-control { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid var(--border); border-radius: 8px; background: var(--soft); }
+.preferences-control .segmented { padding: 0; border: 0; background: none; }
+.preferences-divider { width: 1px; height: 18px; margin: 0 3px; background: var(--border); }
+.theme-cycle-button { display: inline-grid; place-items: center; min-width: 34px; min-height: 32px; padding: 0 8px; border: 0; border-radius: 5px; background: transparent; color: var(--ink); }
+.theme-cycle-button:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.theme-cycle-button svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------- Page heading ---------- */
 .shell { width: min(100%, var(--max-width)); padding: 26px 28px 0; margin: 0 auto; }
@@ -80,11 +86,13 @@ p { margin: 0; }
 .page-heading > div:first-child > p { margin-top: 6px; max-width: 78ch; color: var(--muted); }
 .overview-heading { margin: 0 0 20px; }
 .heading-meta { display: flex; align-items: flex-end; flex-direction: column; gap: 7px; flex-shrink: 0; }
-.season-control { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: 12px; font-weight: 600; }
-.season-control select { color: var(--ink); font-variant-numeric: tabular-nums; min-height: 35px; }
+/* The season picker is one box: the "Season" label and the selected season inside it. */
+.season-control { display: inline-flex; align-items: center; gap: 4px; min-height: 48px; padding: 0 4px 0 15px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel); color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer; }
+.season-control:hover { border-color: color-mix(in srgb, var(--ink) 30%, var(--border)); }
+.season-control:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.season-control select { min-height: 44px; padding: 0 10px; border: 0; background: transparent; color: var(--ink); font-size: 16px; font-weight: 650; font-variant-numeric: tabular-nums; cursor: pointer; }
+.season-control select:focus-visible { outline: none; }
 .period-line { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
-.heading-meta .period-line { white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; }
-.as-of { padding: 2px 8px; border-radius: 999px; background: var(--fall-soft); color: var(--fall); font-size: 11px; font-weight: 650; }
 .loading-state, .data-notice { padding: 14px 18px; margin-bottom: 14px; }
 .data-notice { border: 1px solid var(--border); border-radius: var(--radius); background: var(--soft); }
 
@@ -239,7 +247,7 @@ p { margin: 0; }
 .site-footer nav { display: flex; gap: 8px 18px; flex-wrap: wrap; }
 .site-footer a { text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
-.footer-updated { font-variant-numeric: tabular-nums; }
+.footer-latest, .footer-updated { font-variant-numeric: tabular-nums; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1240px) {
@@ -279,7 +287,7 @@ p { margin: 0; }
   .brand-mark img { width: 18px; height: 18px; }
   .masthead-controls { gap: 5px; }
   .language-switch button { padding-inline: 6px; min-height: 27px; }
-  .theme-control select { min-height: 32px; padding-inline: 4px; }
+  .theme-cycle-button { min-height: 27px; min-width: 30px; padding-inline: 5px; }
   .main-nav { grid-row: 2; grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .main-nav a { min-height: 39px; padding: 6px; font-size: 13px; }
   .shell { padding: 17px 13px 0; }

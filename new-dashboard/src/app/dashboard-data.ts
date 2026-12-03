@@ -26,14 +26,29 @@ export function weekLabel(week: number, language: Language): string {
   return `${language === "hu" ? "H" : "W"}${String(week).padStart(2, "0")}`;
 }
 
-export function weekPeriod(season: number, week: number | null, language: Language, calendarYear?: number | null): string {
-  if (week == null) return "–";
+function weekBounds(season: number, week: number, calendarYear?: number | null): { year: number; monday: Date; sunday: Date } {
   const year = calendarYear ?? (week >= 40 ? season : season + 1);
   const january4 = new Date(Date.UTC(year, 0, 4));
   const monday = new Date(Date.UTC(year, 0, 4 - ((january4.getUTCDay() + 6) % 7) + 7 * (week - 1)));
-  const sunday = new Date(monday.getTime() + 6 * 86400000);
+  return { year, monday, sunday: new Date(monday.getTime() + 6 * 86400000) };
+}
+
+export function weekPeriod(season: number, week: number | null, language: Language, calendarYear?: number | null): string {
+  if (week == null) return "–";
+  const { year, monday, sunday } = weekBounds(season, week, calendarYear);
   const formatter = new Intl.DateTimeFormat(language, { day: "numeric", month: "short", timeZone: "UTC" });
   return `${year} ${weekLabel(week, language)} · ${formatter.format(monday)} – ${formatter.format(sunday)}`;
+}
+
+/** A compact week label for tight spaces: "W47 · Nov 16 – 22", "H47 · nov. 16–22.". */
+export function shortWeekPeriod(season: number, week: number | null, language: Language): string {
+  if (week == null) return "–";
+  const { monday, sunday } = weekBounds(season, week);
+  const formatter = new Intl.DateTimeFormat(language, { day: "numeric", month: "short", timeZone: "UTC" }) as Intl.DateTimeFormat & {
+    formatRange?: (start: Date, end: Date) => string;
+  };
+  const range = formatter.formatRange?.(monday, sunday) ?? `${formatter.format(monday)} – ${formatter.format(sunday)}`;
+  return `${weekLabel(week, language)} · ${range}`;
 }
 
 /** Formats a number; with fixed, always shows the given decimals (1,505.0 rather than 1,505) so table columns line up. */
