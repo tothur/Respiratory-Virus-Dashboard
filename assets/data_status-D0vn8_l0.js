@@ -1,1 +1,0 @@
-const t={latest_week:"2026-W47",changed_at:"2026-12-03T10:43:58+00:00"},e={latest_week:"2026-W47",changed_at:"2026-12-03T10:39:43+00:00"},a={latest_week:"2026-W47",changed_at:"2026-11-26T16:52:01+00:00"},s={oni:t,erviss:e,wastewater:a};export{s as default,e as erviss,t as oni,a as wastewater};
