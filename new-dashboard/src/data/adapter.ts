@@ -32,6 +32,8 @@ export interface DashboardDataSource {
   seasonLabels: Record<string, string>;
   wastewater: WastewaterSourceData;
   note?: string;
+  /** ISO time of the most recent feed refresh, when the feeds carry one. */
+  updatedAt?: string | null;
 }
 
 export function createBundledDataSource(note?: string): DashboardDataSource {

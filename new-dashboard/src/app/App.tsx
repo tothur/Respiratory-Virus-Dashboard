@@ -2,8 +2,8 @@ import { useEffect, useMemo, useState, type MouseEvent } from "react";
 import { buildDashboardSnapshot, createBundledDataSource, type DashboardDataSource } from "../data/adapter";
 import { loadRuntimeDataSource } from "../data/runtime-source";
 import { copy, type Language, type Page } from "./copy";
-import { clinicalWeeks, ERVISS_URL, ONI_URL, weekPeriod } from "./dashboard-data";
-import { EuPage, HungaryPage, OverviewPage, type PageProps } from "./Pages";
+import { clinicalWeeks, dateLabel, ERVISS_URL, ONI_URL, weekPeriod } from "./dashboard-data";
+import { EuPage, HungaryPage, OverviewPage, type PageProps, type SeasonData } from "./Pages";
 
 type Theme = "system" | "light" | "dark";
 interface Route { page: Page; section?: string }
@@ -73,8 +73,8 @@ function scrollToSection(section?: string) {
 
 function Contents({ route, labels }: { route: Route; labels: typeof copy.en }) {
   const entries = route.page === "hungary"
-    ? [["community", labels.community], ["hospital", labels.hospital], ["sentinel", labels.huLab], ["season-comparison", labels.compare], ["clinical-data", labels.weeklyHu], ["hu-wastewater", labels.wastewater]]
-    : [["positivity", labels.positivityTrend], ["detections", labels.detections], ["eu-data", labels.weeklyEu]];
+    ? [["community", labels.community], ["hospital", labels.hospital], ["sentinel", labels.huLab], ["hu-wastewater", labels.wastewater], ["clinical-data", labels.weeklyHu]]
+    : [["positivity", labels.euLab], ["detections", labels.detections], ["eu-data", labels.weeklyEu]];
   return <aside className="contents-rail">
     <nav aria-label={labels.onPage}>
       <h2>{labels.onPage}</h2>
@@ -129,8 +129,13 @@ export function App() {
   useEffect(() => { if (ready) scrollToSection(route.section); }, [ready, route.page, route.section]);
 
   const snapshot = useMemo(() => source ? buildDashboardSnapshot(source, season) : null, [source, season]);
-  const rows = useMemo(() => source && snapshot ? clinicalWeeks(source, snapshot) : [], [snapshot, source]);
-  const data: PageProps | null = snapshot ? { snapshot, rows, labels: t, language, dark, compact } : null;
+  const rows = useMemo(() => source && snapshot ? clinicalWeeks(source, snapshot.selectedYear) : [], [snapshot, source]);
+  const previous = useMemo<SeasonData | null>(() => {
+    if (!source || !snapshot || !snapshot.availableYears.includes(snapshot.selectedYear - 1)) return null;
+    const year = snapshot.selectedYear - 1;
+    return { snapshot: buildDashboardSnapshot(source, year), rows: clinicalWeeks(source, year) };
+  }, [snapshot, source]);
+  const data: PageProps | null = snapshot ? { snapshot, rows, previous, labels: t, language, dark, compact } : null;
   const huWeek = rows[rows.length - 1]?.week ?? null;
   const euWeek = snapshot?.euVirology.latestWeek ?? null;
   const selectedTitle = route.page === "overview" ? t.overviewTitle : route.page === "hungary" ? t.hungaryTitle : t.euTitle;
@@ -145,7 +150,7 @@ export function App() {
     <div><h1>{selectedTitle}</h1><p>{selectedNote}</p></div>
     <div className="heading-meta">
       {snapshot && (route.page === "eu" ? euWeek != null : huWeek != null) ? <p className="period-line">
-        {weekPeriod(snapshot.selectedYear, route.page === "eu" ? euWeek : huWeek, language)}
+        <span className="as-of">{t.latestData}</span>{weekPeriod(snapshot.selectedYear, route.page === "eu" ? euWeek : huWeek, language)}
       </p> : null}
       <label className="season-control"><span>{t.season}</span>
         <select id="year-select" value={snapshot?.selectedYear ?? ""} disabled={!ready} onChange={(event) => {
@@ -195,11 +200,12 @@ export function App() {
         </div>
       </div>}
       <footer className="site-footer">
-        <span>{t.footerTitle}</span>
+        <span className="footer-credit">{t.footerCredit}</span>
         <nav aria-label={t.sources}>
           <a target="_blank" rel="noreferrer" href={ONI_URL}>{t.oni} ↗</a>
           <a target="_blank" rel="noreferrer" href={ERVISS_URL}>{t.erviss} ↗</a>
         </nav>
+        <span className="footer-updated">{t.dataUpdated}: <time dateTime={source?.updatedAt ?? undefined}>{dateLabel(source?.updatedAt, language)}</time></span>
       </footer>
     </main>
   </>;
