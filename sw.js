@@ -34,7 +34,12 @@ self.addEventListener("fetch", (event) => {
   }
 
   if (request.mode === "navigate") {
-    event.respondWith(fetch(request).catch(() => caches.match("./index.html")));
+    // Check the page with the server on every visit instead of using the browser's copy (GitHub
+    // Pages allows caching it for 10 minutes), so a new release shows up at once. The bundles it
+    // points to have content-hashed names, so they never go stale. Offline, use the cached page.
+    event.respondWith(
+      fetch(request.url, { cache: "no-cache", credentials: "same-origin" }).catch(() => caches.match("./index.html"))
+    );
     return;
   }
 
