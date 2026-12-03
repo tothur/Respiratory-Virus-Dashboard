@@ -6,7 +6,8 @@ export const ONI_URL = "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-e
 export const ERVISS_URL = "https://www.ecdc.europa.eu/en/publications-data/european-respiratory-virus-surveillance-summary-erviss";
 export const MONITORED_VIRUSES = ["Influenza", "RSV", "SARS-CoV-2"] as const;
 export type MonitoredVirus = typeof MONITORED_VIRUSES[number];
-export const CLINICAL_SYNDROMES = { ili: "ILI (influenza-like illness)", ari: "ARI (acute respiratory infection)" } as const;
+// Data keys: they must match the "virus" values in nngyk_all.json, so they are not display text.
+export const CLINICAL_SYNDROMES = { ili: "ILI (flu-like illness)", ari: "ARI (acute respiratory infection)" } as const;
 
 export function weekRank(week: number): number {
   return week >= 40 ? week : week + 53;

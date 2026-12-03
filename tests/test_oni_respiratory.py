@@ -33,9 +33,20 @@ class OniRespiratoryTests(unittest.TestCase):
         self.assertEqual(current["ili"], {"cases": 22000, "rate_per_100k": 230.9})
         self.assertEqual(current["lab:SARS-CoV-2"], {"tests": 179, "detections": {"SARS-CoV-2": 29}, "positivity": 16.2})
         self.assertEqual(current["sari_detections"], {"Influenza": 8})
-        self.assertNotIn("lab:Influenza", current)
+        # ONI labelled the W47 influenza row "42. hét"; its 179 samples match the W47 SARS-CoV-2 table.
+        self.assertEqual(current["lab:Influenza"], {"tests": 179, "detections": {"Influenza A(H3)": 12, "Influenza B": 1}, "positivity": 7.3})
         self.assertNotIn((2026, 42), observations)
         self.assertEqual(observations[2026, 46]["lab:Influenza"]["positivity"], 1.1)
+
+    def test_mislabelled_last_row_without_matching_samples_is_dropped(self):
+        page = article(2026, 47, "".join((
+            table(INFLUENZA_HEADER, ("2026. 46. hét", "176", "2", "0"), ("2026. 42. hét", "150", "12", "1")),
+            table(("Hetek", "Sentinel háziorvosok által küldött minták száma", "Ebből SARS‑CoV‑2 pozitív", "pozitivitási arány %"),
+                  ("2026. 47. hét", "179", "29", "16,2")),
+        )))
+        observations = article_observations(page, (2026, 47))
+        self.assertNotIn("lab:Influenza", observations[2026, 47])
+        self.assertNotIn((2026, 42), observations)
 
     def test_sample_count_is_not_a_week_and_missing_subtype_is_not_zero(self):
         page = article(2026, 50, table(INFLUENZA_HEADER[1:], ("51", "1", "-")))
