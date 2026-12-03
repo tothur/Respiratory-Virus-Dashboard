@@ -428,7 +428,7 @@ function ClinicalTable({ props }: { props: PageProps }) {
       {ordered.map((row) => {
         const leader = snapshot.virology.positivityRows.filter((point) => point.week === row.week).sort((a, b) => b.positivity - a.positivity)[0];
         return <tr key={row.week}><th scope="row">{weekLabel(row.week, language)}</th>
-          {fields.map((field) => <td key={field.key}>{number(row[field.key], language, field.decimals)}</td>)}
+          {fields.map((field) => <td key={field.key}>{number(row[field.key], language, field.decimals, true)}</td>)}
           <td className="text-cell">{sariVirusText(row, language)}</td>
           <td>{leader ? <>{virusLabel(leader.virus, language)} · <Percent value={leader.positivity} language={language} /></> : "–"}</td>
         </tr>;

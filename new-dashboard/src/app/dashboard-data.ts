@@ -36,9 +36,10 @@ export function weekPeriod(season: number, week: number | null, language: Langua
   return `${year} ${weekLabel(week, language)} · ${formatter.format(monday)} – ${formatter.format(sunday)}`;
 }
 
-export function number(value: number | null | undefined, language: Language, decimals = 0): string {
+/** Formats a number; with fixed, always shows the given decimals (1,505.0 rather than 1,505) so table columns line up. */
+export function number(value: number | null | undefined, language: Language, decimals = 0, fixed = false): string {
   if (value == null || !Number.isFinite(value)) return "–";
-  return new Intl.NumberFormat(language, { maximumFractionDigits: decimals }).format(value);
+  return new Intl.NumberFormat(language, { maximumFractionDigits: decimals, minimumFractionDigits: fixed ? decimals : 0 }).format(value);
 }
 
 export function delta(value: number, language: Language, unit = "%"): string {
