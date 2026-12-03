@@ -23,6 +23,7 @@ export interface VirologyPositivityRow {
   label: string;
   virus: string;
   positivity: number;
+  tests?: number;
 }
 
 export interface VirologySnapshot {

@@ -1,10 +1,11 @@
 import type { EChartsOption, SeriesOption } from "echarts";
 import type { WastewaterPoint } from "../domain/model";
-import { displayVirusLabel, type UiLanguage } from "./virologyTrend";
+import { virusLabel } from "../app/dashboard-data";
+import type { Language } from "../app/copy";
 
 interface WastewaterTrendArgs {
   points: WastewaterPoint[];
-  language: UiLanguage;
+  language: Language;
   dark: boolean;
 }
 
@@ -25,7 +26,7 @@ export function buildWastewaterTrendOption({ points, language, dark }: Wastewate
     );
     const palette = COLORS[virus] ?? { light: "#64748b", dark: "#94a3b8" };
     return {
-      name: displayVirusLabel(virus, language),
+      name: virusLabel(virus, language),
       type: "line",
       data: weeks.map((week) => values.get(week) ?? null),
       smooth: 0.2,
@@ -59,7 +60,7 @@ export function buildWastewaterTrendOption({ points, language, dark }: Wastewate
       type: "category",
       data: weeks,
       boundaryGap: false,
-      axisLabel: { color: dark ? "#cbd5e1" : "#475569", hideOverlap: true },
+      axisLabel: { color: dark ? "#cbd5e1" : "#475569", hideOverlap: true, formatter: (label: string) => label.slice(-3).replace("W", language === "hu" ? "H" : "W") },
       axisLine: { lineStyle: { color: dark ? "rgba(148,163,184,.45)" : "rgba(15,23,42,.2)" } },
     },
     yAxis: {

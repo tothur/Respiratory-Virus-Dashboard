@@ -4,21 +4,13 @@ A static browser dashboard for Hungarian ONI respiratory surveillance with EU/EE
 
 Live dashboard: https://tothur.github.io/Respiratory-Virus-Dashboard/
 
-## What you see on the page
+## Dashboard pages
 
-- **Header controls:** Theme, language, and season selector.
-- **Alerts:** ILI threshold status plus leading virus by positivity (Hungary and EU/EEA).
-- **Season at a glance:** Peak vs latest, 3-week slope, WoW change, season phase, season-to-date burden, and severity ratios.
-- **Metric cards:** Total cases, peak week, latest week cases, SARI admissions, and SARI ICU.
-- **Weekly trend signals:** Which pathogens are surging or easing.
-- **ILI + SARI trend charts:** Weekly ILI curve and SARI admissions/ICU load.
-- **Historical comparisons:** Prior-season vs current-season charts (when multiple seasons are available).
-- **Virology panels:** Hungary sentinel detections/positivity with pathogen picker, plus EU/EEA detections and positivity.
-- **Accessible data table:** Full record list with sorting and context columns.
+- **Overview** (`#/overview`) leads with the latest Hungarian flu-like consultations, the change from the previous week, and a matched-week comparison with last season. Hospital admissions, Hungarian primary-care sentinel testing, and EU/EEA hospital sentinel positivity have separate summaries.
+- **Hungary** (`#/hungary`) covers acute respiratory and flu-like consultations in counts and published rates, hospital admissions and intensive care, and primary-care sentinel virology. Matched-season charts, sortable weekly observations and provisional wastewater concentrations sit in expandable sections below the main charts.
+- **EU/EEA** (`#/eu`) leads with hospital sentinel positivity by pathogen. The detections chart offers subtype filters, and the weekly table includes testing denominators where ECDC reports them.
 
-Open `index.html` in a browser to see the full layout with the bundled sample; if `nngyk_all.json` exists, it replaces the sample with parsed bulletin data.  
-Hungarian UI: open `index.html?lang=hu` (or `index.hu.html`, which redirects with the same language toggle).  
-If `erviss_data/erviss_sari.json` exists, EU/EEA detection and positivity panels will populate automatically.
+The header provides a shared season selector, English and Hungarian language controls, and a light, dark or system theme. Section links on the Hungary and EU/EEA pages open the corresponding chapter directly.
 
 ## Running locally
 

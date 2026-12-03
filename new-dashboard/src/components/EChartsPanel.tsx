@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import type { EChartsOption } from "echarts";
 import { init, use, type EChartsType } from "echarts/core";
 import { LineChart, BarChart, ScatterChart } from "echarts/charts";
@@ -10,10 +10,14 @@ use([LineChart, BarChart, ScatterChart, GridComponent, TooltipComponent, LegendC
 interface EChartsPanelProps {
   title: string;
   subtitle?: string;
-  option: EChartsOption;
+  option: EChartsOption | null;
+  empty?: string;
+  className?: string;
+  controls?: ReactNode;
+  footer?: ReactNode;
 }
 
-export function EChartsPanel({ title, subtitle, option }: EChartsPanelProps) {
+function ChartCanvas({ option }: { option: EChartsOption }) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const chartRef = useRef<EChartsType | null>(null);
 
@@ -54,13 +58,21 @@ export function EChartsPanel({ title, subtitle, option }: EChartsPanelProps) {
     };
   }, []);
 
+  return <div className="panel-chart" ref={containerRef} />;
+}
+
+export function EChartsPanel({ title, subtitle, option, empty, className = "", controls, footer }: EChartsPanelProps) {
   return (
-    <article className="panel">
+    <article className={`panel chart-panel ${className}`}>
       <header className="panel-header">
-        <h2>{title}</h2>
-        {subtitle ? <p>{subtitle}</p> : null}
+        <div>
+          <h3>{title}</h3>
+          {subtitle ? <p>{subtitle}</p> : null}
+        </div>
+        {controls}
       </header>
-      <div className="panel-chart" ref={containerRef} />
+      {option ? <ChartCanvas option={option} /> : <p className="empty-chart">{empty}</p>}
+      {option && footer ? <div className="panel-footer">{footer}</div> : null}
     </article>
   );
 }

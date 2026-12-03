@@ -36,6 +36,7 @@ export const VirologyPositivityRowSchema = z
     week: z.coerce.number(),
     virus: z.string().optional(),
     positivity: z.coerce.number().nullable().optional(),
+    tests: z.number().int().nonnegative().optional(),
   })
   .passthrough();
 

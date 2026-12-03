@@ -353,11 +353,12 @@ function applyErvissPayload(base: DashboardDataSource, payload: unknown, locatio
       const year = toFiniteNumber(entry.year) ?? latestYear;
       const week = toFiniteNumber(entry.week);
       const positivityValue = toFiniteNumber(entry.positivity);
+      const tests = toFiniteNumber(entry.tests);
       const virus = normalizeVirusName(entry.virus);
       if (year == null || week == null || positivityValue == null || !virus) return null;
-      return { year, week, virus, positivity: positivityValue };
+      return { year, week, virus, positivity: positivityValue, tests: tests != null && Number.isInteger(tests) && tests >= 0 ? tests : undefined };
     })
-    .filter((row): row is { year: number; week: number; virus: string; positivity: number } => row !== null)
+    .filter((row): row is NonNullable<typeof row> => row !== null)
     .sort((a, b) => a.year - b.year || a.week - b.week || a.virus.localeCompare(b.virus));
 
   if (!detections.length && !positivity.length) return null;
@@ -385,7 +386,9 @@ function applyErvissPayload(base: DashboardDataSource, payload: unknown, locatio
 }
 
 export async function loadRuntimeDataSource(): Promise<DashboardDataSource> {
-  const loadedNngyk = await loadRawNngykPayload();
+  const [loadedNngyk, loadedWastewater, loadedErviss] = await Promise.all([
+    loadRawNngykPayload(), loadRawWastewaterPayload(), loadRawErvissPayload(),
+  ]);
   let base: DashboardDataSource;
 
   if (!loadedNngyk) {
@@ -397,7 +400,6 @@ export async function loadRuntimeDataSource(): Promise<DashboardDataSource> {
       createBundledDataSource("nngyk_all.json present but invalid for weekly aggregation; using bundled sample.");
   }
 
-  const loadedWastewater = await loadRawWastewaterPayload();
   if (loadedWastewater) {
     base =
       applyWastewaterPayload(base, loadedWastewater.payload, loadedWastewater.location) ??
@@ -406,7 +408,6 @@ export async function loadRuntimeDataSource(): Promise<DashboardDataSource> {
     base = withNote(base, "Wastewater feed not found.");
   }
 
-  const loadedErviss = await loadRawErvissPayload();
   if (!loadedErviss) {
     return withNote(base, "ERVISS feed not found.");
   }

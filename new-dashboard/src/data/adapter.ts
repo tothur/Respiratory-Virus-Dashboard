@@ -160,12 +160,16 @@ function aggregateVirologyDetections(respiratoryData: RespiratoryData, year: num
   }
 
   const influenzaTotals = new Map<number, number>();
+  const influenzaSubtypeCoverage = new Map<number, number>();
   for (const row of buckets.values()) {
     if (!isInfluenzaVirus(row.virus)) continue;
     influenzaTotals.set(row.week, (influenzaTotals.get(row.week) ?? 0) + row.detections);
+    if (["Influenza A(H1N1pdm09)", "Influenza A(H3)", "Influenza A(NT)", "Influenza B"].includes(row.virus)) {
+      influenzaSubtypeCoverage.set(row.week, (influenzaSubtypeCoverage.get(row.week) ?? 0) + 1);
+    }
   }
   for (const [week, detections] of influenzaTotals.entries()) {
-    if (!Number.isFinite(detections) || detections <= 0) continue;
+    if (!Number.isFinite(detections) || (detections === 0 && influenzaSubtypeCoverage.get(week) !== 4)) continue;
     buckets.set(`${week}::${INFLUENZA_ALL_KEY}`, {
       week,
       label: weekLabel(week),
@@ -300,6 +304,7 @@ function aggregateEuVirologyPositivity(respiratoryData: RespiratoryData, seasonS
         label: weekLabel(week),
         virus,
         positivity,
+        tests: row.tests,
       });
     }
   }
@@ -398,6 +403,10 @@ function pickAvailableYears(respiratoryData: RespiratoryData, wastewater: Wastew
   const sourceYears = new Set<number>(respiratoryData.years);
   for (const row of respiratoryData.weekly) sourceYears.add(Number(row.year));
   for (const row of respiratoryData.sariWeekly) sourceYears.add(Number(row.year));
+  for (const row of [...respiratoryData.ervissDetections, ...respiratoryData.ervissPositivity]) {
+    const season = seasonStartYearFromYearWeek(Number(row.year), row.week);
+    if (season != null) sourceYears.add(season);
+  }
   for (const row of wastewater.points) {
     sourceYears.add(row.week <= NH_RESP_SEASON_END_WEEK ? Number(row.year) - 1 : Number(row.year));
   }

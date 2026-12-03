@@ -3,10 +3,10 @@ import { INFLUENZA_ALL_KEY } from "../data/adapter";
 export type PathogenFamily = "influenza" | "sarscov2" | "rsv" | "hmpv" | "other";
 
 const FAMILY_SERIES_COLORS: Record<Exclude<PathogenFamily, "other">, { light: string; dark: string }> = {
-  influenza: { light: "#ec4899", dark: "#f472b6" },
-  sarscov2: { light: "#2563eb", dark: "#60a5fa" },
-  rsv: { light: "#14b8a6", dark: "#2dd4bf" },
-  hmpv: { light: "#f97316", dark: "#fb923c" },
+  influenza: { light: "#b85149", dark: "#ef9a8d" },
+  sarscov2: { light: "#386b9d", dark: "#95bdeb" },
+  rsv: { light: "#28776c", dark: "#82cdbf" },
+  hmpv: { light: "#9b6829", dark: "#e7b779" },
 };
 
 const OTHER_SERIES_COLORS = {
