@@ -6,7 +6,7 @@ export const ONI_URL = "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-e
 export const ERVISS_URL = "https://www.ecdc.europa.eu/en/publications-data/european-respiratory-virus-surveillance-summary-erviss";
 export const MONITORED_VIRUSES = ["Influenza", "RSV", "SARS-CoV-2"] as const;
 export type MonitoredVirus = typeof MONITORED_VIRUSES[number];
-export const CLINICAL_SYNDROMES = { ili: "ILI (flu-like illness)", ari: "ARI (acute respiratory infection)" } as const;
+export const CLINICAL_SYNDROMES = { ili: "ILI (influenza-like illness)", ari: "ARI (acute respiratory infection)" } as const;
 
 export function weekRank(week: number): number {
   return week >= 40 ? week : week + 53;
@@ -50,7 +50,9 @@ export function relativeChange(value: number | null, previous: number | null | u
 }
 
 export function virusLabel(virus: string, language: Language): string {
-  if (virus === INFLUENZA_ALL_KEY) return language === "hu" ? "Influenza (összes)" : "Influenza (all)";
+  if (virus === INFLUENZA_ALL_KEY) return language === "hu" ? "Influenza (összes típus)" : "Influenza (all types)";
+  if (virus === "Influenza A(H1N1pdm09)") return "Influenza A(H1N1)pdm09";
+  if (virus === "Influenza A(NT)") return language === "hu" ? "Influenza A, altípus nem meghatározott" : "Influenza A, not subtyped";
   return virus;
 }
 
