@@ -1,0 +1,109 @@
+/*
+ * iPhone Duo layouts.
+ *
+ * Every rule is scoped to :root[data-form-factor], which the inline script in
+ * index.html sets only on an iPhone Duo screen ("duo-outer": the 466 x 678 pt cover
+ * screen; "duo-inner": the unfolded screen, about 626-669 x 890-951 pt). Desktop,
+ * tablet and other phones never match, so nothing here changes them.
+ *
+ * The aim is an installed-app feel: translucent bars that clear the safe areas, a
+ * bottom tab bar in place of the top navigation, 44 pt touch targets, denser tiles
+ * on the narrow cover screen and roomier charts on the unfolded one. Safe areas are
+ * read per edge with env(), because they differ by edge and change on rotation.
+ */
+
+:root[data-form-factor] {
+  --duo-tab-bar-height: 52px;
+  --duo-safe-top: env(safe-area-inset-top, 0px);
+  --duo-safe-right: env(safe-area-inset-right, 0px);
+  --duo-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --duo-safe-left: env(safe-area-inset-left, 0px);
+  --duo-gutter: 14px;
+  --duo-bar-material: color-mix(in srgb, var(--paper) 80%, transparent);
+  --masthead-height: calc(58px + var(--duo-safe-top));
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+:root[data-form-factor="duo-inner"] { --duo-gutter: 24px; }
+:root[data-form-factor] body { -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+:root[data-form-factor] :is(button, a, select, summary) { touch-action: manipulation; }
+
+/* ---------- Top bar: translucent, one row; the tab bar carries the pages ---------- */
+:root[data-form-factor] .masthead { background: var(--duo-bar-material); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom-width: .5px; }
+:root[data-form-factor] .masthead-inner {
+  grid-template-columns: minmax(0, 1fr) auto; min-height: 0; gap: 8px;
+  padding: calc(var(--duo-safe-top) + 7px) calc(var(--duo-safe-right) + var(--duo-gutter)) 7px calc(var(--duo-safe-left) + var(--duo-gutter));
+}
+:root[data-form-factor] .main-nav { display: none; }
+:root[data-form-factor] .language-switch button { min-height: 38px; min-width: 40px; }
+:root[data-form-factor] .theme-control select { min-height: 44px; }
+
+/* ---------- Tab bar ---------- */
+.duo-tab-bar { display: none; }
+:root[data-form-factor] .duo-tab-bar {
+  position: fixed; right: 0; bottom: 0; left: 0; z-index: 10;
+  display: flex; justify-content: center; align-items: stretch; gap: 4px;
+  height: calc(var(--duo-tab-bar-height) + var(--duo-safe-bottom));
+  padding: 0 calc(var(--duo-safe-right) + 4px) var(--duo-safe-bottom) calc(var(--duo-safe-left) + 4px);
+  background: var(--duo-bar-material); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+  border-top: .5px solid var(--border);
+}
+:root[data-form-factor] .duo-tab-bar a {
+  flex: 1 1 0; min-width: 44px; min-height: 44px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  padding: 4px 2px 2px; color: var(--muted); text-decoration: none; font-size: 10.5px; font-weight: 500; white-space: nowrap;
+}
+:root[data-form-factor] .duo-tab-bar a[aria-current="page"] { color: var(--accent); font-weight: 650; }
+:root[data-form-factor] .duo-tab-bar a:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; border-radius: 10px; }
+:root[data-form-factor] .duo-tab-icon { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; }
+:root[data-form-factor] .duo-tab-bar a[aria-current="page"] .duo-tab-icon { stroke-width: 2.1; }
+:root[data-form-factor="duo-inner"] .duo-tab-bar { gap: 10px; }
+:root[data-form-factor="duo-inner"] .duo-tab-bar a { flex: 0 1 150px; flex-direction: row; gap: 7px; font-size: 13px; }
+:root[data-form-factor="duo-inner"] .duo-tab-icon { width: 22px; height: 22px; }
+
+/* ---------- Content gutters and the space under the tab bar ---------- */
+:root[data-form-factor] .shell {
+  padding: 18px calc(var(--duo-safe-right) + var(--duo-gutter)) calc(var(--duo-tab-bar-height) + var(--duo-safe-bottom) + 8px) calc(var(--duo-safe-left) + var(--duo-gutter));
+}
+:root[data-form-factor] .site-footer { padding-bottom: 14px; }
+
+/* ---------- Touch targets ---------- */
+:root[data-form-factor] .segmented button { min-height: 44px; padding-inline: 13px; }
+:root[data-form-factor] :is(.season-control, .chart-select) select { min-height: 44px; }
+:root[data-form-factor] .contents-rail { scroll-snap-type: x proximity; scrollbar-width: none; }
+:root[data-form-factor] .contents-rail::-webkit-scrollbar { display: none; }
+:root[data-form-factor] .contents-rail a { min-height: 44px; display: flex; align-items: center; scroll-snap-align: start; }
+:root[data-form-factor] :is(.panel-link, .card-links a) { min-height: 44px; display: inline-flex; align-items: center; padding-top: 6px; }
+:root[data-form-factor] .disclosure summary { min-height: 60px; }
+
+/* ---------- Cover screen (about 382 pt of page width) ---------- */
+:root[data-form-factor="duo-outer"] .page-heading h1 { font-size: 25px; }
+:root[data-form-factor="duo-outer"] .overview-heading > div:first-child > p { display: none; }
+:root[data-form-factor="duo-outer"] .headline-value { font-size: 52px; margin-top: 12px; }
+:root[data-form-factor="duo-outer"] :is(.lead-card, .mix-card, .hospital-card, .europe-card) { padding: 16px; }
+:root[data-form-factor="duo-outer"] .lead-chart .panel-chart { height: 220px; }
+:root[data-form-factor="duo-outer"] .compact-chart .panel-chart { height: 190px; }
+/* Three virus tiles in one row: stacked, each took a third of the screen. */
+:root[data-form-factor="duo-outer"] .kpi-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+:root[data-form-factor="duo-outer"] .kpi-grid.three .kpi { padding: 10px 9px; }
+:root[data-form-factor="duo-outer"] .kpi-grid.three .kpi-value { font-size: 25px; }
+:root[data-form-factor="duo-outer"] .kpi-grid.three .kpi header p,
+:root[data-form-factor="duo-outer"] .kpi-grid.three .kpi-foot > span:first-child { display: none; }
+:root[data-form-factor="duo-outer"] .kpi-grid.three .change-label { display: none; }
+:root[data-form-factor="duo-outer"] .multiple-chart .panel-chart { height: 200px; }
+
+/* ---------- Unfolded screen (about 626-669 pt wide in portrait) ---------- */
+@media (max-width: 900px) {
+  :root[data-form-factor="duo-inner"] .page-heading h1 { font-size: 32px; }
+  :root[data-form-factor="duo-inner"] .overview-grid { gap: 16px; }
+  :root[data-form-factor="duo-inner"] :is(.lead-card, .mix-card, .hospital-card, .europe-card) { padding: 22px; }
+  /* Lead card: the number and its stats side by side, the chart full width beneath. */
+  :root[data-form-factor="duo-inner"] .lead-figure { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 24px; align-items: start; }
+  :root[data-form-factor="duo-inner"] .lead-figure > :is(header, .panel-link) { grid-column: 1 / -1; }
+  :root[data-form-factor="duo-inner"] .lead-figure > :is(.headline-value, .period-line, .chip-row) { grid-column: 1; }
+  :root[data-form-factor="duo-inner"] .lead-stats { grid-column: 2; grid-row: 2 / span 3; margin-top: 18px; }
+  :root[data-form-factor="duo-inner"] .lead-chart .panel-chart { height: 300px; }
+  :root[data-form-factor="duo-inner"] .compact-chart .panel-chart { height: 240px; }
+  :root[data-form-factor="duo-inner"] .kpi-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  :root[data-form-factor="duo-inner"] :is(.panel-chart, .feature-chart .panel-chart) { height: 320px; }
+  :root[data-form-factor="duo-inner"] .multiple-chart .panel-chart { height: 260px; }
+}

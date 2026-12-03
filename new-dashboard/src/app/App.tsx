@@ -4,6 +4,14 @@ import { loadRuntimeDataSource } from "../data/runtime-source";
 import { copy, type Language, type Page } from "./copy";
 import { clinicalWeeks, dateLabel, ERVISS_URL, ONI_URL, weekPeriod } from "./dashboard-data";
 import { EuPage, HungaryPage, OverviewPage, type PageProps, type SeasonData } from "./Pages";
+import { useFormFactor } from "./formFactor";
+
+/** Icons for the iPhone Duo tab bar. */
+const TAB_ICONS: Record<Page, string> = {
+  overview: "M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z",
+  hungary: "M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z",
+  eu: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z",
+};
 
 type Theme = "system" | "light" | "dark";
 interface Route { page: Page; section?: string }
@@ -95,6 +103,7 @@ export function App() {
   const [source, setSource] = useState<DashboardDataSource | null>(null);
   const darkSystem = useMedia("(prefers-color-scheme: dark)");
   const compact = useMedia("(max-width: 700px)");
+  const formFactor = useFormFactor();
   const dark = theme === "dark" || (theme === "system" && darkSystem);
   const t = copy[language];
 
@@ -208,5 +217,12 @@ export function App() {
         <span className="footer-updated">{t.dataUpdated}: <time dateTime={source?.updatedAt ?? undefined}>{dateLabel(source?.updatedAt, language)}</time></span>
       </footer>
     </main>
+    {formFactor ? <nav className="duo-tab-bar" aria-label={t.nav}>
+      {pages.map((page) => <a key={page} href={`#/${page}`} aria-current={page === route.page ? "page" : undefined}
+        onClick={() => { if (page === route.page) window.scrollTo({ top: 0, behavior: "smooth" }); }}>
+        <svg className="duo-tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d={TAB_ICONS[page]} /></svg>
+        <span>{t[page]}</span>
+      </a>)}
+    </nav> : null}
   </>;
 }
