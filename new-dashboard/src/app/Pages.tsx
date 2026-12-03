@@ -2,7 +2,7 @@ import { Fragment, useState, type CSSProperties, type ReactNode } from "react";
 import { EChartsPanel } from "../components/EChartsPanel";
 import { Sparkline } from "../components/Sparkline";
 import { buildBriefingTrend, niceCeil, trendColors, type Track } from "../charts/briefingTrend";
-import { buildWastewaterTrendOption } from "../charts/wastewaterTrend";
+import { DETECTION_LIMIT_BAND, buildWastewaterTrendOption } from "../charts/wastewaterTrend";
 import { INFLUENZA_ALL_KEY } from "../data/adapter";
 import type { DashboardSnapshot, VirologyDetectionRow, VirologyPositivityRow } from "../domain/model";
 import { pathogenSeriesColor } from "../theme/pathogenColors";
@@ -441,16 +441,20 @@ function Wastewater({ props }: { props: PageProps }) {
   const { snapshot, labels: t, language, dark } = props;
   const { wastewater } = snapshot;
   const latest = wastewater.points.filter((point) => point.week === wastewater.latestWeek && point.year === wastewater.latestYear);
-  return <Disclosure id="hu-wastewater" title={t.wastewater} note={wastewater.latestWeek == null ? t.wastewaterNoteShort : `${t.wastewaterNoteShort} · ${weekPeriod(snapshot.selectedYear, wastewater.latestWeek, language, wastewater.latestYear)}`}>
-    {() => <>
-      <EChartsPanel title={t.wastewaterTrend} subtitle={t.wastewaterNote} className="feature-chart inset-chart"
-        option={wastewater.available ? buildWastewaterTrendOption({ points: wastewater.points, language, dark }) : null} empty={t.unavailable} />
-      {latest.length ? <div className="water-readings" aria-label={t.wastewaterLatest}>{latest.map((row) => (
-        <div key={row.virus}><VirusName virus={row.virus} language={language} dark={dark} /><strong>{number(row.concentration, language)} <small>GC/L</small></strong></div>
-      ))}</div> : null}
-      {wastewater.sourceUrl ? <a className="section-link" href={wastewater.sourceUrl} target="_blank" rel="noreferrer">{t.wastewaterSource} ↗</a> : null}
-    </>}
-  </Disclosure>;
+  const period = wastewater.latestWeek == null ? null : weekPeriod(snapshot.selectedYear, wastewater.latestWeek, language, wastewater.latestYear);
+  const footer = <>
+    {latest.length ? <div className="water-readings" aria-label={period ? `${t.wastewaterLatest}, ${period}` : t.wastewaterLatest}>{latest.map((row) => (
+      <div key={row.virus}>
+        <VirusName virus={row.virus} language={language} dark={dark} />
+        <strong>{number(row.concentration, language)} <small>GC/L</small></strong>
+        {row.concentration <= DETECTION_LIMIT_BAND ? <span className="water-below-limit">{t.belowDetectionLimit}</span> : null}
+      </div>
+    ))}</div> : null}
+    {wastewater.sourceUrl ? <a className="section-link" href={wastewater.sourceUrl} target="_blank" rel="noreferrer">{t.wastewaterSource} ↗</a> : null}
+  </>;
+  return <EChartsPanel title={t.wastewaterTrend} subtitle={t.wastewaterNote} className="feature-chart"
+    option={wastewater.available ? buildWastewaterTrendOption({ points: wastewater.points, language, dark, belowLimitLabel: t.belowDetectionLimit }) : null}
+    empty={t.unavailable} footer={footer} />;
 }
 
 export function HungaryPage(props: PageProps) {
@@ -470,8 +474,8 @@ export function HungaryPage(props: PageProps) {
         <DetectionTrend rows={snapshot.virology.detectionRows} props={props} />
       </div>
     </Chapter>
+    <Chapter id="hu-wastewater" title={t.wastewater} note={t.wastewaterChapterNote}><Wastewater props={props} /></Chapter>
     <div className="detail-disclosures">
-      <Wastewater props={props} />
       <Disclosure id="clinical-data" title={t.weeklyHu} note={t.tableHuNote}>{() => <ClinicalTable props={props} />}</Disclosure>
       <a className="section-link" href={ONI_URL} target="_blank" rel="noreferrer">{t.oni} ↗</a>
     </div>
