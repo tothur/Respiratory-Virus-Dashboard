@@ -13295,5 +13295,111 @@
         }
       }
     }
+  },
+  {
+    "source_url": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-48-het.html",
+    "year": 2026,
+    "week": 48,
+    "season_year": 2026,
+    "payload": {
+      "weekly": [
+        {
+          "dataset": "NNGYK",
+          "year": 2026,
+          "week": 48,
+          "virus": "ARI (acute respiratory infection)",
+          "region": "National",
+          "cases": 207500,
+          "rate_per_100k": 2174.9
+        },
+        {
+          "dataset": "NNGYK",
+          "year": 2026,
+          "week": 48,
+          "virus": "ILI (flu-like illness)",
+          "region": "National",
+          "cases": 25300,
+          "rate_per_100k": 265.3
+        }
+      ],
+      "sari": {
+        "week": 48,
+        "admissions": 123,
+        "icu": 13,
+        "detections": {
+          "SARS-CoV-2": 22,
+          "Influenza": 13,
+          "RSV": 0
+        }
+      },
+      "virology": {
+        "detections": [
+          {
+            "virus": "Influenza A(H1N1pdm09)",
+            "detections": 22
+          },
+          {
+            "virus": "Influenza A(H3)",
+            "detections": 0
+          },
+          {
+            "virus": "Influenza A(NT)",
+            "detections": 0
+          },
+          {
+            "virus": "Influenza B",
+            "detections": 0
+          },
+          {
+            "virus": "RSV",
+            "detections": 0
+          },
+          {
+            "virus": "SARS-CoV-2",
+            "detections": 36
+          }
+        ],
+        "positivity": [
+          {
+            "virus": "Influenza",
+            "positivity": 10.4
+          },
+          {
+            "virus": "RSV",
+            "positivity": 0.0
+          },
+          {
+            "virus": "SARS-CoV-2",
+            "positivity": 17.1
+          }
+        ],
+        "tests": {
+          "Influenza": 211,
+          "RSV": 211,
+          "SARS-CoV-2": 211
+        }
+      },
+      "ili_age_rates_per_100k": {
+        "age0to14": 466.8,
+        "age15to34": 409.8,
+        "age35to59": 210.8,
+        "age60plus": 94.8
+      },
+      "metadata": {
+        "week": 48,
+        "calendar_year": 2026,
+        "season_year": 2026,
+        "sources": {
+          "ari": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-48-het.html",
+          "sari": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-48-het.html",
+          "lab:SARS-CoV-2": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-48-het.html",
+          "sari_detections": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-48-het.html",
+          "ili": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-48-het.html",
+          "ili_age_rates_per_100k": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-48-het.html",
+          "lab:Influenza": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-48-het.html",
+          "lab:RSV": "https://nngyk.gov.hu/hu/integralt-felugyeleti-rendszer-eredmenyei/integralt-felugyeleti-rendszer-eredmenyei-2026-48-het.html"
+        }
+      }
+    }
   }
 ]
