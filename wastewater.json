@@ -1,41 +1,13 @@
 {
   "source": "https://jarvpub.nngyk.gov.hu/hu/szennyviz-jelentes",
   "source_updated_at": null,
-  "generated_at": "2026-12-10T22:24:50.704629+00:00",
+  "generated_at": "2026-12-17T18:19:13.298719+00:00",
   "latest_year": 2026,
-  "latest_week": 49,
+  "latest_week": 50,
   "provisional": true,
   "national": [
     {
       "year": 2026,
-      "week": 38,
-      "virus": "Influenza A",
-      "concentration": 1714.28,
-      "unit": "GC/L"
-    },
-    {
-      "year": 2026,
-      "week": 38,
-      "virus": "Influenza B",
-      "concentration": 1768.82,
-      "unit": "GC/L"
-    },
-    {
-      "year": 2026,
-      "week": 38,
-      "virus": "RSV",
-      "concentration": 2054.61,
-      "unit": "GC/L"
-    },
-    {
-      "year": 2026,
-      "week": 38,
-      "virus": "SARS-CoV-2",
-      "concentration": 8076.19,
-      "unit": "GC/L"
-    },
-    {
-      "year": 2026,
       "week": 39,
       "virus": "Influenza A",
       "concentration": 1714.28,
@@ -45,301 +17,329 @@
       "year": 2026,
       "week": 39,
       "virus": "Influenza B",
-      "concentration": 1745.64,
+      "concentration": 1728.5,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 39,
       "virus": "RSV",
-      "concentration": 2110.37,
+      "concentration": 2129.45,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 39,
       "virus": "SARS-CoV-2",
-      "concentration": 12025.54,
+      "concentration": 12069.29,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 40,
       "virus": "Influenza A",
-      "concentration": 1704.82,
+      "concentration": 1704.81,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 40,
       "virus": "Influenza B",
-      "concentration": 1727.37,
+      "concentration": 1718.47,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 40,
       "virus": "RSV",
-      "concentration": 2165.39,
+      "concentration": 2161.52,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 40,
       "virus": "SARS-CoV-2",
-      "concentration": 19921.72,
+      "concentration": 20011.34,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 41,
       "virus": "Influenza A",
-      "concentration": 1723.44,
+      "concentration": 1723.45,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 41,
       "virus": "Influenza B",
-      "concentration": 1715.9,
+      "concentration": 1721.17,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 41,
       "virus": "RSV",
-      "concentration": 2187.24,
+      "concentration": 2182.36,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 41,
       "virus": "SARS-CoV-2",
-      "concentration": 21173.51,
+      "concentration": 21268.77,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 42,
       "virus": "Influenza A",
-      "concentration": 1763.91,
+      "concentration": 1763.97,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 42,
       "virus": "Influenza B",
-      "concentration": 1713.12,
+      "concentration": 1722.89,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 42,
       "virus": "RSV",
-      "concentration": 2165.51,
+      "concentration": 2176.15,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 42,
       "virus": "SARS-CoV-2",
-      "concentration": 16730.56,
+      "concentration": 16796.01,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 43,
       "virus": "Influenza A",
-      "concentration": 1779.33,
+      "concentration": 1779.4,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 43,
       "virus": "Influenza B",
-      "concentration": 1715.49,
+      "concentration": 1722.03,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 43,
       "virus": "RSV",
-      "concentration": 2119.34,
+      "concentration": 2130.42,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 43,
       "virus": "SARS-CoV-2",
-      "concentration": 16674.5,
+      "concentration": 16737.88,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 44,
       "virus": "Influenza A",
-      "concentration": 1751.91,
+      "concentration": 1751.92,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 44,
       "virus": "Influenza B",
-      "concentration": 1716.75,
+      "concentration": 1723.57,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 44,
       "virus": "RSV",
-      "concentration": 2059.63,
+      "concentration": 2060.28,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 44,
       "virus": "SARS-CoV-2",
-      "concentration": 20555.39,
+      "concentration": 20637.09,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 45,
       "virus": "Influenza A",
-      "concentration": 1714.91,
+      "concentration": 1714.87,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 45,
       "virus": "Influenza B",
-      "concentration": 1716.88,
+      "concentration": 1723.72,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 45,
       "virus": "RSV",
-      "concentration": 1987.55,
+      "concentration": 1990.02,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 45,
       "virus": "SARS-CoV-2",
-      "concentration": 26629.31,
+      "concentration": 26743.09,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 46,
       "virus": "Influenza A",
-      "concentration": 1736.81,
+      "concentration": 1733.76,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 46,
       "virus": "Influenza B",
-      "concentration": 1718.96,
+      "concentration": 1722.49,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 46,
       "virus": "RSV",
-      "concentration": 1899.98,
+      "concentration": 1919.89,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 46,
       "virus": "SARS-CoV-2",
-      "concentration": 35016.87,
+      "concentration": 34765.79,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 47,
       "virus": "Influenza A",
-      "concentration": 1916.78,
+      "concentration": 1828.22,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 47,
       "virus": "Influenza B",
-      "concentration": 1721.34,
+      "concentration": 1721.66,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 47,
       "virus": "RSV",
-      "concentration": 1800.98,
+      "concentration": 1840.11,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 47,
       "virus": "SARS-CoV-2",
-      "concentration": 51053.4,
+      "concentration": 51743.59,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 48,
       "virus": "Influenza A",
-      "concentration": 2285.83,
+      "concentration": 2275.82,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 48,
       "virus": "Influenza B",
-      "concentration": 1722.82,
+      "concentration": 1720.11,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 48,
       "virus": "RSV",
-      "concentration": 1694.96,
+      "concentration": 1757.2,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 48,
       "virus": "SARS-CoV-2",
-      "concentration": 80937.57,
+      "concentration": 79510.29,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 49,
       "virus": "Influenza A",
-      "concentration": 2950.81,
+      "concentration": 3268.01,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 49,
       "virus": "Influenza B",
-      "concentration": 1724.29,
+      "concentration": 1717.09,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 49,
       "virus": "RSV",
-      "concentration": 1583.23,
+      "concentration": 1676.24,
       "unit": "GC/L"
     },
     {
       "year": 2026,
       "week": 49,
       "virus": "SARS-CoV-2",
-      "concentration": 140064.93,
+      "concentration": 127221.08,
+      "unit": "GC/L"
+    },
+    {
+      "year": 2026,
+      "week": 50,
+      "virus": "Influenza A",
+      "concentration": 5449.19,
+      "unit": "GC/L"
+    },
+    {
+      "year": 2026,
+      "week": 50,
+      "virus": "Influenza B",
+      "concentration": 1713.28,
+      "unit": "GC/L"
+    },
+    {
+      "year": 2026,
+      "week": 50,
+      "virus": "RSV",
+      "concentration": 1594.93,
+      "unit": "GC/L"
+    },
+    {
+      "year": 2026,
+      "week": 50,
+      "virus": "SARS-CoV-2",
+      "concentration": 212030.0,
       "unit": "GC/L"
     }
   ]
