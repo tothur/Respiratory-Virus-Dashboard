@@ -1,17 +1,97 @@
 {
   "source": "https://raw.githubusercontent.com/EU-ECDC/Respiratory_viruses_weekly_data/main/data/SARITestsDetectionsPositivity.csv",
-  "generated_at": "2026-12-11T15:44:58.880662+00:00",
+  "generated_at": "2026-12-18T18:02:33.912064+00:00",
   "region": "EU/EEA",
   "latest_year": 2026,
-  "latest_week": 49,
+  "latest_week": 50,
   "detections": [
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "Influenza",
+      "detections": 261
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "A (unknown)",
+      "detections": 90
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "A(H1)pdm09",
+      "detections": 26
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "B (unknown)",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "Influenza untyped",
+      "detections": 142
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "RSV",
+      "detections": 85
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "RSV untyped",
+      "detections": 67
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "RSV-A",
+      "detections": 10
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "RSV-B",
+      "detections": 8
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "SARS-CoV-2",
+      "detections": 107
+    },
     {
       "dataset": "ERVISS",
       "region": "EU/EEA",
       "year": 2026,
       "week": 49,
       "virus": "Influenza",
-      "detections": 148
+      "detections": 998
     },
     {
       "dataset": "ERVISS",
@@ -19,7 +99,7 @@
       "year": 2026,
       "week": 49,
       "virus": "A (unknown)",
-      "detections": 46
+      "detections": 79
     },
     {
       "dataset": "ERVISS",
@@ -27,7 +107,7 @@
       "year": 2026,
       "week": 49,
       "virus": "A(H1)pdm09",
-      "detections": 18
+      "detections": 87
     },
     {
       "dataset": "ERVISS",
@@ -43,6 +123,14 @@
       "year": 2026,
       "week": 49,
       "virus": "B (unknown)",
+      "detections": 3
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 49,
+      "virus": "B/Vic",
       "detections": 1
     },
     {
@@ -51,7 +139,7 @@
       "year": 2026,
       "week": 49,
       "virus": "Influenza untyped",
-      "detections": 83
+      "detections": 828
     },
     {
       "dataset": "ERVISS",
@@ -59,7 +147,7 @@
       "year": 2026,
       "week": 49,
       "virus": "RSV",
-      "detections": 70
+      "detections": 141
     },
     {
       "dataset": "ERVISS",
@@ -67,7 +155,7 @@
       "year": 2026,
       "week": 49,
       "virus": "RSV untyped",
-      "detections": 50
+      "detections": 67
     },
     {
       "dataset": "ERVISS",
@@ -75,7 +163,7 @@
       "year": 2026,
       "week": 49,
       "virus": "RSV-A",
-      "detections": 11
+      "detections": 40
     },
     {
       "dataset": "ERVISS",
@@ -83,7 +171,7 @@
       "year": 2026,
       "week": 49,
       "virus": "RSV-B",
-      "detections": 9
+      "detections": 37
     },
     {
       "dataset": "ERVISS",
@@ -91,7 +179,7 @@
       "year": 2026,
       "week": 49,
       "virus": "SARS-CoV-2",
-      "detections": 78
+      "detections": 254
     },
     {
       "dataset": "ERVISS",
@@ -99,7 +187,7 @@
       "year": 2026,
       "week": 48,
       "virus": "Influenza",
-      "detections": 544
+      "detections": 627
     },
     {
       "dataset": "ERVISS",
@@ -107,7 +195,7 @@
       "year": 2026,
       "week": 48,
       "virus": "A (unknown)",
-      "detections": 56
+      "detections": 74
     },
     {
       "dataset": "ERVISS",
@@ -115,7 +203,7 @@
       "year": 2026,
       "week": 48,
       "virus": "A(H1)pdm09",
-      "detections": 32
+      "detections": 56
     },
     {
       "dataset": "ERVISS",
@@ -131,7 +219,15 @@
       "year": 2026,
       "week": 48,
       "virus": "B (unknown)",
-      "detections": 7
+      "detections": 5
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 48,
+      "virus": "B/Vic",
+      "detections": 4
     },
     {
       "dataset": "ERVISS",
@@ -139,7 +235,7 @@
       "year": 2026,
       "week": 48,
       "virus": "Influenza untyped",
-      "detections": 449
+      "detections": 488
     },
     {
       "dataset": "ERVISS",
@@ -147,7 +243,7 @@
       "year": 2026,
       "week": 48,
       "virus": "RSV",
-      "detections": 102
+      "detections": 122
     },
     {
       "dataset": "ERVISS",
@@ -155,7 +251,7 @@
       "year": 2026,
       "week": 48,
       "virus": "RSV untyped",
-      "detections": 41
+      "detections": 24
     },
     {
       "dataset": "ERVISS",
@@ -163,7 +259,7 @@
       "year": 2026,
       "week": 48,
       "virus": "RSV-A",
-      "detections": 26
+      "detections": 48
     },
     {
       "dataset": "ERVISS",
@@ -171,7 +267,7 @@
       "year": 2026,
       "week": 48,
       "virus": "RSV-B",
-      "detections": 35
+      "detections": 50
     },
     {
       "dataset": "ERVISS",
@@ -179,7 +275,7 @@
       "year": 2026,
       "week": 48,
       "virus": "SARS-CoV-2",
-      "detections": 150
+      "detections": 181
     },
     {
       "dataset": "ERVISS",
@@ -187,7 +283,7 @@
       "year": 2026,
       "week": 47,
       "virus": "Influenza",
-      "detections": 459
+      "detections": 484
     },
     {
       "dataset": "ERVISS",
@@ -195,7 +291,7 @@
       "year": 2026,
       "week": 47,
       "virus": "A (unknown)",
-      "detections": 59
+      "detections": 70
     },
     {
       "dataset": "ERVISS",
@@ -203,7 +299,7 @@
       "year": 2026,
       "week": 47,
       "virus": "A(H1)pdm09",
-      "detections": 47
+      "detections": 55
     },
     {
       "dataset": "ERVISS",
@@ -235,7 +331,7 @@
       "year": 2026,
       "week": 47,
       "virus": "Influenza untyped",
-      "detections": 350
+      "detections": 356
     },
     {
       "dataset": "ERVISS",
@@ -251,7 +347,7 @@
       "year": 2026,
       "week": 47,
       "virus": "RSV untyped",
-      "detections": 26
+      "detections": 23
     },
     {
       "dataset": "ERVISS",
@@ -259,7 +355,7 @@
       "year": 2026,
       "week": 47,
       "virus": "RSV-A",
-      "detections": 45
+      "detections": 46
     },
     {
       "dataset": "ERVISS",
@@ -267,7 +363,7 @@
       "year": 2026,
       "week": 47,
       "virus": "RSV-B",
-      "detections": 17
+      "detections": 19
     },
     {
       "dataset": "ERVISS",
@@ -275,7 +371,7 @@
       "year": 2026,
       "week": 47,
       "virus": "SARS-CoV-2",
-      "detections": 166
+      "detections": 175
     },
     {
       "dataset": "ERVISS",
@@ -283,7 +379,7 @@
       "year": 2026,
       "week": 46,
       "virus": "Influenza",
-      "detections": 333
+      "detections": 346
     },
     {
       "dataset": "ERVISS",
@@ -291,7 +387,7 @@
       "year": 2026,
       "week": 46,
       "virus": "A (unknown)",
-      "detections": 48
+      "detections": 55
     },
     {
       "dataset": "ERVISS",
@@ -299,7 +395,7 @@
       "year": 2026,
       "week": 46,
       "virus": "A(H1)pdm09",
-      "detections": 45
+      "detections": 46
     },
     {
       "dataset": "ERVISS",
@@ -323,7 +419,7 @@
       "year": 2026,
       "week": 46,
       "virus": "Influenza untyped",
-      "detections": 237
+      "detections": 242
     },
     {
       "dataset": "ERVISS",
@@ -331,7 +427,7 @@
       "year": 2026,
       "week": 46,
       "virus": "RSV",
-      "detections": 47
+      "detections": 48
     },
     {
       "dataset": "ERVISS",
@@ -339,7 +435,7 @@
       "year": 2026,
       "week": 46,
       "virus": "RSV untyped",
-      "detections": 8
+      "detections": 9
     },
     {
       "dataset": "ERVISS",
@@ -363,7 +459,7 @@
       "year": 2026,
       "week": 46,
       "virus": "SARS-CoV-2",
-      "detections": 148
+      "detections": 151
     },
     {
       "dataset": "ERVISS",
@@ -371,7 +467,7 @@
       "year": 2026,
       "week": 45,
       "virus": "Influenza",
-      "detections": 233
+      "detections": 235
     },
     {
       "dataset": "ERVISS",
@@ -387,7 +483,7 @@
       "year": 2026,
       "week": 45,
       "virus": "A(H1)pdm09",
-      "detections": 43
+      "detections": 45
     },
     {
       "dataset": "ERVISS",
@@ -451,7 +547,7 @@
       "year": 2026,
       "week": 45,
       "virus": "SARS-CoV-2",
-      "detections": 121
+      "detections": 126
     },
     {
       "dataset": "ERVISS",
@@ -459,7 +555,7 @@
       "year": 2026,
       "week": 44,
       "virus": "Influenza",
-      "detections": 201
+      "detections": 205
     },
     {
       "dataset": "ERVISS",
@@ -467,7 +563,7 @@
       "year": 2026,
       "week": 44,
       "virus": "A (unknown)",
-      "detections": 24
+      "detections": 25
     },
     {
       "dataset": "ERVISS",
@@ -499,7 +595,7 @@
       "year": 2026,
       "week": 44,
       "virus": "Influenza untyped",
-      "detections": 151
+      "detections": 154
     },
     {
       "dataset": "ERVISS",
@@ -539,7 +635,7 @@
       "year": 2026,
       "week": 44,
       "virus": "SARS-CoV-2",
-      "detections": 146
+      "detections": 147
     },
     {
       "dataset": "ERVISS",
@@ -547,7 +643,7 @@
       "year": 2026,
       "week": 43,
       "virus": "Influenza",
-      "detections": 142
+      "detections": 143
     },
     {
       "dataset": "ERVISS",
@@ -563,7 +659,7 @@
       "year": 2026,
       "week": 43,
       "virus": "A(H1)pdm09",
-      "detections": 22
+      "detections": 23
     },
     {
       "dataset": "ERVISS",
@@ -643,7 +739,7 @@
       "year": 2026,
       "week": 42,
       "virus": "Influenza",
-      "detections": 108
+      "detections": 110
     },
     {
       "dataset": "ERVISS",
@@ -651,7 +747,7 @@
       "year": 2026,
       "week": 42,
       "virus": "A (unknown)",
-      "detections": 12
+      "detections": 14
     },
     {
       "dataset": "ERVISS",
@@ -723,7 +819,7 @@
       "year": 2026,
       "week": 42,
       "virus": "SARS-CoV-2",
-      "detections": 135
+      "detections": 136
     },
     {
       "dataset": "ERVISS",
@@ -867,7 +963,7 @@
       "year": 2026,
       "week": 40,
       "virus": "RSV",
-      "detections": 7
+      "detections": 8
     },
     {
       "dataset": "ERVISS",
@@ -875,7 +971,7 @@
       "year": 2026,
       "week": 40,
       "virus": "RSV untyped",
-      "detections": 2
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -907,7 +1003,7 @@
       "year": 2026,
       "week": 39,
       "virus": "Influenza",
-      "detections": 91
+      "detections": 93
     },
     {
       "dataset": "ERVISS",
@@ -915,7 +1011,7 @@
       "year": 2026,
       "week": 39,
       "virus": "A (unknown)",
-      "detections": 17
+      "detections": 16
     },
     {
       "dataset": "ERVISS",
@@ -931,7 +1027,7 @@
       "year": 2026,
       "week": 39,
       "virus": "A(H3)",
-      "detections": 7
+      "detections": 11
     },
     {
       "dataset": "ERVISS",
@@ -947,7 +1043,7 @@
       "year": 2026,
       "week": 39,
       "virus": "Influenza untyped",
-      "detections": 50
+      "detections": 49
     },
     {
       "dataset": "ERVISS",
@@ -987,7 +1083,7 @@
       "year": 2026,
       "week": 39,
       "virus": "SARS-CoV-2",
-      "detections": 93
+      "detections": 97
     },
     {
       "dataset": "ERVISS",
@@ -995,7 +1091,7 @@
       "year": 2026,
       "week": 38,
       "virus": "Influenza",
-      "detections": 88
+      "detections": 89
     },
     {
       "dataset": "ERVISS",
@@ -1003,7 +1099,7 @@
       "year": 2026,
       "week": 38,
       "virus": "A (unknown)",
-      "detections": 24
+      "detections": 21
     },
     {
       "dataset": "ERVISS",
@@ -1019,7 +1115,7 @@
       "year": 2026,
       "week": 38,
       "virus": "A(H3)",
-      "detections": 9
+      "detections": 13
     },
     {
       "dataset": "ERVISS",
@@ -1075,7 +1171,7 @@
       "year": 2026,
       "week": 38,
       "virus": "SARS-CoV-2",
-      "detections": 73
+      "detections": 74
     },
     {
       "dataset": "ERVISS",
@@ -1251,7 +1347,7 @@
       "year": 2026,
       "week": 35,
       "virus": "Influenza",
-      "detections": 42
+      "detections": 43
     },
     {
       "dataset": "ERVISS",
@@ -1275,7 +1371,7 @@
       "year": 2026,
       "week": 35,
       "virus": "A(H3)",
-      "detections": 8
+      "detections": 9
     },
     {
       "dataset": "ERVISS",
@@ -1403,7 +1499,7 @@
       "year": 2026,
       "week": 34,
       "virus": "SARS-CoV-2",
-      "detections": 29
+      "detections": 30
     },
     {
       "dataset": "ERVISS",
@@ -1635,7 +1731,7 @@
       "year": 2026,
       "week": 31,
       "virus": "SARS-CoV-2",
-      "detections": 10
+      "detections": 11
     },
     {
       "dataset": "ERVISS",
@@ -1723,7 +1819,7 @@
       "year": 2026,
       "week": 30,
       "virus": "SARS-CoV-2",
-      "detections": 9
+      "detections": 10
     },
     {
       "dataset": "ERVISS",
@@ -2099,7 +2195,7 @@
       "year": 2026,
       "week": 25,
       "virus": "RSV",
-      "detections": 7
+      "detections": 8
     },
     {
       "dataset": "ERVISS",
@@ -2115,7 +2211,7 @@
       "year": 2026,
       "week": 25,
       "virus": "RSV-B",
-      "detections": 1
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -2267,7 +2363,7 @@
       "year": 2026,
       "week": 23,
       "virus": "RSV untyped",
-      "detections": 9
+      "detections": 8
     },
     {
       "dataset": "ERVISS",
@@ -2275,7 +2371,7 @@
       "year": 2026,
       "week": 23,
       "virus": "RSV-B",
-      "detections": 1
+      "detections": 2
     },
     {
       "dataset": "ERVISS",
@@ -2355,7 +2451,7 @@
       "year": 2026,
       "week": 22,
       "virus": "RSV untyped",
-      "detections": 32
+      "detections": 31
     },
     {
       "dataset": "ERVISS",
@@ -2363,7 +2459,7 @@
       "year": 2026,
       "week": 22,
       "virus": "RSV-B",
-      "detections": 2
+      "detections": 3
     },
     {
       "dataset": "ERVISS",
@@ -2435,7 +2531,15 @@
       "year": 2026,
       "week": 21,
       "virus": "RSV untyped",
-      "detections": 32
+      "detections": 31
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 21,
+      "virus": "RSV-A",
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -2795,7 +2899,7 @@
       "year": 2026,
       "week": 17,
       "virus": "RSV untyped",
-      "detections": 167
+      "detections": 166
     },
     {
       "dataset": "ERVISS",
@@ -2811,7 +2915,7 @@
       "year": 2026,
       "week": 17,
       "virus": "RSV-B",
-      "detections": 9
+      "detections": 10
     },
     {
       "dataset": "ERVISS",
@@ -2891,7 +2995,7 @@
       "year": 2026,
       "week": 16,
       "virus": "RSV untyped",
-      "detections": 214
+      "detections": 213
     },
     {
       "dataset": "ERVISS",
@@ -2907,7 +3011,7 @@
       "year": 2026,
       "week": 16,
       "virus": "RSV-B",
-      "detections": 6
+      "detections": 7
     },
     {
       "dataset": "ERVISS",
@@ -2987,7 +3091,7 @@
       "year": 2026,
       "week": 15,
       "virus": "RSV untyped",
-      "detections": 314
+      "detections": 312
     },
     {
       "dataset": "ERVISS",
@@ -3003,7 +3107,7 @@
       "year": 2026,
       "week": 15,
       "virus": "RSV-B",
-      "detections": 14
+      "detections": 16
     },
     {
       "dataset": "ERVISS",
@@ -3075,7 +3179,7 @@
       "year": 2026,
       "week": 14,
       "virus": "RSV",
-      "detections": 403
+      "detections": 402
     },
     {
       "dataset": "ERVISS",
@@ -3083,7 +3187,7 @@
       "year": 2026,
       "week": 14,
       "virus": "RSV untyped",
-      "detections": 376
+      "detections": 373
     },
     {
       "dataset": "ERVISS",
@@ -3099,7 +3203,7 @@
       "year": 2026,
       "week": 14,
       "virus": "RSV-B",
-      "detections": 20
+      "detections": 22
     },
     {
       "dataset": "ERVISS",
@@ -3179,7 +3283,7 @@
       "year": 2026,
       "week": 13,
       "virus": "RSV untyped",
-      "detections": 513
+      "detections": 510
     },
     {
       "dataset": "ERVISS",
@@ -3187,7 +3291,7 @@
       "year": 2026,
       "week": 13,
       "virus": "RSV-A",
-      "detections": 16
+      "detections": 17
     },
     {
       "dataset": "ERVISS",
@@ -3195,7 +3299,7 @@
       "year": 2026,
       "week": 13,
       "virus": "RSV-B",
-      "detections": 14
+      "detections": 16
     },
     {
       "dataset": "ERVISS",
@@ -3267,7 +3371,7 @@
       "year": 2026,
       "week": 12,
       "virus": "RSV",
-      "detections": 622
+      "detections": 623
     },
     {
       "dataset": "ERVISS",
@@ -3275,7 +3379,7 @@
       "year": 2026,
       "week": 12,
       "virus": "RSV untyped",
-      "detections": 594
+      "detections": 593
     },
     {
       "dataset": "ERVISS",
@@ -3283,7 +3387,7 @@
       "year": 2026,
       "week": 12,
       "virus": "RSV-A",
-      "detections": 11
+      "detections": 12
     },
     {
       "dataset": "ERVISS",
@@ -3291,7 +3395,7 @@
       "year": 2026,
       "week": 12,
       "virus": "RSV-B",
-      "detections": 17
+      "detections": 18
     },
     {
       "dataset": "ERVISS",
@@ -3363,7 +3467,7 @@
       "year": 2026,
       "week": 11,
       "virus": "RSV",
-      "detections": 695
+      "detections": 696
     },
     {
       "dataset": "ERVISS",
@@ -3371,7 +3475,7 @@
       "year": 2026,
       "week": 11,
       "virus": "RSV untyped",
-      "detections": 649
+      "detections": 645
     },
     {
       "dataset": "ERVISS",
@@ -3379,7 +3483,7 @@
       "year": 2026,
       "week": 11,
       "virus": "RSV-A",
-      "detections": 19
+      "detections": 22
     },
     {
       "dataset": "ERVISS",
@@ -3387,7 +3491,7 @@
       "year": 2026,
       "week": 11,
       "virus": "RSV-B",
-      "detections": 27
+      "detections": 29
     },
     {
       "dataset": "ERVISS",
@@ -3459,7 +3563,7 @@
       "year": 2026,
       "week": 10,
       "virus": "RSV",
-      "detections": 755
+      "detections": 756
     },
     {
       "dataset": "ERVISS",
@@ -3467,7 +3571,7 @@
       "year": 2026,
       "week": 10,
       "virus": "RSV untyped",
-      "detections": 716
+      "detections": 710
     },
     {
       "dataset": "ERVISS",
@@ -3475,7 +3579,7 @@
       "year": 2026,
       "week": 10,
       "virus": "RSV-A",
-      "detections": 13
+      "detections": 16
     },
     {
       "dataset": "ERVISS",
@@ -3483,7 +3587,7 @@
       "year": 2026,
       "week": 10,
       "virus": "RSV-B",
-      "detections": 26
+      "detections": 30
     },
     {
       "dataset": "ERVISS",
@@ -3563,7 +3667,7 @@
       "year": 2026,
       "week": 9,
       "virus": "RSV untyped",
-      "detections": 810
+      "detections": 806
     },
     {
       "dataset": "ERVISS",
@@ -3571,7 +3675,7 @@
       "year": 2026,
       "week": 9,
       "virus": "RSV-A",
-      "detections": 28
+      "detections": 31
     },
     {
       "dataset": "ERVISS",
@@ -3579,7 +3683,7 @@
       "year": 2026,
       "week": 9,
       "virus": "RSV-B",
-      "detections": 34
+      "detections": 35
     },
     {
       "dataset": "ERVISS",
@@ -3595,7 +3699,7 @@
       "year": 2026,
       "week": 8,
       "virus": "Influenza",
-      "detections": 1560
+      "detections": 1559
     },
     {
       "dataset": "ERVISS",
@@ -3611,7 +3715,7 @@
       "year": 2026,
       "week": 8,
       "virus": "A(H1)pdm09",
-      "detections": 25
+      "detections": 24
     },
     {
       "dataset": "ERVISS",
@@ -3659,7 +3763,7 @@
       "year": 2026,
       "week": 8,
       "virus": "RSV untyped",
-      "detections": 739
+      "detections": 727
     },
     {
       "dataset": "ERVISS",
@@ -3667,7 +3771,7 @@
       "year": 2026,
       "week": 8,
       "virus": "RSV-A",
-      "detections": 37
+      "detections": 44
     },
     {
       "dataset": "ERVISS",
@@ -3675,7 +3779,7 @@
       "year": 2026,
       "week": 8,
       "virus": "RSV-B",
-      "detections": 32
+      "detections": 37
     },
     {
       "dataset": "ERVISS",
@@ -3755,7 +3859,7 @@
       "year": 2026,
       "week": 7,
       "virus": "RSV untyped",
-      "detections": 696
+      "detections": 685
     },
     {
       "dataset": "ERVISS",
@@ -3763,7 +3867,7 @@
       "year": 2026,
       "week": 7,
       "virus": "RSV-A",
-      "detections": 39
+      "detections": 46
     },
     {
       "dataset": "ERVISS",
@@ -3771,7 +3875,7 @@
       "year": 2026,
       "week": 7,
       "virus": "RSV-B",
-      "detections": 54
+      "detections": 58
     },
     {
       "dataset": "ERVISS",
@@ -3851,7 +3955,7 @@
       "year": 2026,
       "week": 6,
       "virus": "RSV untyped",
-      "detections": 569
+      "detections": 561
     },
     {
       "dataset": "ERVISS",
@@ -3859,7 +3963,7 @@
       "year": 2026,
       "week": 6,
       "virus": "RSV-A",
-      "detections": 58
+      "detections": 63
     },
     {
       "dataset": "ERVISS",
@@ -3867,7 +3971,7 @@
       "year": 2026,
       "week": 6,
       "virus": "RSV-B",
-      "detections": 54
+      "detections": 57
     },
     {
       "dataset": "ERVISS",
@@ -3883,7 +3987,7 @@
       "year": 2026,
       "week": 5,
       "virus": "Influenza",
-      "detections": 2033
+      "detections": 2034
     },
     {
       "dataset": "ERVISS",
@@ -3891,7 +3995,7 @@
       "year": 2026,
       "week": 5,
       "virus": "A (unknown)",
-      "detections": 374
+      "detections": 375
     },
     {
       "dataset": "ERVISS",
@@ -3939,7 +4043,7 @@
       "year": 2026,
       "week": 5,
       "virus": "RSV",
-      "detections": 652
+      "detections": 653
     },
     {
       "dataset": "ERVISS",
@@ -3947,7 +4051,7 @@
       "year": 2026,
       "week": 5,
       "virus": "RSV untyped",
-      "detections": 498
+      "detections": 482
     },
     {
       "dataset": "ERVISS",
@@ -3955,7 +4059,7 @@
       "year": 2026,
       "week": 5,
       "virus": "RSV-A",
-      "detections": 79
+      "detections": 86
     },
     {
       "dataset": "ERVISS",
@@ -3963,7 +4067,7 @@
       "year": 2026,
       "week": 5,
       "virus": "RSV-B",
-      "detections": 75
+      "detections": 85
     },
     {
       "dataset": "ERVISS",
@@ -4035,7 +4139,7 @@
       "year": 2026,
       "week": 4,
       "virus": "RSV",
-      "detections": 604
+      "detections": 606
     },
     {
       "dataset": "ERVISS",
@@ -4043,7 +4147,7 @@
       "year": 2026,
       "week": 4,
       "virus": "RSV untyped",
-      "detections": 458
+      "detections": 450
     },
     {
       "dataset": "ERVISS",
@@ -4051,7 +4155,7 @@
       "year": 2026,
       "week": 4,
       "virus": "RSV-A",
-      "detections": 77
+      "detections": 80
     },
     {
       "dataset": "ERVISS",
@@ -4059,7 +4163,7 @@
       "year": 2026,
       "week": 4,
       "virus": "RSV-B",
-      "detections": 69
+      "detections": 76
     },
     {
       "dataset": "ERVISS",
@@ -4131,7 +4235,7 @@
       "year": 2026,
       "week": 3,
       "virus": "RSV",
-      "detections": 540
+      "detections": 542
     },
     {
       "dataset": "ERVISS",
@@ -4139,7 +4243,7 @@
       "year": 2026,
       "week": 3,
       "virus": "RSV untyped",
-      "detections": 372
+      "detections": 366
     },
     {
       "dataset": "ERVISS",
@@ -4155,7 +4259,7 @@
       "year": 2026,
       "week": 3,
       "virus": "RSV-B",
-      "detections": 87
+      "detections": 95
     },
     {
       "dataset": "ERVISS",
@@ -4235,7 +4339,7 @@
       "year": 2026,
       "week": 2,
       "virus": "RSV untyped",
-      "detections": 272
+      "detections": 265
     },
     {
       "dataset": "ERVISS",
@@ -4243,7 +4347,7 @@
       "year": 2026,
       "week": 2,
       "virus": "RSV-A",
-      "detections": 53
+      "detections": 54
     },
     {
       "dataset": "ERVISS",
@@ -4251,7 +4355,7 @@
       "year": 2026,
       "week": 2,
       "virus": "RSV-B",
-      "detections": 60
+      "detections": 66
     },
     {
       "dataset": "ERVISS",
@@ -4323,7 +4427,7 @@
       "year": 2026,
       "week": 1,
       "virus": "RSV",
-      "detections": 479
+      "detections": 480
     },
     {
       "dataset": "ERVISS",
@@ -4331,7 +4435,7 @@
       "year": 2026,
       "week": 1,
       "virus": "RSV untyped",
-      "detections": 301
+      "detections": 296
     },
     {
       "dataset": "ERVISS",
@@ -4339,7 +4443,7 @@
       "year": 2026,
       "week": 1,
       "virus": "RSV-A",
-      "detections": 93
+      "detections": 95
     },
     {
       "dataset": "ERVISS",
@@ -4347,7 +4451,7 @@
       "year": 2026,
       "week": 1,
       "virus": "RSV-B",
-      "detections": 87
+      "detections": 91
     },
     {
       "dataset": "ERVISS",
@@ -4363,7 +4467,7 @@
       "year": 2025,
       "week": 52,
       "virus": "Influenza",
-      "detections": 2253
+      "detections": 2251
     },
     {
       "dataset": "ERVISS",
@@ -4371,7 +4475,7 @@
       "year": 2025,
       "week": 52,
       "virus": "A (unknown)",
-      "detections": 519
+      "detections": 517
     },
     {
       "dataset": "ERVISS",
@@ -4419,7 +4523,7 @@
       "year": 2025,
       "week": 52,
       "virus": "RSV",
-      "detections": 400
+      "detections": 401
     },
     {
       "dataset": "ERVISS",
@@ -4427,7 +4531,7 @@
       "year": 2025,
       "week": 52,
       "virus": "RSV untyped",
-      "detections": 230
+      "detections": 225
     },
     {
       "dataset": "ERVISS",
@@ -4443,7 +4547,7 @@
       "year": 2025,
       "week": 52,
       "virus": "RSV-B",
-      "detections": 79
+      "detections": 85
     },
     {
       "dataset": "ERVISS",
@@ -4523,7 +4627,7 @@
       "year": 2025,
       "week": 51,
       "virus": "RSV untyped",
-      "detections": 185
+      "detections": 182
     },
     {
       "dataset": "ERVISS",
@@ -4531,7 +4635,7 @@
       "year": 2025,
       "week": 51,
       "virus": "RSV-A",
-      "detections": 95
+      "detections": 96
     },
     {
       "dataset": "ERVISS",
@@ -4539,7 +4643,7 @@
       "year": 2025,
       "week": 51,
       "virus": "RSV-B",
-      "detections": 76
+      "detections": 78
     },
     {
       "dataset": "ERVISS",
@@ -4611,7 +4715,7 @@
       "year": 2025,
       "week": 50,
       "virus": "RSV",
-      "detections": 327
+      "detections": 329
     },
     {
       "dataset": "ERVISS",
@@ -4619,7 +4723,7 @@
       "year": 2025,
       "week": 50,
       "virus": "RSV untyped",
-      "detections": 164
+      "detections": 159
     },
     {
       "dataset": "ERVISS",
@@ -4627,7 +4731,7 @@
       "year": 2025,
       "week": 50,
       "virus": "RSV-A",
-      "detections": 105
+      "detections": 108
     },
     {
       "dataset": "ERVISS",
@@ -4635,7 +4739,7 @@
       "year": 2025,
       "week": 50,
       "virus": "RSV-B",
-      "detections": 61
+      "detections": 65
     },
     {
       "dataset": "ERVISS",
@@ -4659,7 +4763,7 @@
       "year": 2025,
       "week": 49,
       "virus": "A (unknown)",
-      "detections": 283
+      "detections": 284
     },
     {
       "dataset": "ERVISS",
@@ -4699,7 +4803,7 @@
       "year": 2025,
       "week": 49,
       "virus": "Influenza untyped",
-      "detections": 731
+      "detections": 730
     },
     {
       "dataset": "ERVISS",
@@ -4715,7 +4819,7 @@
       "year": 2025,
       "week": 49,
       "virus": "RSV untyped",
-      "detections": 121
+      "detections": 118
     },
     {
       "dataset": "ERVISS",
@@ -4723,7 +4827,7 @@
       "year": 2025,
       "week": 49,
       "virus": "RSV-A",
-      "detections": 83
+      "detections": 85
     },
     {
       "dataset": "ERVISS",
@@ -4731,7 +4835,7 @@
       "year": 2025,
       "week": 49,
       "virus": "RSV-B",
-      "detections": 53
+      "detections": 54
     },
     {
       "dataset": "ERVISS",
@@ -4811,7 +4915,7 @@
       "year": 2025,
       "week": 48,
       "virus": "RSV untyped",
-      "detections": 77
+      "detections": 72
     },
     {
       "dataset": "ERVISS",
@@ -4819,7 +4923,7 @@
       "year": 2025,
       "week": 48,
       "virus": "RSV-A",
-      "detections": 55
+      "detections": 59
     },
     {
       "dataset": "ERVISS",
@@ -4827,7 +4931,7 @@
       "year": 2025,
       "week": 48,
       "virus": "RSV-B",
-      "detections": 34
+      "detections": 35
     },
     {
       "dataset": "ERVISS",
@@ -4907,7 +5011,7 @@
       "year": 2025,
       "week": 47,
       "virus": "RSV untyped",
-      "detections": 57
+      "detections": 54
     },
     {
       "dataset": "ERVISS",
@@ -4915,7 +5019,7 @@
       "year": 2025,
       "week": 47,
       "virus": "RSV-A",
-      "detections": 33
+      "detections": 32
     },
     {
       "dataset": "ERVISS",
@@ -4923,7 +5027,7 @@
       "year": 2025,
       "week": 47,
       "virus": "RSV-B",
-      "detections": 23
+      "detections": 27
     },
     {
       "dataset": "ERVISS",
@@ -5131,7 +5235,7 @@
       "year": 2025,
       "week": 44,
       "virus": "Influenza",
-      "detections": 169
+      "detections": 167
     },
     {
       "dataset": "ERVISS",
@@ -5139,7 +5243,7 @@
       "year": 2025,
       "week": 44,
       "virus": "A (unknown)",
-      "detections": 31
+      "detections": 30
     },
     {
       "dataset": "ERVISS",
@@ -5147,7 +5251,7 @@
       "year": 2025,
       "week": 44,
       "virus": "A(H1)pdm09",
-      "detections": 31
+      "detections": 30
     },
     {
       "dataset": "ERVISS",
@@ -5187,7 +5291,7 @@
       "year": 2025,
       "week": 44,
       "virus": "RSV",
-      "detections": 46
+      "detections": 45
     },
     {
       "dataset": "ERVISS",
@@ -5195,7 +5299,7 @@
       "year": 2025,
       "week": 44,
       "virus": "RSV untyped",
-      "detections": 27
+      "detections": 26
     },
     {
       "dataset": "ERVISS",
@@ -5283,7 +5387,7 @@
       "year": 2025,
       "week": 43,
       "virus": "RSV",
-      "detections": 29
+      "detections": 30
     },
     {
       "dataset": "ERVISS",
@@ -5299,7 +5403,7 @@
       "year": 2025,
       "week": 43,
       "virus": "RSV-A",
-      "detections": 7
+      "detections": 8
     },
     {
       "dataset": "ERVISS",
@@ -5507,7 +5611,7 @@
       "year": 2025,
       "week": 40,
       "virus": "Influenza",
-      "detections": 73
+      "detections": 75
     },
     {
       "dataset": "ERVISS",
@@ -5523,7 +5627,7 @@
       "year": 2025,
       "week": 40,
       "virus": "A(H1)pdm09",
-      "detections": 16
+      "detections": 17
     },
     {
       "dataset": "ERVISS",
@@ -5539,7 +5643,7 @@
       "year": 2025,
       "week": 40,
       "virus": "B (unknown)",
-      "detections": 0
+      "detections": 1
     },
     {
       "dataset": "ERVISS",
@@ -5595,7 +5699,7 @@
       "year": 2025,
       "week": 40,
       "virus": "SARS-CoV-2",
-      "detections": 254
+      "detections": 259
     },
     {
       "dataset": "ERVISS",
@@ -9283,7 +9387,7 @@
       "year": 2024,
       "week": 51,
       "virus": "Influenza",
-      "detections": 660
+      "detections": 661
     },
     {
       "dataset": "ERVISS",
@@ -9331,7 +9435,7 @@
       "year": 2024,
       "week": 51,
       "virus": "Influenza untyped",
-      "detections": 394
+      "detections": 395
     },
     {
       "dataset": "ERVISS",
@@ -20939,10 +21043,37 @@
       "dataset": "ERVISS",
       "region": "EU/EEA",
       "year": 2026,
+      "week": 50,
+      "virus": "Influenza",
+      "positivity": 19.7,
+      "tests": 1326
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "RSV",
+      "positivity": 6.5,
+      "tests": 1301
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
+      "week": 50,
+      "virus": "SARS-CoV-2",
+      "positivity": 8.1,
+      "tests": 1326
+    },
+    {
+      "dataset": "ERVISS",
+      "region": "EU/EEA",
+      "year": 2026,
       "week": 49,
       "virus": "Influenza",
-      "positivity": 13.9,
-      "tests": 1068
+      "positivity": 27.3,
+      "tests": 3661
     },
     {
       "dataset": "ERVISS",
@@ -20950,8 +21081,8 @@
       "year": 2026,
       "week": 49,
       "virus": "RSV",
-      "positivity": 6.6,
-      "tests": 1067
+      "positivity": 4.1,
+      "tests": 3409
     },
     {
       "dataset": "ERVISS",
@@ -20959,8 +21090,8 @@
       "year": 2026,
       "week": 49,
       "virus": "SARS-CoV-2",
-      "positivity": 7.7,
-      "tests": 1012
+      "positivity": 11.6,
+      "tests": 2181
     },
     {
       "dataset": "ERVISS",
@@ -20968,8 +21099,8 @@
       "year": 2026,
       "week": 48,
       "virus": "Influenza",
-      "positivity": 18.5,
-      "tests": 2935
+      "positivity": 19.0,
+      "tests": 3295
     },
     {
       "dataset": "ERVISS",
@@ -20977,8 +21108,8 @@
       "year": 2026,
       "week": 48,
       "virus": "RSV",
-      "positivity": 3.7,
-      "tests": 2736
+      "positivity": 4.0,
+      "tests": 3068
     },
     {
       "dataset": "ERVISS",
@@ -20986,8 +21117,8 @@
       "year": 2026,
       "week": 48,
       "virus": "SARS-CoV-2",
-      "positivity": 8.5,
-      "tests": 1759
+      "positivity": 9.0,
+      "tests": 2014
     },
     {
       "dataset": "ERVISS",
@@ -20995,8 +21126,8 @@
       "year": 2026,
       "week": 47,
       "virus": "Influenza",
-      "positivity": 15.4,
-      "tests": 2982
+      "positivity": 15.7,
+      "tests": 3084
     },
     {
       "dataset": "ERVISS",
@@ -21004,8 +21135,8 @@
       "year": 2026,
       "week": 47,
       "virus": "RSV",
-      "positivity": 3.1,
-      "tests": 2822
+      "positivity": 3.0,
+      "tests": 2914
     },
     {
       "dataset": "ERVISS",
@@ -21013,8 +21144,8 @@
       "year": 2026,
       "week": 47,
       "virus": "SARS-CoV-2",
-      "positivity": 8.8,
-      "tests": 1876
+      "positivity": 9.1,
+      "tests": 1932
     },
     {
       "dataset": "ERVISS",
@@ -21022,8 +21153,8 @@
       "year": 2026,
       "week": 46,
       "virus": "Influenza",
-      "positivity": 11.7,
-      "tests": 2842
+      "positivity": 12.0,
+      "tests": 2876
     },
     {
       "dataset": "ERVISS",
@@ -21031,8 +21162,8 @@
       "year": 2026,
       "week": 46,
       "virus": "RSV",
-      "positivity": 1.7,
-      "tests": 2687
+      "positivity": 1.8,
+      "tests": 2711
     },
     {
       "dataset": "ERVISS",
@@ -21041,7 +21172,7 @@
       "week": 46,
       "virus": "SARS-CoV-2",
       "positivity": 8.2,
-      "tests": 1806
+      "tests": 1832
     },
     {
       "dataset": "ERVISS",
@@ -21050,7 +21181,7 @@
       "week": 45,
       "virus": "Influenza",
       "positivity": 9.5,
-      "tests": 2453
+      "tests": 2486
     },
     {
       "dataset": "ERVISS",
@@ -21058,8 +21189,8 @@
       "year": 2026,
       "week": 45,
       "virus": "RSV",
-      "positivity": 1.2,
-      "tests": 2331
+      "positivity": 1.1,
+      "tests": 2362
     },
     {
       "dataset": "ERVISS",
@@ -21067,8 +21198,8 @@
       "year": 2026,
       "week": 45,
       "virus": "SARS-CoV-2",
-      "positivity": 7.6,
-      "tests": 1594
+      "positivity": 7.8,
+      "tests": 1613
     },
     {
       "dataset": "ERVISS",
@@ -21076,8 +21207,8 @@
       "year": 2026,
       "week": 44,
       "virus": "Influenza",
-      "positivity": 8.1,
-      "tests": 2477
+      "positivity": 8.2,
+      "tests": 2487
     },
     {
       "dataset": "ERVISS",
@@ -21086,7 +21217,7 @@
       "week": 44,
       "virus": "RSV",
       "positivity": 1.1,
-      "tests": 2337
+      "tests": 2345
     },
     {
       "dataset": "ERVISS",
@@ -21094,8 +21225,8 @@
       "year": 2026,
       "week": 44,
       "virus": "SARS-CoV-2",
-      "positivity": 9.3,
-      "tests": 1565
+      "positivity": 9.4,
+      "tests": 1567
     },
     {
       "dataset": "ERVISS",
@@ -21104,7 +21235,7 @@
       "week": 43,
       "virus": "Influenza",
       "positivity": 6.0,
-      "tests": 2373
+      "tests": 2389
     },
     {
       "dataset": "ERVISS",
@@ -21113,7 +21244,7 @@
       "week": 43,
       "virus": "RSV",
       "positivity": 1.1,
-      "tests": 2240
+      "tests": 2254
     },
     {
       "dataset": "ERVISS",
@@ -21122,7 +21253,7 @@
       "week": 43,
       "virus": "SARS-CoV-2",
       "positivity": 7.6,
-      "tests": 1525
+      "tests": 1532
     },
     {
       "dataset": "ERVISS",
@@ -21130,8 +21261,8 @@
       "year": 2026,
       "week": 42,
       "virus": "Influenza",
-      "positivity": 4.8,
-      "tests": 2236
+      "positivity": 4.9,
+      "tests": 2252
     },
     {
       "dataset": "ERVISS",
@@ -21140,7 +21271,7 @@
       "week": 42,
       "virus": "RSV",
       "positivity": 0.7,
-      "tests": 2111
+      "tests": 2126
     },
     {
       "dataset": "ERVISS",
@@ -21149,7 +21280,7 @@
       "week": 42,
       "virus": "SARS-CoV-2",
       "positivity": 8.8,
-      "tests": 1527
+      "tests": 1537
     },
     {
       "dataset": "ERVISS",
@@ -21157,8 +21288,8 @@
       "year": 2026,
       "week": 41,
       "virus": "Influenza",
-      "positivity": 5.2,
-      "tests": 2270
+      "positivity": 5.1,
+      "tests": 2277
     },
     {
       "dataset": "ERVISS",
@@ -21167,7 +21298,7 @@
       "week": 41,
       "virus": "RSV",
       "positivity": 0.5,
-      "tests": 2135
+      "tests": 2142
     },
     {
       "dataset": "ERVISS",
@@ -21176,7 +21307,7 @@
       "week": 41,
       "virus": "SARS-CoV-2",
       "positivity": 8.4,
-      "tests": 1436
+      "tests": 1439
     },
     {
       "dataset": "ERVISS",
@@ -21184,8 +21315,8 @@
       "year": 2026,
       "week": 40,
       "virus": "Influenza",
-      "positivity": 4.9,
-      "tests": 2226
+      "positivity": 4.8,
+      "tests": 2230
     },
     {
       "dataset": "ERVISS",
@@ -21193,8 +21324,8 @@
       "year": 2026,
       "week": 40,
       "virus": "RSV",
-      "positivity": 0.3,
-      "tests": 2125
+      "positivity": 0.4,
+      "tests": 2129
     },
     {
       "dataset": "ERVISS",
@@ -21203,7 +21334,7 @@
       "week": 40,
       "virus": "SARS-CoV-2",
       "positivity": 10.1,
-      "tests": 1418
+      "tests": 1422
     },
     {
       "dataset": "ERVISS",
@@ -21212,7 +21343,7 @@
       "week": 39,
       "virus": "Influenza",
       "positivity": 4.4,
-      "tests": 2071
+      "tests": 2103
     },
     {
       "dataset": "ERVISS",
@@ -21220,8 +21351,8 @@
       "year": 2026,
       "week": 39,
       "virus": "RSV",
-      "positivity": 0.2,
-      "tests": 1973
+      "positivity": 0.1,
+      "tests": 2004
     },
     {
       "dataset": "ERVISS",
@@ -21229,8 +21360,8 @@
       "year": 2026,
       "week": 39,
       "virus": "SARS-CoV-2",
-      "positivity": 7.2,
-      "tests": 1296
+      "positivity": 7.3,
+      "tests": 1325
     },
     {
       "dataset": "ERVISS",
@@ -21238,8 +21369,8 @@
       "year": 2026,
       "week": 38,
       "virus": "Influenza",
-      "positivity": 4.4,
-      "tests": 1989
+      "positivity": 4.5,
+      "tests": 1992
     },
     {
       "dataset": "ERVISS",
@@ -21248,7 +21379,7 @@
       "week": 38,
       "virus": "RSV",
       "positivity": 0.2,
-      "tests": 1891
+      "tests": 1893
     },
     {
       "dataset": "ERVISS",
@@ -21257,7 +21388,7 @@
       "week": 38,
       "virus": "SARS-CoV-2",
       "positivity": 5.9,
-      "tests": 1246
+      "tests": 1252
     },
     {
       "dataset": "ERVISS",
@@ -21266,7 +21397,7 @@
       "week": 37,
       "virus": "Influenza",
       "positivity": 3.4,
-      "tests": 1927
+      "tests": 1931
     },
     {
       "dataset": "ERVISS",
@@ -21275,7 +21406,7 @@
       "week": 37,
       "virus": "RSV",
       "positivity": 0.1,
-      "tests": 1822
+      "tests": 1826
     },
     {
       "dataset": "ERVISS",
@@ -21283,8 +21414,8 @@
       "year": 2026,
       "week": 37,
       "virus": "SARS-CoV-2",
-      "positivity": 7.0,
-      "tests": 1179
+      "positivity": 6.9,
+      "tests": 1182
     },
     {
       "dataset": "ERVISS",
@@ -21293,7 +21424,7 @@
       "week": 36,
       "virus": "Influenza",
       "positivity": 4.4,
-      "tests": 1799
+      "tests": 1804
     },
     {
       "dataset": "ERVISS",
@@ -21302,7 +21433,7 @@
       "week": 36,
       "virus": "RSV",
       "positivity": 0.2,
-      "tests": 1731
+      "tests": 1736
     },
     {
       "dataset": "ERVISS",
@@ -21310,8 +21441,8 @@
       "year": 2026,
       "week": 36,
       "virus": "SARS-CoV-2",
-      "positivity": 4.0,
-      "tests": 1111
+      "positivity": 3.9,
+      "tests": 1116
     },
     {
       "dataset": "ERVISS",
@@ -21320,7 +21451,7 @@
       "week": 35,
       "virus": "Influenza",
       "positivity": 2.6,
-      "tests": 1630
+      "tests": 1634
     },
     {
       "dataset": "ERVISS",
@@ -21329,7 +21460,7 @@
       "week": 35,
       "virus": "RSV",
       "positivity": 0.2,
-      "tests": 1495
+      "tests": 1499
     },
     {
       "dataset": "ERVISS",
@@ -21338,7 +21469,7 @@
       "week": 35,
       "virus": "SARS-CoV-2",
       "positivity": 4.0,
-      "tests": 943
+      "tests": 946
     },
     {
       "dataset": "ERVISS",
@@ -21347,7 +21478,7 @@
       "week": 34,
       "virus": "Influenza",
       "positivity": 3.8,
-      "tests": 1480
+      "tests": 1486
     },
     {
       "dataset": "ERVISS",
@@ -21356,7 +21487,7 @@
       "week": 34,
       "virus": "RSV",
       "positivity": 0.1,
-      "tests": 1358
+      "tests": 1364
     },
     {
       "dataset": "ERVISS",
@@ -21364,8 +21495,8 @@
       "year": 2026,
       "week": 34,
       "virus": "SARS-CoV-2",
-      "positivity": 3.3,
-      "tests": 882
+      "positivity": 3.4,
+      "tests": 888
     },
     {
       "dataset": "ERVISS",
@@ -21374,7 +21505,7 @@
       "week": 33,
       "virus": "Influenza",
       "positivity": 3.1,
-      "tests": 1447
+      "tests": 1451
     },
     {
       "dataset": "ERVISS",
@@ -21383,7 +21514,7 @@
       "week": 33,
       "virus": "RSV",
       "positivity": 0.1,
-      "tests": 1340
+      "tests": 1344
     },
     {
       "dataset": "ERVISS",
@@ -21392,7 +21523,7 @@
       "week": 33,
       "virus": "SARS-CoV-2",
       "positivity": 2.5,
-      "tests": 894
+      "tests": 897
     },
     {
       "dataset": "ERVISS",
@@ -21401,7 +21532,7 @@
       "week": 32,
       "virus": "Influenza",
       "positivity": 2.1,
-      "tests": 1454
+      "tests": 1456
     },
     {
       "dataset": "ERVISS",
@@ -21410,7 +21541,7 @@
       "week": 32,
       "virus": "RSV",
       "positivity": 0.0,
-      "tests": 1338
+      "tests": 1340
     },
     {
       "dataset": "ERVISS",
@@ -21419,7 +21550,7 @@
       "week": 32,
       "virus": "SARS-CoV-2",
       "positivity": 2.3,
-      "tests": 915
+      "tests": 918
     },
     {
       "dataset": "ERVISS",
@@ -21445,7 +21576,7 @@
       "year": 2026,
       "week": 31,
       "virus": "SARS-CoV-2",
-      "positivity": 1.1,
+      "positivity": 1.3,
       "tests": 876
     },
     {
@@ -21472,7 +21603,7 @@
       "year": 2026,
       "week": 30,
       "virus": "SARS-CoV-2",
-      "positivity": 1.0,
+      "positivity": 1.1,
       "tests": 902
     },
     {
@@ -21598,7 +21729,7 @@
       "year": 2026,
       "week": 25,
       "virus": "RSV",
-      "positivity": 0.4,
+      "positivity": 0.5,
       "tests": 1620
     },
     {
@@ -21608,7 +21739,7 @@
       "week": 25,
       "virus": "SARS-CoV-2",
       "positivity": 1.0,
-      "tests": 1149
+      "tests": 1150
     },
     {
       "dataset": "ERVISS",
@@ -21617,7 +21748,7 @@
       "week": 24,
       "virus": "Influenza",
       "positivity": 0.3,
-      "tests": 1756
+      "tests": 1755
     },
     {
       "dataset": "ERVISS",
@@ -21644,7 +21775,7 @@
       "week": 23,
       "virus": "Influenza",
       "positivity": 0.3,
-      "tests": 1890
+      "tests": 1891
     },
     {
       "dataset": "ERVISS",
@@ -21653,7 +21784,7 @@
       "week": 23,
       "virus": "RSV",
       "positivity": 0.6,
-      "tests": 1670
+      "tests": 1671
     },
     {
       "dataset": "ERVISS",
@@ -21662,7 +21793,7 @@
       "week": 23,
       "virus": "SARS-CoV-2",
       "positivity": 0.7,
-      "tests": 1210
+      "tests": 1211
     },
     {
       "dataset": "ERVISS",
@@ -21716,7 +21847,7 @@
       "week": 21,
       "virus": "SARS-CoV-2",
       "positivity": 1.2,
-      "tests": 1416
+      "tests": 1417
     },
     {
       "dataset": "ERVISS",
@@ -21752,7 +21883,7 @@
       "week": 19,
       "virus": "Influenza",
       "positivity": 1.0,
-      "tests": 2684
+      "tests": 2683
     },
     {
       "dataset": "ERVISS",
@@ -21761,7 +21892,7 @@
       "week": 19,
       "virus": "RSV",
       "positivity": 4.0,
-      "tests": 2198
+      "tests": 2197
     },
     {
       "dataset": "ERVISS",
@@ -21770,7 +21901,7 @@
       "week": 19,
       "virus": "SARS-CoV-2",
       "positivity": 0.8,
-      "tests": 1811
+      "tests": 1810
     },
     {
       "dataset": "ERVISS",
@@ -21851,7 +21982,7 @@
       "week": 16,
       "virus": "SARS-CoV-2",
       "positivity": 1.3,
-      "tests": 2208
+      "tests": 2209
     },
     {
       "dataset": "ERVISS",
@@ -21914,7 +22045,7 @@
       "week": 13,
       "virus": "Influenza",
       "positivity": 4.2,
-      "tests": 3940
+      "tests": 3941
     },
     {
       "dataset": "ERVISS",
@@ -21923,7 +22054,7 @@
       "week": 13,
       "virus": "RSV",
       "positivity": 16.4,
-      "tests": 3316
+      "tests": 3317
     },
     {
       "dataset": "ERVISS",
@@ -21932,7 +22063,7 @@
       "week": 13,
       "virus": "SARS-CoV-2",
       "positivity": 1.8,
-      "tests": 2837
+      "tests": 2838
     },
     {
       "dataset": "ERVISS",
@@ -21968,7 +22099,7 @@
       "week": 11,
       "virus": "Influenza",
       "positivity": 10.2,
-      "tests": 4333
+      "tests": 4334
     },
     {
       "dataset": "ERVISS",
@@ -21977,7 +22108,7 @@
       "week": 11,
       "virus": "RSV",
       "positivity": 19.5,
-      "tests": 3568
+      "tests": 3569
     },
     {
       "dataset": "ERVISS",
@@ -21986,7 +22117,7 @@
       "week": 11,
       "virus": "SARS-CoV-2",
       "positivity": 2.5,
-      "tests": 3124
+      "tests": 3125
     },
     {
       "dataset": "ERVISS",
@@ -22003,7 +22134,7 @@
       "year": 2026,
       "week": 10,
       "virus": "RSV",
-      "positivity": 20.2,
+      "positivity": 20.3,
       "tests": 3729
     },
     {
@@ -22103,7 +22234,7 @@
       "week": 6,
       "virus": "Influenza",
       "positivity": 36.6,
-      "tests": 6356
+      "tests": 6357
     },
     {
       "dataset": "ERVISS",
@@ -22112,7 +22243,7 @@
       "week": 6,
       "virus": "RSV",
       "positivity": 13.6,
-      "tests": 5023
+      "tests": 5024
     },
     {
       "dataset": "ERVISS",
@@ -22121,7 +22252,7 @@
       "week": 6,
       "virus": "SARS-CoV-2",
       "positivity": 3.1,
-      "tests": 4879
+      "tests": 4880
     },
     {
       "dataset": "ERVISS",
@@ -22129,8 +22260,8 @@
       "year": 2026,
       "week": 5,
       "virus": "Influenza",
-      "positivity": 34.6,
-      "tests": 5869
+      "positivity": 34.7,
+      "tests": 5870
     },
     {
       "dataset": "ERVISS",
@@ -22139,7 +22270,7 @@
       "week": 5,
       "virus": "RSV",
       "positivity": 13.9,
-      "tests": 4705
+      "tests": 4706
     },
     {
       "dataset": "ERVISS",
@@ -22148,7 +22279,7 @@
       "week": 5,
       "virus": "SARS-CoV-2",
       "positivity": 3.8,
-      "tests": 4409
+      "tests": 4410
     },
     {
       "dataset": "ERVISS",
@@ -22157,7 +22288,7 @@
       "week": 4,
       "virus": "Influenza",
       "positivity": 32.0,
-      "tests": 5657
+      "tests": 5658
     },
     {
       "dataset": "ERVISS",
@@ -22166,7 +22297,7 @@
       "week": 4,
       "virus": "RSV",
       "positivity": 13.4,
-      "tests": 4516
+      "tests": 4517
     },
     {
       "dataset": "ERVISS",
@@ -22175,7 +22306,7 @@
       "week": 4,
       "virus": "SARS-CoV-2",
       "positivity": 4.0,
-      "tests": 4339
+      "tests": 4340
     },
     {
       "dataset": "ERVISS",
@@ -22184,7 +22315,7 @@
       "week": 3,
       "virus": "Influenza",
       "positivity": 31.7,
-      "tests": 5525
+      "tests": 5527
     },
     {
       "dataset": "ERVISS",
@@ -22193,7 +22324,7 @@
       "week": 3,
       "virus": "RSV",
       "positivity": 11.8,
-      "tests": 4578
+      "tests": 4580
     },
     {
       "dataset": "ERVISS",
@@ -22202,7 +22333,7 @@
       "week": 3,
       "virus": "SARS-CoV-2",
       "positivity": 3.8,
-      "tests": 4177
+      "tests": 4179
     },
     {
       "dataset": "ERVISS",
@@ -22264,7 +22395,7 @@
       "year": 2025,
       "week": 52,
       "virus": "Influenza",
-      "positivity": 38.2,
+      "positivity": 38.1,
       "tests": 5902
     },
     {
@@ -22327,7 +22458,7 @@
       "year": 2025,
       "week": 50,
       "virus": "RSV",
-      "positivity": 8.0,
+      "positivity": 8.1,
       "tests": 4072
     },
     {
@@ -22480,8 +22611,8 @@
       "year": 2025,
       "week": 44,
       "virus": "Influenza",
-      "positivity": 6.2,
-      "tests": 2722
+      "positivity": 6.3,
+      "tests": 2645
     },
     {
       "dataset": "ERVISS",
@@ -22490,7 +22621,7 @@
       "week": 44,
       "virus": "RSV",
       "positivity": 2.1,
-      "tests": 2234
+      "tests": 2157
     },
     {
       "dataset": "ERVISS",
@@ -22498,8 +22629,8 @@
       "year": 2025,
       "week": 44,
       "virus": "SARS-CoV-2",
-      "positivity": 11.1,
-      "tests": 1996
+      "positivity": 11.5,
+      "tests": 1919
     },
     {
       "dataset": "ERVISS",
@@ -22516,7 +22647,7 @@
       "year": 2025,
       "week": 43,
       "virus": "RSV",
-      "positivity": 1.2,
+      "positivity": 1.3,
       "tests": 2394
     },
     {
@@ -22535,7 +22666,7 @@
       "week": 42,
       "virus": "Influenza",
       "positivity": 4.2,
-      "tests": 2820
+      "tests": 2819
     },
     {
       "dataset": "ERVISS",
@@ -22544,7 +22675,7 @@
       "week": 42,
       "virus": "RSV",
       "positivity": 0.8,
-      "tests": 2315
+      "tests": 2314
     },
     {
       "dataset": "ERVISS",
@@ -22580,7 +22711,7 @@
       "week": 41,
       "virus": "SARS-CoV-2",
       "positivity": 12.5,
-      "tests": 2119
+      "tests": 2120
     },
     {
       "dataset": "ERVISS",
@@ -22589,7 +22720,7 @@
       "week": 40,
       "virus": "Influenza",
       "positivity": 2.8,
-      "tests": 2564
+      "tests": 2636
     },
     {
       "dataset": "ERVISS",
@@ -22598,7 +22729,7 @@
       "week": 40,
       "virus": "RSV",
       "positivity": 0.5,
-      "tests": 2109
+      "tests": 2181
     },
     {
       "dataset": "ERVISS",
@@ -22606,8 +22737,8 @@
       "year": 2025,
       "week": 40,
       "virus": "SARS-CoV-2",
-      "positivity": 13.5,
-      "tests": 1876
+      "positivity": 13.3,
+      "tests": 1949
     },
     {
       "dataset": "ERVISS",
@@ -23695,7 +23826,7 @@
       "year": 2024,
       "week": 51,
       "virus": "Influenza",
-      "positivity": 14.1,
+      "positivity": 14.2,
       "tests": 4669
     },
     {
@@ -23723,7 +23854,7 @@
       "week": 50,
       "virus": "Influenza",
       "positivity": 8.4,
-      "tests": 4179
+      "tests": 4178
     },
     {
       "dataset": "ERVISS",
@@ -23732,7 +23863,7 @@
       "week": 50,
       "virus": "RSV",
       "positivity": 11.7,
-      "tests": 3500
+      "tests": 3499
     },
     {
       "dataset": "ERVISS",
@@ -23741,7 +23872,7 @@
       "week": 50,
       "virus": "SARS-CoV-2",
       "positivity": 10.0,
-      "tests": 3421
+      "tests": 3420
     },
     {
       "dataset": "ERVISS",
@@ -23885,7 +24016,7 @@
       "week": 44,
       "virus": "Influenza",
       "positivity": 1.7,
-      "tests": 3036
+      "tests": 3035
     },
     {
       "dataset": "ERVISS",
@@ -23894,7 +24025,7 @@
       "week": 44,
       "virus": "RSV",
       "positivity": 2.8,
-      "tests": 2671
+      "tests": 2670
     },
     {
       "dataset": "ERVISS",
@@ -23903,7 +24034,7 @@
       "week": 44,
       "virus": "SARS-CoV-2",
       "positivity": 19.1,
-      "tests": 2035
+      "tests": 2034
     },
     {
       "dataset": "ERVISS",
@@ -23966,7 +24097,7 @@
       "week": 41,
       "virus": "Influenza",
       "positivity": 1.0,
-      "tests": 3057
+      "tests": 3056
     },
     {
       "dataset": "ERVISS",
@@ -23975,7 +24106,7 @@
       "week": 41,
       "virus": "RSV",
       "positivity": 0.5,
-      "tests": 2597
+      "tests": 2596
     },
     {
       "dataset": "ERVISS",
@@ -23984,7 +24115,7 @@
       "week": 41,
       "virus": "SARS-CoV-2",
       "positivity": 22.2,
-      "tests": 2084
+      "tests": 2083
     },
     {
       "dataset": "ERVISS",
@@ -24479,7 +24610,7 @@
       "week": 22,
       "virus": "Influenza",
       "positivity": 1.4,
-      "tests": 2201
+      "tests": 2200
     },
     {
       "dataset": "ERVISS",
@@ -24488,7 +24619,7 @@
       "week": 22,
       "virus": "RSV",
       "positivity": 0.3,
-      "tests": 1290
+      "tests": 1289
     },
     {
       "dataset": "ERVISS",
@@ -24497,7 +24628,7 @@
       "week": 22,
       "virus": "SARS-CoV-2",
       "positivity": 8.7,
-      "tests": 1546
+      "tests": 1545
     },
     {
       "dataset": "ERVISS",
@@ -24803,7 +24934,7 @@
       "week": 10,
       "virus": "Influenza",
       "positivity": 10.9,
-      "tests": 2860
+      "tests": 2861
     },
     {
       "dataset": "ERVISS",
@@ -24812,7 +24943,7 @@
       "week": 10,
       "virus": "RSV",
       "positivity": 11.9,
-      "tests": 1735
+      "tests": 1736
     },
     {
       "dataset": "ERVISS",
@@ -24821,7 +24952,7 @@
       "week": 10,
       "virus": "SARS-CoV-2",
       "positivity": 4.4,
-      "tests": 1799
+      "tests": 1800
     },
     {
       "dataset": "ERVISS",
